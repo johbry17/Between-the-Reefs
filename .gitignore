@@ -1,0 +1,14 @@
+# Environment variables / secrets
+.env
+
+# R session artifacts
+.Rhistory
+.RData
+.Rproj.user/
+
+# tigris / tidycensus tile cache
+*.cache
+
+# Large or derived outputs that can be reproduced
+# (all current data files are small enough to commit;
+#  add specific large files here if they appear)

@@ -1,0 +1,1081 @@
+program,frs_id,echo_id,fac_name,street,city,state,zip,lat,lon,island,active,pws_type,pop_served,viol_flag,curr_vio_flag,snc_flag,health_flag,qtrs_with_viol,qtrs_with_snc,serious_violator,rules_viol_3yr,insp_5yr_flag,site_visits_5yr,last_visit_date,sansurvey_5yr,last_sansurvey,fea_flag,iea_flag
+SDWA,110047228442,VI0000052,1 and 1a Est. Golden Grove,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,202,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035439629,VI0000001,Addelita Cancryn Junior High School East,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,520,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035439629,VI0000512,Addelita Cancryn Junior High School West,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,1054,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049943068,VI0000256,Admirals Inn,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839680,VI1000195,Al Cohens Mall 2,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,29,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839680,VI1000194,Al Cohens Plaza B-1,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,27,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839680,VI1000161,Al Cohens Plaza B-2,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,135,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071768959,VI1000350,Al Cohens Plaza B-3,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839680,VI1000162,"Al Cohens Plaza, Bldg.3",NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,55,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050693273,VI0000363,Alcoa,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,500,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713652,VI3000008,"Aldershvile Center, DHS",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,74,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049767221,VI0000292,Alejos Bar C,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035426223,VI0000295,Alexander Henderson,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,587,1,0,0,0,4,4,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049767356,VI0000296,Alexander I Wilson Elem Schl C,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,14,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035433910,VI0000816,Alfredo Andrews,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,556,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035433910,VI1000601,Alfredo Andrews Elem School C7,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,760,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022314690,VI0000162,All Saints Church,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,490,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022314690,VI0000163,All Saints School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,377,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022878956,VI1000042,American Yacht Harbor,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,400,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110022878956,VI0000500,"American Yacht Harbor, Inc",NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049767436,VI0000299,Anchor Inn Hotel,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,35,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110006800792,VI1000082,Anchorage Condos,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,75,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049765036,VI0000239,Andre Bar and Restaurant T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050523279,VI0000303,Andres Bar C,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049926256,VI0000045,"Annas Hope (bldg.a), Hpr",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049926238,VI0000044,"Annas Hope (bldg.b), Hpr",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957659,VI3000106,Annas Hope Detention Center,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,62,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957613,VI3000104,Annas Hope Headstart,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,82,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110037079158,VI1000198,Annas Retreat Center,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,77,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071768989,VI1000313,Annas Retreat Head Start,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049779986,VI0000460,Anthonys Bar,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049779986,VI0000575,Anthonys Bar J23,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049767454,VI0000300,Antilles Air Boats C,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,250,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049767472,VI0000301,Antilles Industries Inc C,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,52,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110043588427,VI0000161,Antilles School - Upper,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,540,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110043588427,VI0000513,Antilles School- Gym,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,540,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049954206,VI0000511,Apostolic Faith School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,150,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071769010,VI1000336,Aqua  Bistro (St. John),NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050703146,VI1000215,Aquarian Systems,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050522957,VI0000164,Aqui Me Quedo T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049924436,VI0000288,Arianss Bar & Rest T1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110005292502,VI0000302,Armstrong Ford C,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313824,VI0000396,Arthur A. Richards,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,649,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049787183,VI1000165,Asolare,NA,NA,VI,NA,NA,NA,St. John,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012831882,VI0000075,Association of StC Condos,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,199,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049767374,VI0000297,Atlantic Time Products C,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,112,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012881426,VI0000099,"Aureo Daiz Heights, VIHA",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,380,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957276,VI0000808,Babylon Bar & Rest,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951600,VI1000294,Bachmans Bakery,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050663457,VI0000326,Bailey Beach Bar C,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049943013,VI0000254,Banco Popular,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022314725,VI1000001,Barbel Plaza 1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,150,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022314725,VI1000189,Barbel Plaza 2,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,70,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022314725,VI1000190,Barbel Plaza 3,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049767169,VI0000290,Barnacle Bills,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071769034,VI3000537,Bates Water Delivery,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,25,1,0,0,0,2,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110047278209,VI3000063,Bay Court,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,72,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012877949,VI3000073,Bay Garde - West,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,38,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010786649,VI0000056,Bay Garden - East,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,38,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049787209,VI1000169,Bayside Spa and Hotel,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957329,VI0000810,Beach Hotel,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957329,VI1000603,Beach Hotel C-74,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,250,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110044221026,VI3000228,Beatitudes Day Care,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,32,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050722394,VI3000016,Beeston Hill Medical Cn,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,175,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110001915125,VI0000304,Belair Quartz Corp.,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050741685,VI0000338,Benitezs Bar C,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954135,VI0000204,Benjamin E Oliver School T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,1025,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954135,VI0000208,Benjamin E Oliver School T4,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,1025,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954135,VI0000209,Benjamin E Oliver School T4,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,1025,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954135,VI0000206,Benjamin E Oliver School T4,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,1025,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954135,VI0000207,Benjamin E Oliver School T4,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,1025,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050663554,VI0000330,Benjamins Bar C-,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012830696,VI0000101,Bergs Home Housing Project,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,223,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839396,VI1000143,Berniers Guest House,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951655,VI1000299,Berrys Farm Restaurant,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049767542,VI1000023,Bertha C Boschulte Junior High,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,668,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049767542,VI1000024,Bertha C Boschulte Junior High,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,668,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050736174,VI0000446,Bethany Hotel,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050736174,VI0000551,Bethany Hotel,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,75,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767688,VI3000479,Bethlehem Village,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954386,VI0000519,Beverly Hills Guest House,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313557,VI0000211,Blue Beards Beach Club and Villas-a,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,62,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313557,VI0000212,Blue Beards Beach Club and Villas-b,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,62,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313557,VI0000213,Blue Beards Beach Club and Villas-c,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,62,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313557,VI0000214,Blue Beards Beach Club and Villas-d,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,62,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313557,VI0000215,Blue Beards Beach Club and Villas-e,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,62,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313557,VI0000216,Blue Beards Beach Club and Villas-f,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,62,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313557,VI0000217,Blue Beards Beach Club and Villas-g,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,62,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022316803,VI1000191,Blue Beards Castle North,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,300,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110022316803,VI0000167,Blue Beards Castle West,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,300,1,1,1,1,12,7,Yes,1,0,0,NA,NA,NA,0,0
+SDWA,110050702860,VI0000442,Blue Beards Hotel,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,62,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050691220,VI0000389,Blue Mountain,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,500,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767931,VI3000558,Blue Water Terrace,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047253789,VI0000173,Bluewater Bible College - Kitchen,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047253789,VI0000515,Bluewater Bible College Dorms,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047253789,VI0000514,Bluewater Bible College Office,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050747215,VI0000265,Blydens Bar and Rest T1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110037106752,VI1000063,Bolongo Hotel,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110037106752,VI0000168,Bolongo Hotel (east),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,225,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110037106752,VI0000169,Bolongo Hotel West #13,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,247,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110037447377,VI0000029,Bovoni Housing Project I and II,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,960,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110037447377,VI0000030,"Bovoni Housing Project II (bldg. D,E)",NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,500,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050635620,VI0000322,Broadway Bar Pool C,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050705625,VI0000171,Brookman Project Head Start T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,26,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050528522,VI0000308,Brows Bar C,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110037285782,VI3000003,Brugal Rum Corp,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713439,VI0000504,Bryan Well Service T160,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050523117,VI0000166,Bryans Bar North Drop,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050637646,VI1000132,Bryans Well,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110001915018,VI0000306,Buccaneer Hotel,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,281,1,1,0,1,10,0,No,2,0,0,NA,NA,NA,0,0
+SDWA,110049785924,VI1000110,Buccaneer Mall Assoc. - Upper,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,120,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785924,VI1000006,Buccaner Mall,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,300,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050693317,VI0000365,Builders Yard Inc.,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071769055,VI1000347,Bulk Storage,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785906,VI1000108,Bunker Hill Guest House,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,38,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010634073,VI0000122,Burnett Towers,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,100,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110059569284,VI1000075,CROWN MOUNTAIN WATER,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,3500,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010606344,VI1000131,Cabrita Point Resort,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,40,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049957463,VI3000090,Cafe Madeleine Bar-Rest,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,35,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071768145,VI1000329,Calabash Boom Apartments (St. John),NA,NA,VI,NA,NA,NA,St. John,TRUE,Community water system,25,1,1,0,1,7,0,No,1,1,1,2022-07-08,1,2022-07-08,0,0
+SDWA,110050703020,VI1000197,Calabash Boom Senior Center,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049967782,VI3000037,Caledonia Springs Water,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,450,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010709714,VI3000022,"Campo Rico (bldg.i), Hpr",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010709723,VI3000023,"Campo Rico (bldg.ii), Hpr",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767856,VI3000541,Campo Rico Head Start,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049950996,VI0000449,Cancel Bay Employees Home #1,NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049950996,VI0000450,Cancel Bay Employees Home #2,NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050528675,VI0000309,Cane Bay Plantation C-,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,40,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012831070,VI0000305,Cane Brake Apartments,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,177,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110010614200,VI0000560,Caneel Bay Employee Home,NA,NA,VI,NA,NA,NA,St. John,FALSE,Community water system,48,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047306508,VI0000559,Caneel Bay Project,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022317278,VI0000558,Caneell Bay & Turtle Resort,NA,NA,VI,NA,NA,NA,St. John,FALSE,Non-Transient non-community system,328,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010408674,VI3000026,Carambola Beach Resort,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,260,1,1,0,1,7,0,No,2,0,0,NA,NA,NA,0,0
+SDWA,110047228969,VI0000373,Carambola Golf Course,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,43,1,1,1,1,11,8,Yes,4,0,0,NA,NA,NA,0,1
+SDWA,110050528693,VI0000310,Caravelle Hotel,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110070067557,VI3000536,Carden Beach Condominium,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,64,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110070067557,VI3000546,Carden Beach Stage III,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,54,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047268764,VI3000009,Carib Villa Apartments,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049783141,VI3000330,Carib Villas II (bldg. A),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,73,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049783230,VI3000332,Carib Villas Iv (bldg. B),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,40,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049783169,VI3000331,Carib Villas Iv (bldg.a),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,40,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049775926,VI3000107,Caribbean Cafeteria Bar-rest,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,150,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767823,VI3000550,Caribbean Cinema of St. Croix,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,25,1,1,1,1,10,3,Yes,3,0,0,NA,NA,NA,0,0
+SDWA,110050528746,VI0000311,Caribbean Community Prvt/schl,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049787281,VI1000176,Caribbean Mini Golf,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050528906,VI0000313,Caribbean View Hotel,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767964,VI3000512,Carinos Water Service,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049926577,VI0000347,Carlton Gardens Water,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050693460,VI0000375,Cater Air International,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,40,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071313044,VI3000224,Center Island LLC.,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,227,1,1,1,1,10,3,Yes,3,0,0,NA,NA,NA,0,0
+SDWA,110022313897,VI3000064,Central High (gym) School,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,2300,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035433929,VI0000315,Charles H Emanuel School - kitchen,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,628,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010408521,VI0000314,Charles H. M. Complex,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,1100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010578927,VI0000005,Charlotte Amalie,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035439656,VI0000172,Charlotte Amalie High,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,978,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110035439656,VI1000286,Charlotte Amalie High (vocational),NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049771314,VI0000106,Charlotte Apartments Housing,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,75,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049771314,VI0000102,Charlotte Apartments Housing,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,75,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049771314,VI0000105,Charlotte Apartments Housing,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,75,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049771314,VI0000107,Charlotte Apartments Housing,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,75,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049771369,VI0000104,Charoltte Apartments Housing,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,75,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049771314,VI0000103,Charoltte Apartments Housing,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,75,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785988,VI1000117,Charthouse,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049787414,VI1000184,Chase Bank (tutu),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050624749,VI1000054,Chase Manhattan Bank,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049787138,VI1000164,Chateau Bordeaux,NA,NA,VI,NA,NA,NA,St. John,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713215,VI0000491,Cheatas Rest T143,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110059779672,VI3000091,Chenay Bay Beach Resort,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,176,1,0,0,0,5,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049786004,VI3000532,Chicken Charlies Roadhouse,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,89,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071768991,VI1000317,Chicos Distributing Standpipe,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713359,VI0000499,Chinney Bldg T155,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750629,VI3000525,Chris Hide Away,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,46,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049783542,VI3000443,Christian Academy (bldg.c),NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,40,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713698,VI3000011,"Christiansted Day Care, Dhs",NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785595,VI0000357,"Christiansted Day Care, Dhs",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050635522,VI0000317,Church Hill,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050523803,VI0000481,Church Of God Academy,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,37,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049780466,VI3000072,Church Of God Holiness Academy,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,235,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049787352,VI1000180,Cinema 1 Building,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,1200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713037,VI0000182,Cinema 1 Theater T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,160,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022312521,VI1000219,Cinema One Market Square East,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,1035,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022878910,VI0000557,Cinnamon Bay Camp Ground,NA,NA,VI,NA,NA,NA,St. John,TRUE,Non-Transient non-community system,490,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049765205,VI0000566,Clarise Thomas Annex,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035426241,VI0000318,Claude O. Markoe,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,466,1,1,1,1,11,8,Yes,3,0,0,NA,NA,NA,0,0
+SDWA,110010786738,VI1000052,Clearview Apts,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,44,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050736502,VI3000057,Club St Croix Bar-rest,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050736389,VI3000048,Club St. Croix,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,30,1,0,0,0,4,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050625329,VI3000475,Coakley Bar Restaurant,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110037118008,VI2000048,Coakley Bay (bldg F),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110037118008,VI3000112,Coakley Bay Condo (bldg F),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110037118008,VI3000114,Coakley Bay Condos J,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,149,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110037118008,VI3000469,Coakley Bay D,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110037118008,VI3000470,Coakley Bay E,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110037118008,VI0000048,Coakley Bay F,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,99,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110037118008,VI3000113,Coakley Bay G,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,92,1,1,0,0,12,0,No,2,0,0,NA,NA,NA,0,0
+SDWA,110037118008,VI3000471,Coakley Bay H,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110037118008,VI3000472,Coakley Bay L,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110037118008,VI3000473,Coakley Bay M,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110037118008,VI3000474,Coakley Bay N,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050625178,VI3000468,Coakly Bay C,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047228371,VI0000051,Coble Village,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,90,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713572,VI3000004,Coca Cola Bottling Plant,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767811,VI3000457,Collins Well,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049771261,VI0000100,Colony Cove Bldg. A,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,43,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047306642,VI3000046,Colony Cove Bldg. B,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,32,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050736361,VI3000047,Colony Cove Bldg. C,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,38,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050635568,VI0000319,Comanche Hotel,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049926719,VI0000354,Comm Methodist Kindergarten C8,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,43,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022314690,VI0000492,Commandant Gade School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022878830,VI0000353,Community Methodist School,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,42,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110005292959,VI1000086,Compass Point Marina,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,81,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110071767824,VI3000561,Concordia Head Start-LSS,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767725,VI3000503,Concordia Manor Bldg. IV,NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047330624,VI3000486,Concordia Manor I,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,88,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047330624,VI3000487,Concordia Manor II,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,88,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047330624,VI3000488,Concordia Manor III,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,88,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110014406749,VI1000209,Contant Knolls,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,396,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049787254,VI1000171,Copa Cobana,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050663377,VI0000323,Coral Princess,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,29,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050668719,VI1000002,Coral World,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,499,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110028188280,VI4000002,Coral World Vi Inc.,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050528844,VI0000312,Cormorant Beach Club Hotel,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,40,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839314,VI1000141,Corner House Bar,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750442,VI3000492,Cost U Less,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,950,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951673,VI1000301,Cost-u-less,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,100,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110071767965,VI3000534,Country Water,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,25,0,0,0,0,0,0,No,0,1,0,2019-09-11,NA,NA,0,0
+SDWA,110010633886,VI0000108,Cowpet Bay Village-East,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,120,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110010606362,VI0000094,Cowpet Bay Village-West,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,300,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110012831338,VI1000044,Criminal Justice Complex,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,96,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110047228638,VI0000062,Croixville Apartments,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,400,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767810,VI1000346,Crown Bay Center,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110025250396,VI1000103,Crown Bay Marina,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,300,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767748,VI1000330,Crown Mountain Water Oceanus Standpipe,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767724,VI1000341,Crown View Apts. Bldg A,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767930,VI1000342,Crown View Apts. Bldg B,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022317367,VI1000166,Cruz Bay Apts. Bldg.a & C,NA,NA,VI,NA,NA,NA,St. John,FALSE,Community water system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022317367,VI1000168,Cruz Bay Apts. Bldg.d,NA,NA,VI,NA,NA,NA,St. John,FALSE,Community water system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022317367,VI1000167,Cruz Bay Apts.bldg.b,NA,NA,VI,NA,NA,NA,St. John,FALSE,Community water system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050736307,VI0000466,Cruz Bay Day Care Center,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,36,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050736307,VI0000561,Cruz Bay Day Care Center,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313664,VI0000562,Cruz Bay Headstart,NA,NA,VI,NA,NA,NA,St. John,FALSE,Non-Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050703011,VI1000196,Cruz Bay Multi Purpose Center,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,34,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750157,VI1000091,Cruz Inn,NA,NA,VI,NA,NA,NA,St. John,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050663395,VI0000324,Cruzan Princess,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,64,1,0,0,0,6,5,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050668489,VI0000274,Curriculum Ctr.- Laga,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,150,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050663420,VI0000325,"DC Canegata Ball Park, Hpr",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,150,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049941079,VI0000187,"Daddy,s Restuarant T",NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049779995,VI0000576,Daniels Rest. J24,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049953840,VI0000192,Danish Chalet Guest House,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049953822,VI0000191,Danish Chalet Guest House,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050635504,VI0000316,Danish Manor Hotel,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,40,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012881159,VI0000053,"David H. Jackson Terrace, Viha",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,298,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050691202,VI0000387,Davy Jones Locker C-131,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049943200,VI0000260,Debbies Restaurant,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049953920,VI0000194,Dedes Bar T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,0,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049783613,VI3000448,Dee Cees Learning Center,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,43,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785620,VI0000358,Delicia Bar C,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713634,VI3000007,"Department Of Human Services,",NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050663509,VI0000328,Department Of Public Safety C,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713073,VI0000184,Dept Of Finance T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,250,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713091,VI0000185,Dept Of Finance T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,250,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050663475,VI0000327,"Dept Of Human Services, Dhs",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954368,VI0000518,Dept Of Public Safety Fort,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049941042,VI0000186,Dept Of Public Safety T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,62,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050663536,VI0000329,"Dept Public Works (fsted), (go",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,85,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049943353,VI0000587,Dept. Of Public Works,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049943335,VI0000586,Dept. Of Public Works,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049926639,VI0000350,Diamond Company,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049775944,VI3000108,Dimitri Pizzeria Bar/rest,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954340,VI0000517,Disco Extra T20,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110044219645,VI3000504,Divi Carina Bay Resort,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,245,1,1,0,1,7,0,No,2,0,0,NA,NA,NA,0,0
+SDWA,110050713313,VI0000497,"Dnrm Lab Cistern,t153",NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050624810,VI1000058,Doctors Park,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050624918,VI1000067,Doe Complex,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951637,VI1000295,Dominos Pizza (fort Mylner),NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785915,VI1000109,Don Carlos Mexican Cantina,NA,NA,VI,NA,NA,NA,St. John,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010600304,VI0000002,Donoe Housing Project,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,990,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954411,VI0000520,Donoe Water Service T29a,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713251,VI0000493,Doris King Kitchen T145,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110014406712,VI1000072,Dorthea Condo,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,110,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049839341,VI1000142,East End Associates,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767809,VI1000324,East End Plaza Bldg. 1,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767961,VI1000325,East End Plaza Bldg. 2 & 3,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049943415,VI0000590,East Wind Condos,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022501602,VI1000220,Ebenezer Garden,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049783427,VI3000439,Eden,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,1000,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954055,VI0000200,Edith L. Williams School,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,48,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049765027,VI0000238,El Papagayo Restaurant T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012877547,VI1000193,Eldra Schulterbrandt Clinic,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,99,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035439754,VI3000034,Elena Christian Jr. High School,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,492,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110009767029,VI1000080,Elysian Beach Resort,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,197,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050666962,VI0000205,Emanuel Benjamin Oliver School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,867,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110001915232,VI1000083,Emerald Beach Resort I,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,195,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110022314734,VI1000084,Emerald Beach Resort II,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,165,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050675168,VI3000220,Emmanuels Service,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767881,VI3000545,Emmanuels Water Service II,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,25,1,0,0,0,3,0,No,1,1,1,2021-07-14,1,2021-07-14,0,0
+SDWA,110049943291,VI0000584,Erics Hilltop Rest J32,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785933,VI1000112,Estate Adrian Headstart,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,35,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050523331,VI0000307,Estate Calquhoun C,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,300,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047315142,VI0000335,Estate Carlton Condos,NA,Estate Carlton,VI,NA,NA,NA,St. Croix,TRUE,Community water system,80,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110071768939,VI1000320,Estate Concordia Camp Grounds (St. John),NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767983,VI1000321,Estate Concordia Camp Grounds Pavilion (St. John),NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049787370,VI1000181,Estate Harmony #1,NA,NA,VI,NA,NA,NA,St. John,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049787398,VI1000182,Estate Harmony #2,NA,NA,VI,NA,NA,NA,St. John,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050637441,VI1000124,Estate Thomas (multipurp),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,35,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022237881,VI0000333,Eulalie Rivera School,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,950,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035439674,VI0000522,Evelyn E Marcelli School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,235,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035439674,VI0000193,Evelyn E. Marcelli School Annex,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050668657,VI0000814,Evelyn M. Williams Elem School,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,847,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050524312,VI1000612,Evelyn Williams Elem Sch C186a,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050524296,VI1000611,Evelyn Williams Elem Sch C186a,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,1150,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046868350,VI0000470,Faa Housing,NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,72,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839270,VI1000139,Fabians Landing,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012829859,VI1000175,Fairway Village,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,64,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049783819,VI3000453,Fast Foto #2,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,125,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050625098,VI3000454,"Fast Foto, Inc. #1",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050668755,VI1000004,Federal Building,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,81,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050663572,VI0000331,Fire Station Dept (richmond),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713616,VI3000006,First Pennsylvania,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110070763746,VI3000551,Flamboyant Gardens E,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,25,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110070763744,VI3000552,Flamboyant Gardens F,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,25,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110070763745,VI3000553,Flamboyant Gardens G,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,25,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110070763748,VI3000554,Flamboyant Gardens I,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,25,1,0,0,0,2,0,No,2,0,0,NA,NA,NA,0,0
+SDWA,110070763743,VI3000555,Flamboyant Gardens J,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,25,1,0,0,0,5,5,No,2,0,0,NA,NA,NA,0,0
+SDWA,110049842104,VI1000309,Food Center,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,765,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049839298,VI1000140,For The Birds,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050709863,VI0000109,Fort Christian Fire Station,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,70,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012830151,VI3000062,Fort Louise Augusta Condos,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,30,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050637487,VI1000126,Fort Mylner Headstart,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049765107,VI0000242,Fort Mylner Versailles Ass,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,480,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767928,VI1000348,Fortress Self Storage,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951539,VI1000290,Fourwinds Theatre,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,300,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071769033,VI3000505,Francis Water Service Del. and Sales (RO),NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767689,VI3000530,Francis Water Service Del. and Sales (Well),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050637717,VI1000135,Franks Bake Shop,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050727148,VI0000221,Frederick Lutheran School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785675,VI0000360,Frederiksted Boys Club C-94,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313646,VI0000362,Frederiksted Head Start,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050741710,VI0000339,Frederiksted Hotel,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,58,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049780019,VI0000577,Freds Restaurant,NA,NA,VI,NA,NA,NA,St. John,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110044223934,VI3000013,Free Will Baptist Elementary,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,100,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110071769093,VI3000562,Free Will Baptist Gym,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,25,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110044223934,VI3000039,Free Will Baptist High,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,150,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110071769013,VI1000333,Frenchmans Cove,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,25,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050703084,VI1000200,Frenchtown Ballfield,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050675122,VI3000118,Friedenstal Moravian Elem Prvt,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,138,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050637664,VI1000133,Frigate East,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767821,VI1000328,GERS Shops Bldg V,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,30,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050675202,VI3000222,GSA - Federal Building and Courthouse,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049953742,VI0000189,Galleon House,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713279,VI0000494,Galley Bar&res T150,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049783588,VI3000445,Galloways Delivery,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022878901,VI0000550,Gallows Point Hotel,NA,NA,VI,NA,NA,NA,St. John,FALSE,Non-Transient non-community system,75,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050523144,VI0000465,Gallows Point Resort,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049927237,VI0000092,Gene Eglin Water Delivery T6,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957533,VI3000096,General Refrigeration Water,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,3500,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110070763747,VI3000549,Genip Gardens,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,28,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110010635679,VI0000055,Gentle Winds Resort A-B,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,28,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010635679,VI3000056,Gentle Winds Resort D-E,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,32,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010635679,VI3000053,Gentle Winds Resort I,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,28,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010635679,VI3000052,Gentle Winds Resort J,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,32,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010635679,VI3000054,Gentle Winds Resort K,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,26,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010635679,VI3000055,Gentle Winds Resort L-C,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,32,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071768993,VI3000535,Gentle Winds Well Source (RO),NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,25,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050624721,VI1000053,Gers Building,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,325,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049783383,VI3000338,Gertrudes Restaurant,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,40,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049951272,VI0000462,Giff Hill Catchment,NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050524394,VI2000019,Gifft Hill School Lower Campus,NA,NA,VI,NA,NA,NA,St. John,TRUE,Non-Transient non-community system,84,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110070771682,VI1000327,Gifft Hill School Upper Campus,NA,NA,VI,NA,NA,NA,St. John,TRUE,Non-Transient non-community system,25,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050624847,VI1000062,Gladise Gabriel/polyberg Kinde,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767891,VI3000529,Glynn Head Start,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047330795,VI3000489,Golden Groce Correctional Facility (m),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,48,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047330795,VI3000490,Golden Grove Correctional Facility (c),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,48,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071769011,VI3000519,Golden Grove Correctional II,NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049764974,VI0000229,Golden Palm Club T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313717,VI3000358,Golden Rock Headstart,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,27,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110045471725,VI0000340,Good Hope School,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,399,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012830678,VI0000098,Good Hope Townhouses,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,98,1,1,1,1,12,7,Yes,2,0,0,NA,NA,NA,0,0
+SDWA,110050741774,VI0000341,Government House,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071990166,VI3000565,Graham Urological Center,NA,NA,VI,NA,NA,NA,NA,TRUE,Transient non-community system,52,1,0,0,0,5,0,No,2,0,0,NA,NA,NA,0,0
+SDWA,110049767141,VI0000289,Grambokola Hill,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,75,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049787334,VI1000179,Grand Hotel,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049953699,VI0000188,Grand Union Supermarket T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,125,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049926407,VI0000342,Granda Del Mar,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,40,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049926443,VI0000343,Grape Tree Beach Hotel C-,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957427,VI3000088,Green Cay Marina,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,31,1,1,0,1,12,0,No,2,0,0,NA,NA,NA,0,0
+SDWA,110049786790,VI0000409,Grogress Watch Co.,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,67,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071768144,VI1000326,"Gumbs Realty, Inc.",NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110032597928,VI0000555,Guy Benjamin Elementary,NA,NA,VI,NA,NA,NA,St. John,TRUE,Non-Transient non-community system,135,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049967755,VI3000035,Hamilton Purified,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,500,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049926489,VI0000344,Hampden Watch Co. Corp,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,55,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049764956,VI0000228,Happy Larry S Bar T59,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049926513,VI0000345,Harbour Beach Village,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,28,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110069216306,VI0000078,Harbour View Apartments,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,863,1,1,0,1,9,5,No,2,0,0,NA,NA,NA,0,0
+SDWA,110050713135,VI0000487,Hartman Well Service T131a,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047073509,VI3000477,Herbert Grigg I-C,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,133,1,0,0,0,10,0,No,2,0,0,NA,NA,NA,0,0
+SDWA,110014406721,VI0000058,Herbert Grigg Kitchen,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,133,1,1,1,1,10,5,Yes,4,0,0,NA,NA,NA,0,0
+SDWA,110012877609,VI3000025,Herbert Grigg LTC,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,106,1,1,1,1,10,5,Yes,3,0,0,NA,NA,NA,0,0
+SDWA,110050625356,VI3000478,Herbert Grigg Ydpd,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010764020,VI1000118,Heritage Hills Condos,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,44,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110071767819,VI1000323,Herman A. Lloyd Health Center,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050523064,VI0000165,Herve Restaurant,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110015740091,VI0000059,Hess Oil VI Corporation,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,3000,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049953948,VI0000195,Hilltop Guest House,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951254,VI0000461,Holding Tank #1,NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951192,VI0000458,Holding Tank #2,NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049926559,VI0000346,Holger Danske Hotel,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,76,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049953966,VI0000196,Holiday Isle Hotel T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050703100,VI1000201,Hometown Convenience Store,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012830730,VI0000112,Hospital Grnd. Proj.bldg-a,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012830730,VI0000113,Hospital Grnd.proj.bldg-f,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012830730,VI0000114,Hospital Grnd.proj.bldg-g,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951478,VI1000287,"Hospital Ground Project, Bldg.g2",NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049953984,VI0000197,Hotel 1829,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,28,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010601090,VI0000348,Hotel On The Cay,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,110,1,1,0,1,10,1,No,3,0,0,NA,NA,NA,0,0
+SDWA,110049765223,VI0000567,Hulda Sewers Guest House,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050523448,VI0000468,Hulda Sewers Guest House Bldg2,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050727102,VI0000219,Hull Bay Hideaway Restaurant,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110069490223,VI0000160,Independent Boat Yard-Lavida Marina,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,51,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049926657,VI0000351,Ingeborg Nesbitt Clinic,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,145,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750399,VI3000484,Ingeborg Nesbitt Clinic,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,75,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050668835,VI1000009,Inn At Black Beards Castle Hotel,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750228,VI1000094,Inn At Tamarind Court,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750228,VI1000093,Inn At Tamarind Court,NA,NA,VI,NA,NA,NA,St. John,FALSE,Transient non-community system,1000,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767906,VI3000559,Innovative Business Center (VIPM),NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,202,1,1,0,1,10,6,No,3,0,0,NA,NA,NA,0,0
+SDWA,110049954037,VI0000199,Island Beach Comber,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,125,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767984,VI1000339,Island Blues Sea Side Bar,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049780493,VI3000074,Island Medical,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,300,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049780536,VI3000075,Island Medical Center - Med Isle,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,160,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110047228558,VI0000060,Island Mobile Homes,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,110,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954484,VI0000523,Island View Guest House,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049942933,VI0000250,Ivanna Eudora Kean High,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,1000,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049765045,VI0000240,J Antonio Jarvis Annex,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049765063,VI0000241,J Antonio Jarvis Annex T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,110,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035439683,VI0000159,J Antonio Jarvis School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,358,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957445,VI3000089,J and J Delivers (water),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,3500,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954536,VI0000524,James Monroe-Sibily,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,27,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049954073,VI0000201,Jane E Tuitt Elementary School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,145,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954073,VI0000183,Jane E. Tuitt Elem. School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,145,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050675015,VI3000111,Jiffy Mart Inc,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012831659,VI0000061,John F. Kennedy - VIHA,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,666,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049779744,VI0000569,John Folly Head Start J17,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957230,VI0000650,John Woodson Jr High School,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,1300,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050693433,VI0000372,John Woodson Jr. High,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,699,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954091,VI1000065,Joseph E. Gomez School (berne),NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,250,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954091,VI0000203,Joseph E. Gomez School - Fountain,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,750,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954091,VI0000202,Joseph E. Gomez School - Kitchen,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,750,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049967773,VI3000036,"Joseph James Homes, VIHA",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,35,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049942899,VI0000248,Joseph Sibilly Elementary Scho,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,231,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954153,VI0000508,Joseph Sibily Elem-art Room,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,50,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050713493,VI0000507,Joseph Sibily Elem-cafe,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,303,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110013695304,VI0000369,Juan Luis Hospital,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,888,1,1,1,1,10,5,Yes,3,0,0,NA,NA,NA,0,0
+SDWA,110071767781,VI3000602,Juan Luis Hospital (North),NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,25,1,1,1,0,5,2,Yes,1,0,0,NA,NA,NA,0,0
+SDWA,110050663590,VI0000332,Juanita Gardine Elementary,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,760,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049765189,VI0000565,Julius Sprauve School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,375,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049950978,VI0000447,Julius Sprauve School Bldg 2,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,190,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050624909,VI1000066,Julius Sprauve School-voc.,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957524,VI3000095,K.l.s. Water,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,35,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050691293,VI0000392,KFC - Frederiksted,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,190,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049967835,VI3000038,KFC Orange Grove,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,415,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049787085,VI0000422,Kentucky Fried Chicken C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050674971,VI1000020,Kentucky Fry Chicken Restauran,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,350,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951496,VI1000288,Kfc (buccaneer Mall),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,350,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049942835,VI0000246,Kfc (fort Mylner),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,350,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050668871,VI1000015,Kfc (subbase),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,350,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050727415,VI0000536,King Market Rest T85,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785559,VI0000355,Kings Alley Hotel,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,55,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110001915287,VI0000356,Kings Christian Hotel,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,38,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313744,VI3000476,Kingshill Head Start,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110037081715,VI0000124,Knud Hansen Complex,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,600,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050668773,VI1000005,Krond. Market (panchitas),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,300,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767749,VI3000528,Krystal Springs (RO),NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,25,1,0,0,0,3,2,No,1,0,0,NA,NA,NA,0,0
+SDWA,110071767740,VI3000531,Krystal Springs (Well),NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,25,1,1,0,1,8,3,No,2,0,0,NA,NA,NA,1,0
+SDWA,110049926292,VI0000047,LBJ Gardens C-36,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049926292,VI0000046,"LBJ Gardens, Hpr",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,340,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047183285,VI3000229,La Grande Princesse Villa,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,56,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702450,VI0000423,La Grange Beach-tennis Club C1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049786870,VI0000412,La Reine Shopping Center C-15,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713395,VI0000501,La Vida Marina-Pirates Cove Marina,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954625,VI3000024,Lagoon Housing Project,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,280,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071768977,VI1000302,Lakes Water Service,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035439647,VI0000190,Leonard Dober School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,35,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049767187,VI0000291,Lescargot French Restuarant T1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035439825,VI0000359,Lew Muckle Elem. School,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,572,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957347,VI0000811,Liberty Hall Apartments,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050727086,VI0000218,Limetree Beach Resort,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,62,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110012831212,VI0000592,Lind Point Housing Complex,NA,NA,VI,NA,NA,NA,St. John,FALSE,Community water system,32,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313691,VI1000127,Lindbergh Bay Headstart #1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313691,VI1000185,Lindbergh Bay Headstart #2,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,34,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839537,VI1000152,Lionel Roberts Stadium,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047306848,VI3000058,Little Reef Condo,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,75,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713475,VI0000506,Little School House,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010135102,VI0000227,Lochmans Reef/morning Star,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,300,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071769058,VI1000311,Lockhart Elementary New,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035439665,VI0000220,Lockhart Elementary School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,695,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049942791,VI0000244,Lockhart Gardens Shopping Cent,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,400,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954448,VI0000521,Lockhart Well T29b,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010634046,VI0000064,Long Reef Apartments,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,124,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050668611,VI0000281,Longtail Lounge Bar & Rest T1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049874962,VI0000243,Lord Rumbottom T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012831711,VI0000066,Lorraine Village,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,1008,1,1,0,1,11,5,No,3,0,0,NA,NA,NA,0,0
+SDWA,110044241077,VI0000065,"Louis E Brown Villas, Viha",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,635,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767677,VI3000560,Louise E Brown III,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,181,1,1,0,1,7,1,No,2,0,0,NA,NA,NA,0,0
+SDWA,110022501611,VI1000304,Lovenlund Apartments,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,510,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110047231544,VI0000125,Lucinda Millins Home,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,73,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050668639,VI0000282,Lucky Jordon Bar & Rest T1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050749918,VI1000076,Lucys Restaurant,NA,NA,VI,NA,NA,NA,St. John,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012881257,VI0000079,"Ludvig E. Harrigan, Viha",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,190,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050727166,VI0000222,Mafolie Hotel,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,58,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010408736,VI0000223,Magens Bay Beach Concession,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,300,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071769092,VI1000354,Magens Junction,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,25,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110012829877,VI1000188,Magens Point Condos,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,75,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049954000,VI0000198,Magens Point Resort-Villas,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022878929,VI0000588,Maho Bay Camps,NA,NA,VI,NA,NA,NA,St. John,FALSE,Non-Transient non-community system,460,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767929,VI1000335,Mahogany Run (Standpipe #2),NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071768975,VI1000203,Mahogany Run (Standpipe),NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022878885,VI0000510,Mahogany Run Golf Course,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,160,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022878885,VI1000305,Mahogany Run RO,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049815768,VI1000186,Mahogony Run (maintenance),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954581,VI0000527,Maison Greaux Guest House,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035439709,VI0000269,Mandahl Elementary School T1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,419,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035439709,VI0000268,Mandahl Elementary School T1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,419,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035439709,VI0000270,Mandahl Elementary School T1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,419,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022879349,VI0000371,Manor (bldg C) Prvt/schl,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,70,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022879349,VI3000045,Manor Prvt/schl (bldg D),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,80,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022879349,VI0000370,Manor School C-110b,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,54,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767892,VI3000539,Marcos Water Services,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,25,1,1,0,0,8,0,No,2,0,0,NA,NA,NA,0,0
+SDWA,110071767831,VI1000349,Margaritaville,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,25,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110012831739,VI0000067,"Marley Housing, Viha",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,156,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050693291,VI0000364,Master Time Corp,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,62,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110063213384,VI3000017,Mcdonalds Golden Rock,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,450,1,1,1,1,10,3,Yes,2,0,0,NA,NA,NA,0,0
+SDWA,110010636712,VI3000014,Mcdonalds La Reine,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,958,1,1,1,1,10,3,Yes,2,0,0,NA,NA,NA,0,0
+SDWA,110049839421,VI1000145,Mcdonalds-frenchtown,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,300,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049780554,VI3000076,Med-Isle II,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,250,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049780625,VI3000077,Med-Isle III,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,250,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951218,VI0000459,Medas Restaurant,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049943273,VI0000583,Medas Restaurant,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050624776,VI1000056,Medical Art Complex,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,60,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049764929,VI0000226,Memorial Moravian School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012881499,VI0000111,Michael J Kirwan Terrace Housi,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,450,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050726899,VI0000210,Micheal J Kirwan Terrace Schoo,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,880,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050727219,VI0000528,Mid-town Guest House,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010606399,VI0000068,Mill Harbour Condos,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,345,1,0,0,0,6,0,No,3,0,0,NA,NA,NA,0,0
+SDWA,110050727255,VI0000530,Miller Manor Annex 1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050727255,VI0000531,Miller Manor Annex 2,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050727255,VI0000529,Miller Manor Guest House,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049942853,VI0000247,Miniature Gulf Course Club T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049764901,VI0000224,Mitchell Guest House,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,45,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049764910,VI0000225,Mitchell Guest House - Bldg.2,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050637539,VI1000128,Mitchell Headstart,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,107,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785737,VI1000098,Mongoose Jnct. I (rest),NA,NA,VI,NA,NA,NA,St. John,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785746,VI1000099,Mongoose Jnct. II,NA,NA,VI,NA,NA,NA,St. John,FALSE,Non-Transient non-community system,150,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785719,VI1000097,Mongoose Junction I,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750326,VI1000096,Mongoose Junction I,NA,NA,VI,NA,NA,NA,St. John,FALSE,Non-Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785764,VI1000100,Mongoose Junction Ii - Paradiso,NA,NA,VI,NA,NA,NA,St. John,FALSE,Transient non-community system,75,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110011749858,VI0000366,Montessior School C-107,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,74,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702888,VI1000187,Montessori Parkside,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050524045,VI1000604,Montessori Sch Of St Croixc107,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049779771,VI0000570,Mooies Bar,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785693,VI0000361,Moonraker Hotel,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049765143,VI0000563,Morris F. Decastro Clinic,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750647,VI3000526,Mother Roses Restaurant & Bar,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071768960,VI3000540,Mount Pleasant Head Start-DHS,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012831551,VI0000054,"Mount Pleasant, Viha",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,90,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839449,VI1000146,Mountain Top,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,325,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049943317,VI0000585,Moveable Feast Rest J33,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047124045,VI0000016,Mushen,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,70,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049786077,VI4000047,Mutual Home (bldg 49-53),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,220,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049786111,VI5000077,Mutual Home (bldg 54-60),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,220,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012830339,VI1000077,Mutual Homes (bldg 14-20),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,220,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012830339,VI2000077,Mutual Homes Apts (bldg 21-26),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,220,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110021138865,VI3000001,Myrah Keating Smith Clinic,NA,NA,VI,NA,NA,NA,St. John,TRUE,Non-Transient non-community system,100,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110071769012,VI3000547,"NMR, LLC Standpipe",NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012830972,VI0000096,Nadir Emergency Housing,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050693353,VI0000367,National Guard (federal Fac),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050524107,VI1000605,National Park Service C108a,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957365,VI0000812,National Park Service Stx (fed,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049765161,VI0000564,Natl Park Visitor Center,NA,NA,VI,NA,NA,NA,St. John,FALSE,Transient non-community system,110,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047228692,VI0000063,Nicasio Nico Housing,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,350,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049782945,VI1000037,Nisky Center,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,550,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049783061,VI1000043,Nisky Moravian School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049924347,VI0000284,Normandie Bar,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,150,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702520,VI0000427,Oasis Wholesale C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071301064,VI0000349,Ocean Point Terminals,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,2500,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049839494,VI1000149,Old Stone Farmhouse,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,150,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313708,VI1000129,Old Tutu Headstart,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047268470,VI0000503,Operation Sister United T159,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049780670,VI3000080,Orange Grove I Apts,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049780670,VI3000101,Orange Grove II Apts,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049780670,VI3000102,Orange Grove III Apts,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957597,VI3000103,Orange Grove Shopping,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049780064,VI0000579,Oscars Lunch J27,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951058,VI0000451,Oscars Luncheunette,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702511,VI0000426,Oskars Bar Restaurant C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049869576,VI0000127,Oswald Harris Court,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,1500,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767822,VI3000544,PC Landscaping & Water Delivery (Rain),NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071769035,VI3000543,PC Landscaping and Water Delivery (Well),NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,25,0,0,0,0,0,0,No,0,1,1,2021-08-10,1,2021-08-10,0,0
+SDWA,110010787087,VI2OOOO29,PEPPER TREE TERRACE TRAILER PA,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,90,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050741649,VI0000337,Pan Am Pavillion Executive,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702548,VI0000428,Pantry Restaurant And Bar C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702566,VI0000429,Paquitos Bar/rest,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050675293,VI3000227,Paradise Bottling,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,1000,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049926381,VI0000049,"Paradise Mill, Hpr",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049783560,VI3000444,Paradise Purification,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,500,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957409,VI3000087,Paradise Sunset Beach Hotel,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,35,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050749954,VI1000079,Paradise Water,NA,NA,VI,NA,NA,NA,St. John,FALSE,Non-Transient non-community system,500,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767837,VI1000356,Paragon Medical Building,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,25,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110071767741,VI3000538,Pastry Hut,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767712,VI1000332,Patriot Manor,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,25,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110047231615,VI0000126,Paul M. Pearson Gardens Housin,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,950,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022878947,VI1000021,Pavillion and Pools Hotel,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,36,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050747279,VI0000267,Peace Corp Elem. School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,419,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035439843,VI0000374,Pearl B Larsen (e) School,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,650,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050727371,VI0000532,Pelican Beach Club T6a,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,45,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010634019,VI3000071,Pelican Cove Condo- American,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,36,1,0,0,0,4,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110010634019,VI3000069,Pelican Cove Condo- Danish,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,31,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010634019,VI3000068,Pelican Cove Condo- English,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,33,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010634019,VI3000070,Pelican Cove Condo- French,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,29,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750665,VI3000527,Penthouse Rooftop,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010787087,VI3000030,Peppertree Terrace C300,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,125,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010787087,VI3000029,Peppertree Terrace C333,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,125,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010787087,VI2000029,Peppertree Terrace Trailer Park,NA,Estate Diamond,VI,NA,NA,NA,St. Croix,TRUE,Community water system,267,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702600,VI0000430,Persian Virgin Bar-rest C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047113814,VI3000020,Peter Farm Condo,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,42,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713590,VI3000005,Peters Rest Industries,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,150,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957506,VI3000094,Pink Fancy Hotel,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049783445,VI3000441,Pizza Hut (Christiansted),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,180,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050637405,VI1000122,Pizza Hut (fourwinds),NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,300,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012831016,VI0000235,Plantation Manor- Banana,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,26,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110012831016,VI0000234,Plantation Manor- Hibiscus,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,35,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110012831016,VI0000236,Plantation Manor- Papaya,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,32,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110012831016,VI0000237,Plantation Manor- Poinsetta,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,42,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049954171,VI0000509,Plaza Assosciates,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,300,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839680,VI1000160,Plaza at Havensight,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,215,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010135022,VI0000271,Point Pleasant Resort,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,273,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050668586,VI0000279,Post Office (general),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050668568,VI0000278,Post Office (veterans Drive),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,53,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047166552,VI0005396,Prasa,NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,430,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047166570,VI0005406,Prasa,NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,348,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071768957,VI1000316,Pricesmart,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,25,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110047330330,VI1000085,Professional Center,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,154,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047072948,VI3000462,Profit,NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,35,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047072948,VI0000809,Profit Est (pwd),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313655,VI0000379,Profit Headstart,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,65,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050637361,VI0000381,Project Head Start C-121,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,62,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050691131,VI0000383,Project Headstart (a-120),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,32,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050693521,VI0000378,Project Headstart (a-20),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,36,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050693503,VI0000377,Project Headstart (henderson A,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,40,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050693488,VI0000376,Project Headstart C-115,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,72,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839671,VI1000159,Provence Restaurant,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049938065,VI0000131,Public Health Complex T1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049938083,VI0000132,Public Health Complex T101,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049938109,VI0000133,Public Health Complex T101,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049767392,VI0000298,Public Works (csted) (govt),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,320,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022878867,VI3000019,Pueblo (la Reine),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,650,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785782,VI1000101,Pueblo (subbase),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022879321,VI3000002,Pueblo Golden Rock,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,954,1,1,1,1,10,8,Yes,4,0,0,NA,NA,NA,0,1
+SDWA,110022878867,VI0000414,Pueblo La Reine,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,750,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049785951,VI1000115,Pueblo Market (fourwinds),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049943111,VI0000257,Pueblo Supermarket,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785808,VI1000102,Pure Tropical Water,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,3500,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012831276,VI1000018,Queen Louise Apt. I,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012831276,VI1000019,Queen Louise Apt. II,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110070106229,VI0000071,Queen Louise Home,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,90,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012831276,VI0000128,Queen Louise Home-DHS,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012830017,VI3000049,Questa Verde D-B,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,59,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110012831828,VI0000072,Questa Verde F,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,42,1,0,0,0,1,0,No,1,1,1,2021-12-01,1,2021-12-01,0,0
+SDWA,110012877832,VI3000051,Questa Verde K-L,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,28,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110012830035,VI3000050,Questa Verde M-N,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,25,1,0,0,0,1,0,No,1,1,0,2021-01-12,NA,NA,0,0
+SDWA,110049943139,VI0000258,R C Spencely Building,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071768990,VI1000314,R. Malone Savan Community Center,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,25,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050624945,VI1000069,R. Wheatley Skills Center,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,156,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049785899,VI1000107,Rain Maker (altona),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785871,VI1000106,Rain Maker (grand Union),NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049787236,VI1000170,Rain Maker (plaza Extra),NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785942,VI1000113,Rain Maker (red Hook),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049783659,VI3000449,Rainbow Child Development Center,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,42,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022501513,VI1000095,Raintree Inn/ Fish Trap,NA,NA,VI,NA,NA,NA,St. John,FALSE,Community water system,90,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012831846,VI0000073,"Ralph Dechabert Housing, VIHA",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,800,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049782838,VI1000025,Ramada Yacht Haven Hotel,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713019,VI0000181,Ramada Yacht Haven Hotel,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050705661,VI0000175,Ramada Yacht Haven Hotel,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050705705,VI0000177,Ramada Yacht Haven Hotel-bldg.c,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050712966,VI0000178,Ramada Yacht Haven Hotel-bldg.d,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050712984,VI0000179,Ramada Yacht Haven Hotel-bldg.e,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713000,VI0000180,Ramada Yacht Haven Hotel-bldg.f,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050705689,VI0000176,Ramada Yacht Yaven Hotel,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050635639,VI1000050,Redhook Shopping Center,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,250,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050637682,VI1000134,Redhook Villas,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,37,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050637619,VI1000130,Regatta Villas Restaurant,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010635900,VI0000039,Regatta Villas Sect. 2 Bldg.6,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010635900,VI0000034,Regatta Villas Sect.1 Bldg.1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010635900,VI0000035,Regatta Villas Sect.1 Bldg.2,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010635900,VI0000036,Regatta Villas Sect.1 Bldg.3,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010635900,VI0000037,Regatta Villas Sect.1 Bldg.4,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010635900,VI0000038,Regatta Villas Sect.1 Bldg.5,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010635900,VI0000040,Regatta Villas Sect.2 Bldg.7,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010635900,VI0000041,Regatta Villas Sect.2 Bldg.8,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050675220,VI3000223,Rehabilitation Center At Beeston Hill,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,628,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049765009,VI0000232,Renaissance (pavillion),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,650,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049765018,VI0000233,Renaissance- Engineering,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,650,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047306893,VI3000060,Repco,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702637,VI0000431,Rhythms At Rainbow Beach,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,142,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110035439870,VI0000336,Ricardo Richards School,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,574,1,1,1,1,7,3,Yes,2,0,0,NA,NA,NA,0,1
+SDWA,110049785853,VI1000105,Ritz Carlton,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,741,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049927219,VI0000091,Rodriguez Auto Parts,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012831515,VI0000050,"Rodriguez Guadaloupe, VIHA",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,350,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050668602,VI0000280,Rolands Place,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839476,VI1000148,Romans Restaurant,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,48,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049967602,VI3000027,Royal Dane Hotel,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,40,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047225551,VI0000388,Royal Scotia Apartments,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839555,VI1000154,Rubys By The Sea,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050668853,VI1000012,S and S Water Services,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,300,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702664,VI0000432,Safaris Bar Restaurant C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839591,VI1000156,Saga Haven Marina,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839626,VI1000157,Saga Haven Marina Ii,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110001915303,VI1000039,Saint Thomas Hospital,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,1200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049764983,VI0000230,Saints Peter & Paul School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750585,VI3000522,Saman Villas,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,70,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050702708,VI0000434,San Miguel Bar C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049967620,VI3000028,Sand Castle On The Beach Resort,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,65,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702726,VI0000435,Santos Snack Bar C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047247779,VI1000216,Santos Water Company,NA,NA,VI,NA,NA,NA,St. John,FALSE,Community water system,3000,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010764173,VI0000115,Sapphire Bay West Condominiums,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110045454236,VI1000029,Sapphire Bch Resort and Marina,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,400,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110009766967,VI1000030,Sapphire Vill.condos (West),NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,225,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110022313682,VI1000125,Savan Headstart,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,34,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049780304,VI3000066,School Of The Good Shepherd,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,157,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049829619,VI3000031,Schooner Bay (america) Condo,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049829619,VI3000043,Schooner Bay Condo (enterprise,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,40,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049829619,VI3000041,Schooner Bay Condo (weatherly),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,40,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049829619,VI3000042,"Schooner Bay Condo, (defender)",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071769015,VI3000557,Schuster Water Service,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050668461,VI0000273,Scott Hotel,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050523938,VI1000573,Sea Breeze Cafe,NA,NA,VI,NA,NA,NA,St. John,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750068,VI1000087,Sea Horse Cottages I,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750095,VI1000088,Sea Horse Cottages Ii,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750111,VI1000089,Sea Horse Cottages Iii,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750139,VI1000090,Sea Horse Cottages Iv,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049924356,VI0000285,Sea Shanty Bar and Rest T1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049926675,VI0000352,Sea Side Inn Bar Restaurant C,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049779904,VI0000573,Seabreeze Villas-cafe,NA,NA,VI,NA,NA,NA,St. John,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050625007,VI1000073,Seaside Inn Restaurant,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022878894,VI0000535,Secret Harbor Beach Resort,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,180,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110012831150,VI0000469,Secret Harbor House III,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,59,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022878894,VI0000249,Secret Harbour Beach Resort T8,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,70,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050736218,VI0000553,Serendip Apts Unit 2 J4,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050736192,VI0000552,Serendip Apts Unit1 T3,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951290,VI0000463,Serendip Hotel Bldg#1,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951316,VI0000464,Serendip Hotel Bldg#2,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071768146,VI1000331,Sevens Seas - Lima Standpipe,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049943460,VI0000607,Seventh Day Adventist - Primary,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,219,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050675060,VI3000115,Seventh Day Adventist High,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,135,0,0,0,0,0,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050524125,VI1000606,Seventh Day Adventist Schc134a,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,302,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050524134,VI1000607,Seventh Day Adventist Schc134b,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,320,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050691257,VI0000390,Seventh Day Adventist Schl C13,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,318,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049942951,VI0000251,Seventh Day Adventist School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713153,VI0000488,Shandos Disco T137,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049764992,VI0000231,Shibui Hotel Bar and Rest T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050624981,VI1000071,Shipwreck Landing,NA,NA,VI,NA,NA,NA,St. John,FALSE,Transient non-community system,215,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049782990,VI1000040,Sibs Mountain Top Bar,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,179,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702762,VI0000437,Side Walk Cafe C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957622,VI3000105,Sion Farm Complex,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,90,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050523956,VI1000579,Skinny Legs Bar and Restaurant,NA,NA,VI,NA,NA,NA,St. John,TRUE,Transient non-community system,61,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071769059,VI1000355,Smith Bay Business Complex,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049943264,VI0000262,Smith Bay Headstart,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050691346,VI0000394,Smithfield Motel-guesthouse C1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,35,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049779806,VI0000571,Smithies Bar J19,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049780199,VI0000581,Smiths Grocery J29,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049780260,VI0000582,Smiths Pool Hall J30,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702744,VI0000436,Social Inn Bar C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049783775,VI3000452,Southgate Gardens,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,250,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050691364,VI0000395,Sprat Hall Hotel C-13,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049950932,VI0000445,Sprauve Grocery And Restaurant,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049779968,VI0000574,Sprauves Grocery,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049779888,VI0000572,Sputnik Restaurant,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049883934,VI3000083,St Croix Christian Academy (a),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,85,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049883961,VI3000084,St Croix Christian Academy (b),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,85,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839145,VI0000399,St Croix Drive-In theatre C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,75,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012830339,VI0000077,St Croix Labor Union Mutual,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,1000,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957490,VI3000093,St Croix Yacht Club (marina),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951174,VI0000457,St John Well #1,NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951094,VI0000453,St John Well #10,NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951156,VI0000456,St John Well #3,NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951138,VI0000455,St John Well #4,NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951110,VI0000454,St John Well #6,NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049779735,VI0000568,St John Yacht Club J16,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022878787,VI0000402,St Joseph High School C-14,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,285,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022878787,VI1000608,St Josephs High School C148a,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,320,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022878787,VI1000609,St Josephs High School C148b,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,320,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110008202854,VI3000226,St. Croix Avis,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,45,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049786692,VI0000405,St. Croix By The Sea Hotel,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,190,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313897,VI3000065,St. Croix Central High 1000-300,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,1000,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313897,VI3000483,St. Croix Central High Music Bldg.,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,1000,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313897,VI0000400,St. Croix Central High School 1000-300 Wing,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,1476,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713670,VI3000010,St. Croix Dairy Products,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,47,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050625365,VI3000480,St. Croix Educational Complex,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,974,1,1,0,0,8,5,No,3,0,0,NA,NA,NA,0,0
+SDWA,110049883989,VI3000085,St. Croix Marina,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750344,VI3000481,St. Croix Vocational Complex,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,736,1,1,1,1,7,3,Yes,2,0,0,NA,NA,NA,0,0
+SDWA,110050750362,VI3000482,St. Croix Yacht Club,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,54,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049839118,VI0000398,St. Dunstan Episcopal (west) P,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,214,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050749936,VI1000078,St. John Ice,NA,NA,VI,NA,NA,NA,St. John,FALSE,Non-Transient non-community system,3500,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750175,VI1000092,St. John Inn II,NA,NA,VI,NA,NA,NA,St. John,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050674999,VI3000110,St. Joseph High Prvt-schl (b),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022878787,VI0000608,St. Joseph High School,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,320,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022878787,VI0000609,St. Joseph High School,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,91,1,1,1,1,10,5,Yes,3,0,0,NA,NA,NA,0,0
+SDWA,110049786647,VI0000403,St. Marys School,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,246,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049786674,VI0000404,St. Patricks School,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,68,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110040082317,VI1000158,St. Peter Great House,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,409,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049785979,VI1000116,St. Thomas Catering,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,139,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010606353,VI1000138,St. Thomas Healthcare Management,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,128,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839467,VI1000147,St. Thomas Skyride,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,250,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049787263,VI1000174,St. Thomas Yacht Club,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951584,VI1000292,St.thomas Dairies,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047166972,VI1000017,Staabiland Apts,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050691275,VI0000391,Standard Time Company C-135,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,35,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050738430,VI0000263,Starfish Bar & Restaurant T1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050691177,VI0000385,Steves Restaurant C-126,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,40,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049783356,VI3000336,Stony Ground Villas (bldg.a),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049783365,VI3000337,Stony Ground Villas (bldg.b),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,40,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702682,VI0000433,Stop No 39 Bar C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050523509,VI0000473,Stt Drive-in Theater T90,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012830339,VI4000077,Stx Labor Union Mutual Hms,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012830339,VI3000463,Stx. Mutual Homes 14/15,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,118,1,0,0,0,5,0,No,2,0,0,NA,NA,NA,0,0
+SDWA,110012830339,VI3000464,Stx. Mutual Homes 21/26,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,119,1,0,0,0,4,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110012830339,VI3000465,Stx. Mutual Homes 36,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,197,1,0,0,0,5,0,No,2,0,0,NA,NA,NA,0,0
+SDWA,110012830339,VI3000466,Stx. Mutual Homes 44/53,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,86,1,0,0,0,5,0,No,2,0,0,NA,NA,NA,0,0
+SDWA,110012830339,VI3000467,Stx. Mutual Homes 54/60,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,150,1,0,0,0,3,0,No,2,0,0,NA,NA,NA,0,0
+SDWA,110001915349,VI1000104,Sugar Bay Plantation,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,800,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010786701,VI0000076,Sugar Beach Condo,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,53,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022313673,VI1000123,Sugar Estate Headstart,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,116,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071769032,VI1000351,Sugar Estates Senior Residence,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,25,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049786718,VI0000406,Sunny Isle Shopping Center,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,920,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049783258,VI3000333,Sunny Isles Annex,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050625025,VI1000074,Sunny Mountain Water,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,3500,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010764039,VI1000051,Sunrise Cove Condominiums,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071768992,VI1000343,Sunset Gardens East,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071768147,VI1000344,Sunset Gardens West,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022879394,VI3000442,Sunshine Mall,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,542,1,0,0,0,5,5,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957551,VI3000097,Sunshine Supermarket,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,600,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071990218,VI3000564,Supreme Water Delivery,NA,NA,VI,NA,NA,NA,NA,TRUE,Transient non-community system,20,1,0,0,0,1,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110047166945,VI1000016,Surda/mushen Apartments,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,70,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702780,VI0000438,Swashbuckler Restaurant C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,75,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047330900,VI3000524,Sweet Lime Village,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,28,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750601,VI3000523,Sweet Lime Villas,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,25,1,1,0,1,8,5,No,3,0,0,NA,NA,NA,0,0
+SDWA,110012830918,VI0000471,Taarneberg Ross Proj.bldg 1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012830918,VI0000472,Taarneberg Ross Proj.bldg 2,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012830918,VI0000129,Taarneberg Ross Proj.bldg.3,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012830918,VI0000130,Taarneberg Ross Proj.bldg.4,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049780082,VI0000580,Tamarind Inn,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110002063329,VI0000407,Tamarind Reef Hotel,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,25,1,1,0,1,7,0,No,2,0,0,NA,NA,NA,0,0
+SDWA,110049786754,VI0000408,Tamarind School,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,42,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049924365,VI0000286,Tashas Restarant,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071769054,VI1000206,Tavern On The Waterfront,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713714,VI3000012,Territorial Court,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,456,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050637735,VI1000136,Texas Coast Cafe,NA,NA,VI,NA,NA,NA,St. John,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049942979,VI0000252,Thatch Farm,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,70,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050705607,VI0000170,The Big Bamboo Bar Rest. T,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050703066,VI1000199,The Courtyard,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702496,VI0000425,The Family Tree Bar-rest C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,40,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050747242,VI0000266,The Fish Market Bar and Rest T1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050637343,VI0000380,The Golden Cow C-120,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,150,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012831775,VI0000069,The Golden Twin Apt.s (bay Court-n),NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,38,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049839181,VI0000401,The Good Hope Country Day School,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,315,1,1,0,1,8,3,No,3,0,0,NA,NA,NA,0,0
+SDWA,110050691319,VI0000393,The Inn C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049943166,VI0000259,The Lantern,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,40,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022879349,VI3000044,The Manor School,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,111,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750567,VI3000513,The Market St. Croix,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,900,1,1,0,1,7,0,No,2,0,0,NA,NA,NA,0,0
+SDWA,110049924329,VI0000283,The Mill Restaurant,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702478,VI0000424,The New Midland,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,37,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951067,VI0000452,The Out,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049780046,VI0000578,The Out J26,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010636008,VI0000074,The Reef Condo,NA,Teague Bay,VI,NA,NA,NA,St. Croix,TRUE,Community water system,374,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050713297,VI0000495,The Royal Mail Inn T151,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702842,VI0000441,The Sea Side Inn Rest T1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767948,VI1000340,The Shops at Cocoloba,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702806,VI0000439,The Spot C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047231287,VI0000116,The Towers Association Bldg.a,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047231312,VI0000117,The Towers Association Bldg.b,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047231330,VI0000118,The Towers Association Bldg.c,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047231358,VI0000119,The Towers Association Bldg.d,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047231438,VI0000120,The Towers Association Bldg.e,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047231474,VI0000121,The Towers Association Bldg.f,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110044221017,VI3000459,The Village,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,45,1,1,1,1,10,3,Yes,3,0,0,NA,NA,NA,0,0
+SDWA,110045461718,VI3000086,The Village Mall,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,219,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050741596,VI0000334,Theodora Dunbavin School,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,120,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767903,VI1000337,Theodore Dorsett and Associates Water Services,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049767294,VI0000293,Thirteen Restaurant,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954554,VI0000525,Thomas Jefferson School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,112,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049925934,VI0000031,Thomasville Housing Project,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,400,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049925952,VI0000032,Thomasville Housing Project,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049925970,VI0000033,Thomasville Housing Project,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049927255,VI0000093,Tillet Gardens,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,70,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050703128,VI1000207,Toad and Tart,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049786816,VI0000410,"Toro Bldg. (pwd), (govt)",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049786022,VI3000533,Tracys Restaurant,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,105,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049787325,VI1000178,Tropical Marina Little Porch,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750424,VI3000485,Tropical Ten Pins,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,65,1,0,0,0,5,0,No,2,0,0,NA,NA,NA,0,0
+SDWA,110049943433,VI0000591,Trunk Bay Concession,NA,NA,VI,NA,NA,NA,St. John,TRUE,Transient non-community system,608,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050523787,VI0000480,Tuto Proj Head Start T11a,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050709881,VI0000110,Tutu Fire Station,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049938270,VI0000140,Tutu High Rise Housing Project,NA,TUTU,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,1100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046866628,VI0000147,Tutu High Rise Project - Lower,NA,TUTU,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,450,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951414,VI1000284,Tutu Park Mall,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,800,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050702968,VI1000192,Tutu Park Mall- K-mart,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050691159,VI0000384,U.s.postal Service (richmond),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,250,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050675186,VI3000221,UVI Northwest Wing,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,65,1,0,0,0,5,5,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012830990,VI0000174,UVI St.Thomas,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,900,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050523527,VI0000474,Ulla Muller Elementary School,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,546,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049783720,VI3000451,United Corp. Shopping Center,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,436,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110063338703,VI3000500,United Corp. Standpipe,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049883881,VI3000082,United Corp. Supermarket,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,940,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050668452,VI0000272,United Nation Bar T1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050668737,VI1000003,United States Postal Service,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050668522,VI0000276,United States Postal Service,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049786834,VI0000411,Unitime Industries,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050750488,VI3000501,Univ. Of The VI - Domitory,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,39,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050635586,VI0000320,Univ. Of The VI - Evan Bldg.,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,900,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049783310,VI3000334,Univ. Of The VI - Rec,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,75,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050635602,VI0000321,"Uvi (old Bldg), (college)",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,250,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049782892,VI1000035,VI Govt Department Of Labor,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,150,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047150809,VI0000021,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046866913,VI0000155,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046866833,VI0000152,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046866799,VI0000150,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049938387,VI0000145,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049938403,VI0000146,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046866815,VI0000151,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047124125,VI0000018,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047124018,VI0000014,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049938298,VI0000141,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047123974,VI0000013,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049938252,VI0000139,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050522680,VI0000154,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049938216,VI0000137,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049938154,VI0000134,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049938378,VI0000144,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047291952,VI0000533,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,5,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046866762,VI0000149,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047150836,VI0000022,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047124170,VI0000019,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046866977,VI0000157,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047150989,VI0000024,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049938234,VI0000138,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046866673,VI0000148,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047123885,VI0000011,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049938350,VI0000143,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047123929,VI0000012,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049938323,VI0000142,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046866940,VI0000156,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049938181,VI0000135,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046845385,VI0000003,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049938190,VI0000136,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047124027,VI0000015,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046867869,VI0000007,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047151069,VI0000025,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713199,VI0000490,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046867930,VI0000010,VI Housing Authority,NA,NA,VI,NA,NA,NA,NA,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047124189,VI0000020,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047151176,VI0000027,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046866860,VI0000153,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046867002,VI0000158,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047150934,VI0000023,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047151158,VI0000026,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046867896,VI0000008,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047151194,VI0000028,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046867663,VI0000004,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046867912,VI0000009,VI Housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049967719,VI3000032,VI Industrial Park I,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,99,1,1,1,1,11,3,Yes,4,0,0,NA,NA,NA,0,0
+SDWA,110050675140,VI3000119,VI Industrial Park II,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050624794,VI1000057,VI Medical Foundation,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,99,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110071767675,VI1000319,VI Montessori International Academy,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,25,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110011749858,VI0000245,VI Montessori School 1,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,110,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110071769018,VI1000318,VI Montessori School 2 (Bldg. 8),NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,25,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110071767739,VI1000358,VI Montessori School The Pods,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071769014,VI3000542,VI National Guard (Sprat Hall Facility),NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767857,VI3000548,VI National Guard - JFHQ,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,25,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110006883658,VI3000067,VI National Guard - Jackson Armory,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,434,1,0,0,0,5,0,No,1,0,0,NA,NA,NA,0,1
+SDWA,110006883658,VI3000461,VI National Guard - PFO,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,40,1,1,0,1,7,2,No,2,0,0,NA,NA,NA,0,1
+SDWA,110071767726,VI3000556,VI National Guard - RTI,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,25,1,1,0,1,8,1,No,2,0,0,NA,NA,NA,0,0
+SDWA,110037079149,VI1000034,VI National Guard Armory - STT,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,130,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049950914,VI0000444,VI National Park Service,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,40,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110008203247,VI0000264,VI Port Authority (Airport),NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,2500,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110071767830,VI1000338,VI Port Authority (Red Hook Terminal),NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,25,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110008203247,VI0000498,VI Port Authority (admin Bldg.),NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,125,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049767310,VI0000294,VI Port Authority (govt),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,700,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110000773191,VI0000416,VI Rum - Plant,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Non-Transient non-community system,85,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110072352905,VI3000563,VI Rum Admin Bldg,NA,NA,VI,NA,NA,NA,NA,TRUE,Transient non-community system,77,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110000773191,VI0000415,VI Rum- Pavilion,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,43,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049780689,VI3000081,VI Wapa - La Vallee - Stx,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110072135717,VI0000417,VI Water & Power Stx (plant),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,150,0,0,0,0,0,0,No,0,0,2,2024-08-12,NA,NA,0,0
+SDWA,110046867823,VI0000006,VI housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047124081,VI0000017,VI housing Authority,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951370,VI1000225,VICM Bowling Center,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767723,VI1000312,VICM Bowling Center,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049787307,VI1000177,Vessup Bay Marina,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,32,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050523714,VI0000475,"Vialet Villa #2,t93a",NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049943059,VI0000255,"Vialet,s Villa T9",NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,210,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839519,VI1000150,Victors Hideout,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,46,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049783105,VI1000045,Villa Blanca Hotel,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,10,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110016662262,VI0000413,Villa La Reine Shopping Center,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,201,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050675088,VI3000116,Villa Madeleine,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,65,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050691391,VI0000397,Villa Morales Bar and Restaurant,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,55,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050668817,VI1000007,Vincents On The Bay,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050702824,VI0000440,Vinces Place C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049839573,VI1000155,Virgilios Restaurant,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,608,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047247653,VI1000208,Virgin Beverage,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,1500,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071768976,VI1000212,Virgin Beverage Standpipe (Rix-Skis Inc.),NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713411,VI0000502,Virgin Island Hotel T158,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767902,VI1000010,Virgin Water - J and R Express,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012831944,VI0000080,Vista Mar Apartments (large),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,35,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012831962,VI0000081,"Vista Mar Apartments, (small)",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071769009,VI1000282,Vitelco (Repair Trailer),NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951432,VI1000285,Vitelco Central Office,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049787003,VI0000418,Vitraco Mall Inc.,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,250,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951405,VI1000283,Viya Warehouse,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,25,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110071768956,VI1000307,Voyage of St. John,NA,NA,VI,NA,NA,NA,NA,FALSE,Non-Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050637389,VI0000382,W V I Ltd C-122,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,35,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110072079202,VI1000700,Walter IM Hodge Pavillion,NA,NA,VI,NA,NA,NA,NA,TRUE,Community water system,633,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110042402218,VI0000057,"Walter Im Hodge Pavillion, Vih",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,500,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012881694,VI0000123,Warren E. Brown Apartments,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,700,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049787049,VI0000420,Watches Inc C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110010408558,VI0000554,Water And Power Authority - STJ,NA,NA,VI,NA,NA,NA,St. John,FALSE,Community water system,4000,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110072135720,VI0000443,Water And Power Authority - STT,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,34000,1,1,0,1,7,0,No,1,0,1,2025-12-12,NA,NA,1,0
+SDWA,110072135717,VI0000097,Water And Power Authority - STX,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Community water system,35000,1,1,0,1,7,0,No,1,0,2,2024-08-12,NA,NA,1,0
+SDWA,110049926210,VI0000043,Water Gate Villa T99,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047225285,VI0000086,Water Gut Homes (bldg 7),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,31,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047225285,VI0000085,Water Gut Homes C-169c Bldg 5,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,32,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047225285,VI0000087,Water Gut Homes C-169e Bldg 9,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,36,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767713,VI1000345,Water Point,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,25,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050523750,VI0000479,Watergate East - Bldg. 14,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,107,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049926194,VI0000042,"Watergate East - Bldg. 15,16,17",NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,133,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046868494,VI0000476,Watergate East - Bldg.10,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,125,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046868537,VI0000477,Watergate East - Bldg.11,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,125,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110046868617,VI0000478,Watergate East - Bldg.12,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,125,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071768958,VI1000322,Watergate East - RO,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,25,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110024279029,VI1000046,Watergate West B-18 Sea Cliff Villas,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,61,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110024279029,VI1000119,Watergate West B-20 Sea Cliff Villas,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,45,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022501498,VI1000047,Watergate West B-21 Sea Cliff Villas,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,45,1,1,0,1,12,0,No,2,0,0,NA,NA,NA,0,0
+SDWA,110024279029,VI1000048,Watergate West B-22 Sea Cliff Villas,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,35,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110024279029,VI1000120,Watergate West B-23 Sea Cliff Villas,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,40,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110024279029,VI1000121,Watergate West B-24 Sea Cliff Villas,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Community water system,34,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110047225285,VI0000088,Watergut Homes (bldg 10),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,150,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047225285,VI0000083,Watergut Homes (bldg 101),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,69,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047225285,VI0000084,Watergut Homes (bldg 103),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,45,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047225285,VI0000089,Watergut Homes (bldg 111),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,47,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047225285,VI0000090,Watergut Homes (bldg 112),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,38,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110064626007,VI0000421,Waves At Cane Bay,NA,NA,VI,NA,NA,NA,St. Croix,TRUE,Transient non-community system,31,1,1,0,0,8,5,No,2,0,0,NA,NA,NA,0,0
+SDWA,110049787021,VI0000419,Way Side Bar C-1,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,35,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050675104,VI3000117,We Care Child Development Cent,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,57,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050736520,VI3000061,Wendys (fsted),NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Non-Transient non-community system,150,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110024279136,VI0000261,Weslyan Academy School,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,295,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049942997,VI0000253,West Indian Company,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,880,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110049924392,VI0000287,West Indian Kitchen Rest T1,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110008202578,VI0000082,West Indies,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,45,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022879312,VI2000022,Westin Resort St. John,NA,NA,VI,NA,NA,NA,St. John,TRUE,Non-Transient non-community system,350,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110010135102,VI0000095,Westin St. Thomas,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,750,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110022879287,VI1000291,Wharfside Village Lp,NA,NA,VI,NA,NA,NA,St. John,TRUE,Non-Transient non-community system,350,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050668504,VI0000275,Wheatley Shopping I,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,575,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049951511,VI1000289,Wheatley Shopping II,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110012831793,VI0000070,"Whim Gardens, Viha",NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,103,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767839,VI1000315,Wilhelm George Head Starts I and II,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050668540,VI0000277,Windward Passage-Holiday Inn,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,306,1,1,0,1,7,0,No,1,0,0,NA,NA,NA,0,0
+SDWA,110050637744,VI1000137,Winston Rayco Center,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,125,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713457,VI0000505,Winston Raymo Center,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050523215,VI0000467,Yacht Club,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110071767904,VI1000357,Yacht Haven,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049943399,VI0000589,Yeeyin Chinese Rest. J38,NA,NA,VI,NA,NA,NA,NA,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049782918,VI1000036,Youth Multi Purpose Center,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Non-Transient non-community system,60,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050524269,VI1000610,Youth Rehabilitation Cent C172,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Transient non-community system,35,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049957203,VI0000610,Youth Rehabilitation Center,NA,NA,VI,NA,NA,NA,St. Croix,FALSE,Community water system,51,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050624954,VI1000070,Yvonne Bowski Elem.,NA,NA,VI,NA,NA,NA,St. Thomas,TRUE,Non-Transient non-community system,440,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050523876,VI0000483,NA,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050523821,VI0000482,NA,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,25,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713117,VI0000485,NA,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,30,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954313,VI0000516,NA,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110049954572,VI0000526,NA,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,50,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110047291989,VI0000534,NA,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Community water system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050523910,VI0000484,NA,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,100,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0
+SDWA,110050713171,VI0000489,NA,NA,NA,VI,NA,NA,NA,St. Thomas,FALSE,Transient non-community system,200,0,0,0,0,0,0,No,0,0,0,NA,NA,NA,0,0

@@ -1,0 +1,4 @@
+GEOID,NAME,state,county,tract,island,total_pop,poverty_denom,poverty_num,poverty_rate,median_hhinc,race_total,race_black,race_white,race_asian,race_aian,race_other,race_multi,hisp_num,hisp_denom,pct_black,pct_white,pct_non_white,pct_hisp,pct_other_race
+78010990000,"Census Tract 9900, St. Croix Island, United States Virgin Islands",78,010,990000,St. Croix,0,0,0,NA,NA,0,0,0,0,0,0,0,0,0,NA,NA,NA,NA,NA
+78020990000,"Census Tract 9900, St. John Island, United States Virgin Islands",78,020,990000,St. John,0,0,0,NA,NA,0,0,0,0,0,0,0,0,0,NA,NA,NA,NA,NA
+78030990000,"Census Tract 9900, St. Thomas Island, United States Virgin Islands",78,030,990000,St. Thomas,0,0,0,NA,NA,0,0,0,0,0,0,0,0,0,NA,NA,NA,NA,NA
