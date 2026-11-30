@@ -1,0 +1,4 @@
+pws_type,n,any_viol,pct_any,curr_viol,pct_curr,health_viol,pct_health,snc,serious,fea,iea
+Community water system,77,65,84.4,44,57.1,44,57.1,3,3,2,0
+Non-Transient non-community system,94,75,79.8,66,70.2,65,69.1,12,12,0,4
+Transient non-community system,84,35,41.7,20,23.8,16,19,3,3,1,1

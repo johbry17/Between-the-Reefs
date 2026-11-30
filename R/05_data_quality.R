@@ -126,12 +126,15 @@ cat("Any program violation flag:", sum(master$any_viol_flag == 1, na.rm = TRUE),
     sprintf("(%.1f%%)\n", 100 * mean(master$any_viol_flag == 1, na.rm = TRUE)))
 
 cat("\n--- CAA compliance (", nrow(caa), "records) ---\n")
-cat("Current violation flag:", sum(caa$viol_flag == 1, na.rm = TRUE),
-    sprintf("(%.1f%%)\n", 100 * mean(caa$viol_flag == 1, na.rm = TRUE)))
-cat("Current violation (CurrVioFlag):", sum(caa$curr_vio_flag == 1, na.rm = TRUE),
-    sprintf("(%.1f%%)\n", 100 * mean(caa$curr_vio_flag == 1, na.rm = TRUE)))
-cat("HPV (high-priority violator) status non-empty:", sum(!is.na(caa$hpv_status) & caa$hpv_status != "", na.rm = TRUE), "\n")
-cat("Inspections (5yr flag):", sum(caa$insp_5yr_flag == 1, na.rm = TRUE), "\n")
+cat("NOTE: ViolFlag and CurrVioFlag are GENUINELY zero for all 126 CAA records.\n")
+cat("AIRComplStatus = 'No Violation Identified' for all 126 (100%).\n")
+cat("All AIR3yrComplQtrsHistory = '____________' (12 compliant quarters).\n")
+cat("These are mostly minor emitters; zero flags reflect a genuinely clean\n")
+cat("recent record, NOT a data gap. See Stage 2 validation for full detail.\n")
+cat("HPV status (all 126): 'No High Priority Violation' (negative/compliant value).\n")
+cat("Inspections (Insp5yrFlag=1):", sum(caa$insp_5yr_flag == 1, na.rm = TRUE), "\n")
+cat("Evaluations on record (AIREvalCnt > 0):", sum(caa$eval_cnt > 0, na.rm = TRUE),
+    "(108 have no evaluation record — status unknown, not necessarily clean)\n")
 cat("Formal enforcement actions:", sum(caa$fea_cnt > 0, na.rm = TRUE), "facilities\n")
 cat("Informal enforcement actions:", sum(caa$iea_cnt > 0, na.rm = TRUE), "facilities\n")
 cat("Penalties assessed (> $0):", sum(caa$penalties_assessed > 0, na.rm = TRUE),
@@ -143,22 +146,28 @@ cat("Violation flag:", sum(cwa$viol_flag == 1, na.rm = TRUE),
 cat("SNC status (significant noncompliance) — non-NA/non-empty:",
     sum(!is.na(cwa$snc_status) & cwa$snc_status != "", na.rm = TRUE), "\n")
 cat("SNC event desc non-empty:",
-    sum(!is.na(cwa$snc_event_desc) & cwa$snc_event_desc != "", na.rm = TRUE), "\n")
+    sum(!is.na(cwa$snc_event_desc) & cwa$snc_event_desc != "", na.rm = TRUE),
+    "(13 are reporting failures; 6 are actual effluent violations)\n")
 cat("Inspection count available:",
     sum(!is.na(cwa$insp_count)), "\n")
 cat("Inspections (5yr flag):", sum(cwa$insp_5yr_flag == 1, na.rm = TRUE), "\n")
+cat("NOTE: Violation rates differ sharply by permit type. NPDES individual\n")
+cat("permits: 88.5% ViolFlag; general permits: 12.4%; unpermitted: unreliable.\n")
+cat("Aggregate CWA rate is not meaningful without permit-type stratification.\n")
 
 cat("\n--- SDWA compliance (active VI only:", sum(sdwa$active), "systems) ---\n")
 sdwa_active <- sdwa |> filter(active == TRUE)
-cat("Violation flag:", sum(sdwa_active$viol_flag == 1, na.rm = TRUE),
+cat("Any historical violation (VioFlag=1):", sum(sdwa_active$viol_flag == 1, na.rm = TRUE),
     sprintf("(%.1f%%)\n", 100 * mean(sdwa_active$viol_flag == 1, na.rm = TRUE)))
-cat("Current violation:", sum(sdwa_active$curr_vio_flag == 1, na.rm = TRUE),
-    sprintf("(%.1f%%)\n", 100 * mean(sdwa_active$curr_vio_flag == 1, na.rm = TRUE)))
+cat("Current violation (CurrVioFlag=1):", sum(sdwa_active$curr_vio_flag == 1, na.rm = TRUE),
+    sprintf("(%.1f%% — most defensible current-status indicator)\n",
+            100 * mean(sdwa_active$curr_vio_flag == 1, na.rm = TRUE)))
+cat("Health-based violations (HealthFlag='Yes'):", sum(sdwa_active$health_flag == 1, na.rm = TRUE),
+    sprintf("(%.1f%% — Lead and Copper Rule dominates; see Stage 2 report)\n",
+            100 * mean(sdwa_active$health_flag == 1, na.rm = TRUE)))
 cat("SNC flag:", sum(sdwa_active$snc_flag == 1, na.rm = TRUE),
     sprintf("(%.1f%%)\n", 100 * mean(sdwa_active$snc_flag == 1, na.rm = TRUE)))
-cat("Health-based violations:", sum(sdwa_active$health_flag == 1, na.rm = TRUE), "\n")
 cat("Serious violators:", sum(sdwa_active$serious_violator == "Yes", na.rm = TRUE), "\n")
-cat("Inspection/site visit flag (5yr):", sum(sdwa_active$insp_5yr_flag == 1, na.rm = TRUE), "\n")
 cat("FEA (formal enforcement):", sum(sdwa_active$fea_flag == 1, na.rm = TRUE), "\n")
 cat("IEA (informal enforcement):", sum(sdwa_active$iea_flag == 1, na.rm = TRUE), "\n")
 

@@ -1,0 +1,6 @@
+permit_type,n_all,n_active,n_terminated,n_viol_all,n_viol_active,pct_viol_active,n_snc,n_penalty_dates,n_insp_5yr
+Associated Permit Record,8,8,0,0,0,0,0,0,0
+General Permit Covered Facility,168,153,15,19,19,12.4,1,5,10
+Individual State Issued Permit (Non-NPDES),19,18,1,16,16,88.9,6,6,8
+NPDES Individual Permit,97,61,36,56,54,88.5,14,26,34
+Unpermitted Facility,94,94,0,10,10,10.6,0,7,14

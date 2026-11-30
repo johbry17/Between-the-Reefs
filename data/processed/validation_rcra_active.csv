@@ -1,0 +1,11 @@
+rcra_universe,compl_status,n,snc,any_insp,any_fea,any_iea
+LQG,No Violation Identified,13,0,2,0,1
+LQG,Violation,1,0,1,0,1
+Legacy TSDF,No Violation Identified,1,0,0,0,0
+Other,No Violation Identified,31,0,0,0,0
+Other,Significant Noncomplier,1,1,0,0,0
+SQG,No Violation Identified,11,0,3,0,2
+SQG,Significant Noncomplier,1,1,1,1,0
+SQG,Violation,1,0,1,0,1
+Transporter,No Violation Identified,17,0,1,0,1
+VSQG,No Violation Identified,41,0,0,0,0

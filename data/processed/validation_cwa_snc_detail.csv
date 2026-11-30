@@ -1,0 +1,22 @@
+fac_name,echo_id,island,permit_type,active,snc_status,snc_event_desc,qtrs_with_snc,insp_count,days_last_insp,last_penalty_date
+BOLONGO BEACH RESORT,VI0080012,St. Thomas,NPDES Individual Permit,TRUE,Compliance/Permit Schedule - Violations,SNC Schedule Event Violation,10,3,145,2018-01-11
+BORDEAUX WTP,VI0039977,St. Thomas,Individual State Issued Permit (Non-NPDES),TRUE,Failure to Report DMR - Not Received,SNC DMR Non-Receipt Violation,8,2,733,2000-12-14
+CALABASH BOOM HOUSING,VI0080055,St. John,NPDES Individual Permit,TRUE,Failure to Report DMR - Not Received,SNC DMR Non-Receipt Violation,9,4,1574,NA
+CANEEL BAY INC.,VI0039837,St. John,NPDES Individual Permit,TRUE,Failure to Report DMR - Not Received,SNC DMR Non-Receipt Violation,8,1,157,2015-05-26
+CHENAY BAY BEACH RESORT,VI0050199,St. Croix,Individual State Issued Permit (Non-NPDES),TRUE,Failure to Report DMR - Not Received,SNC DMR Non-Receipt Violation,8,0,2839,2016-02-22
+COMPASS POINT MARINA INC.,VI0040401,St. Thomas,NPDES Individual Permit,TRUE,Failure to Report DMR - Not Received,SNC DMR Non-Receipt Violation,5,0,2995,2015-12-18
+CORAL WORLD VI INC.,VI0040291,St. Thomas,NPDES Individual Permit,TRUE,Failure to Report DMR - Not Received,SNC DMR Non-Receipt Violation,4,0,2994,2016-08-24
+COWPET BAY WEST,VI0039853,St. Thomas,NPDES Individual Permit,TRUE,Failure to Report DMR - Not Received,SNC DMR Non-Receipt Violation,8,0,1963,2017-01-23
+HOVENSA LLC,VI0000019,St. Croix,NPDES Individual Permit,TRUE,Compliance/Permit Schedule - Violations,SNC Schedule Event Violation,10,0,2025,NA
+JOSEPH JOHN MARKUS TRUST,VI0080098,St. John,NPDES Individual Permit,TRUE,Effluent - Monthly Average Limit,SNC Effluent Violation Monthly Average,2,0,3580,NA
+LAKE'S WATER SERVICE,VI0040738,NA,NPDES Individual Permit,TRUE,Failure to Report DMR - Not Received,SNC DMR Non-Receipt Violation,5,0,2763,2015-10-28
+MAGEN'S BAY MANAGEMENT,VI0040801,St. Thomas,NPDES Individual Permit,TRUE,Failure to Report DMR - Not Received,SNC DMR Non-Receipt Violation,7,1,1573,NA
+MAGEN'S JUNCTION APARTMENTS,VI0090614,St. Thomas,NPDES Individual Permit,TRUE,Failure to Report DMR - Not Received,SNC DMR Non-Receipt Violation,6,1,1573,NA
+MANGROVE LAGOON,VI0002003,St. Thomas,NPDES Individual Permit,TRUE,Failure to Report DMR - Not Received,SNC DMR Non-Receipt Violation,12,7,733,2003-09-15
+MARKET SQUARE EAST,VI0040746,NA,Individual State Issued Permit (Non-NPDES),TRUE,Effluent - Monthly Average Limit,SNC Effluent Violation Monthly Average,8,0,2880,2016-05-31
+SECRET HARBOUR BEACH RESORT,VI0040398,NA,NPDES Individual Permit,TRUE,Effluent - Non-monthly Average Limit,SNC Effluent Violation Non-Monthly Average,6,0,2764,NA
+SOUTHGATE COURTYARD VILLAS,VI0050288,St. Croix,Individual State Issued Permit (Non-NPDES),TRUE,Effluent - Monthly Average Limit,SNC Effluent Violation Monthly Average,3,0,2840,NA
+"SPARTAN PRODUCTS, LLC.",VIR050013,St. Croix,General Permit Covered Facility,TRUE,Effluent - Monthly Average Limit,SNC Effluent Violation Monthly Average,12,1,1483,NA
+"TAMARIND REEF RESORT & MARINA, INC",VI0050202,NA,Individual State Issued Permit (Non-NPDES),TRUE,Failure to Report DMR - Not Received,SNC DMR Non-Receipt Violation,6,2,243,NA
+V.I. WATER & POWER AUTHORITY,VI0000051,St. Croix,NPDES Individual Permit,TRUE,Effluent - Monthly Average Limit,SNC Effluent Violation Monthly Average,12,3,669,NA
+WATER BAY VILLAGE CONDOMINIUMS,VI0001215,St. Thomas,Individual State Issued Permit (Non-NPDES),TRUE,Failure to Report DMR - Not Received,SNC DMR Non-Receipt Violation,11,1,1572,NA
