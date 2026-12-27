@@ -89,7 +89,13 @@ section("2. CWA — reconciliation and indicator defensibility")
 subsect("Record structure")
 cat("Total CWA records:", nrow(cwa), "\n")
 cat("Unique FRS IDs (across all CWA records):", n_distinct(cwa$frs_id), "\n")
-cat("FRS IDs with multiple active permits (28 FRS IDs, up to 3 permits each):", 28, "\n")
+multi_active_cwa <- cwa |>
+  filter(active == TRUE) |>
+  group_by(frs_id) |>
+  summarise(n_permits = n(), .groups = "drop") |>
+  filter(n_permits > 1)
+cat("FRS IDs with multiple active permits:", nrow(multi_active_cwa),
+    "(max permits per FRS:", max(multi_active_cwa$n_permits, na.rm = TRUE), ")\n")
 cat("\nActive/terminated breakdown:\n")
 cat("  Active:     ", sum(cwa$active), "records,",
     cwa |> filter(active) |> pull(frs_id) |> n_distinct(), "unique FRS IDs\n")
@@ -115,7 +121,8 @@ cwa |>
   print()
 
 subsect("SNC breakdown: reporting failures vs. discharge violations")
-cat("Total SNC records (all CWA):", 21, "\n")
+cat("Total SNC records (all CWA):",
+    sum(!is.na(cwa$snc_status) & cwa$snc_status != ""), "\n")
 cat("\nSNC event type breakdown:\n")
 print(sort(table(cwa$snc_event_desc[!is.na(cwa$snc_event_desc) & cwa$snc_event_desc!=""]),
            decreasing=TRUE))
@@ -140,17 +147,17 @@ cat("The ECHO enforcement case API returned HTTP 500. Penalty amounts cannot\n")
 cat("be reliably retrieved at this time.\n")
 cat("'CWPInformalEnfActCount' = 0 for all 386 records (column populated, all zero).\n")
 
-subsect("Analytically defensible CWA subsets")
-cat("1. NPDES Individual Permits (active): 61 permits, 54 with ViolFlag (88.5%)\n")
-cat("   Of which: 14 have SNC status; 13/21 total SNC are reporting failures.\n")
-cat("   Most defensible sub-indicator: SNC Effluent Violations (6 facilities)\n")
-cat("2. Individual State Permits (active): 18 permits, 16 with ViolFlag (88.9%)\n")
-cat("   6 have SNC status\n")
-cat("3. General Permits (active): 153 permits, 19 with ViolFlag (12.4%)\n")
-cat("4. Unpermitted facilities: 94 records; compliance status is UNRELIABLE\n")
-cat("   (No NPDES permit issued — these may be exempt or in process)\n")
-cat("5. 'Associated Permit Records' (8): wastewater residuals/sludge permits\n")
-cat("   linked to their primary permit; compliance driven by primary permit.\n")
+subsect("Analytically defensible CWA subsets — computed from data")
+cwa_by_type_live <- cwa |>
+  group_by(permit_type) |>
+  summarise(
+    n_active  = sum(active, na.rm=TRUE),
+    n_viol    = sum(viol_flag==1 & active, na.rm=TRUE),
+    pct_viol  = round(100 * sum(viol_flag==1 & active, na.rm=TRUE) / max(sum(active, na.rm=TRUE), 1), 1),
+    n_snc     = sum(!is.na(snc_status) & snc_status != "", na.rm=TRUE),
+    .groups   = "drop"
+  )
+print(cwa_by_type_live)
 
 # ======================================================================
 # 3. SDWA — DENOMINATOR, BREAKDOWN, AND INTERPRETATION
@@ -158,22 +165,26 @@ cat("   linked to their primary permit; compliance driven by primary permit.\n")
 section("3. SDWA — denominator, breakdown, and interpretation")
 
 subsect("What 'active' means in SDWA context")
-cat("255 active USVI water systems of three types:\n")
-cat("  Community water system (CWS):                 ", 77,
+n_sdwa_active <- nrow(sdwa)
+n_cws  <- sum(sdwa$pws_type == "Community water system", na.rm = TRUE)
+n_ntnc <- sum(sdwa$pws_type == "Non-Transient non-community system", na.rm = TRUE)
+n_tnc  <- sum(sdwa$pws_type == "Transient non-community system", na.rm = TRUE)
+cat(n_sdwa_active, "active USVI water systems of three types:\n")
+cat("  Community water system (CWS):                 ", n_cws,
     "— serve permanent residents year-round\n")
-cat("  Non-Transient non-community (NTNC):           ", 94,
+cat("  Non-Transient non-community (NTNC):           ", n_ntnc,
     "— serve same people >6 months/yr but not residents (schools, offices)\n")
-cat("  Transient non-community (TNC):                ", 84,
+cat("  Transient non-community (TNC):                ", n_tnc,
     "— serve different people each day (hotels, gas stations, marinas)\n")
 
 subsect("Current vs historical violations")
-cat("Any historical violation (VioFlag=1):  ", sum(sdwa$viol_flag==1), "/255 (",
+cat("Any historical violation (VioFlag=1):  ", sum(sdwa$viol_flag==1), "/", n_sdwa_active, "(",
     round(100*mean(sdwa$viol_flag==1), 1), "%)\n")
-cat("Current violation (CurrVioFlag=1):     ", sum(sdwa$curr_vio_flag==1), "/255 (",
+cat("Current violation (CurrVioFlag=1):     ", sum(sdwa$curr_vio_flag==1), "/", n_sdwa_active, "(",
     round(100*mean(sdwa$curr_vio_flag==1), 1), "%)\n")
-cat("Health-based violation (HealthFlag):   ", sum(sdwa$health_flag==1), "/255 (",
+cat("Health-based violation (HealthFlag):   ", sum(sdwa$health_flag==1), "/", n_sdwa_active, "(",
     round(100*mean(sdwa$health_flag==1), 1), "%)\n")
-cat("SNC (significant noncompliance):       ", sum(sdwa$snc_flag==1), "/255 (",
+cat("SNC (significant noncompliance):       ", sum(sdwa$snc_flag==1), "/", n_sdwa_active, "(",
     round(100*mean(sdwa$snc_flag==1), 1), "%)\n")
 cat("Serious violators:                     ", sum(sdwa$serious_violator=="Yes", na.rm=TRUE), "\n")
 
@@ -188,7 +199,9 @@ contam <- sdwa_raw_vi |>
 cat("Current violation rule frequency (by water system count):\n")
 print(sort(table(contam$rule), decreasing=TRUE))
 
-cat("\nLead and Copper Rule systems:", 125, "(49% of all 255 active systems)\n")
+n_lcr_systems <- length(unique(contam$PWSId[grepl("LEAD AND COPPER|Lead and Copper", contam$rule, ignore.case=TRUE)]))
+cat("\nLead and Copper Rule systems:", n_lcr_systems, 
+    "(", round(100 * n_lcr_systems / n_sdwa_active, 0), "% of all", n_sdwa_active, "active systems)\n")
 cat("NOTE: LCR violations in ECHO typically indicate:\n")
 cat("  - Failure to meet action levels for lead/copper at the tap\n")
 cat("  - Failure to implement required corrosion control treatment\n")
@@ -197,8 +210,14 @@ cat("  - Failure to meet monitoring/sampling requirements\n")
 cat("ECHO does not distinguish which LCR violation type is recorded here.\n")
 
 subsect("Population served — arithmetic and interpretation")
-cat("Total pop_served across active systems:", format(122074, big.mark=","), "\n")
-cat("USVI 2020 total population:            ", format(87146,  big.mark=","), "\n")
+cat("Total pop_served across active systems:",
+    format(sum(as.numeric(sdwa_raw_vi$PopulationServedCount), na.rm=TRUE), big.mark=","), "\n")
+tracts_data <- tryCatch(
+  read_csv("data/processed/census_tracts_table.csv", show_col_types=FALSE),
+  error = function(e) NULL
+)
+usvi_pop_val <- if (!is.null(tracts_data)) sum(tracts_data$total_pop, na.rm=TRUE) else 87146L
+cat("USVI 2020 total population:            ", format(usvi_pop_val, big.mark=","), "\n")
 cat("Why sum > USVI pop:\n")
 cat("  - Transient systems report max daily visitors, not residents\n")
 cat("  - Overlapping service areas cause double-counting of permanent residents\n")

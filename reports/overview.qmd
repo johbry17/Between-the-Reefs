@@ -1,0 +1,130 @@
+---
+title: "Overview"
+subtitle: "Environmental regulation and compliance in the U.S. Virgin Islands"
+---
+
+```{r}
+#| label: setup
+#| echo: false
+#| message: false
+#| warning: false
+
+library(dplyr)
+library(readr)
+library(stringr)
+
+sdwa      <- read_csv("../data/processed/sdwa_clean.csv",    show_col_types = FALSE)
+sdwa_raw  <- read_csv("../data/raw/echo_sdwa_vi.csv",        show_col_types = FALSE)
+caa       <- read_csv("../data/raw/echo_caa_vi.csv",         show_col_types = FALSE)
+cwa       <- read_csv("../data/processed/cwa_clean.csv",     show_col_types = FALSE)
+rcra      <- read_csv("../data/processed/rcra_clean.csv",    show_col_types = FALSE)
+master    <- read_csv("../data/processed/facility_master.csv", show_col_types = FALSE)
+tracts    <- read_csv("../data/processed/census_tracts_table.csv", show_col_types = FALSE)
+
+sdwa_active <- sdwa |> filter(active == TRUE)
+sdwa_raw_vi <- sdwa_raw |> filter(StateCode == "VI", PWSActivityDesc == "Active")
+
+n_active_sdwa    <- nrow(sdwa_active)
+n_health_viol    <- sum(sdwa_active$health_flag == 1, na.rm = TRUE)
+pct_health_viol  <- round(100 * n_health_viol / n_active_sdwa, 0)
+n_curr_viol      <- sum(sdwa_active$curr_vio_flag == 1, na.rm = TRUE)
+
+# VIWAPA: match the pattern used in 07_validation_report.R
+viwapa <- sdwa_raw_vi |>
+  filter(str_detect(str_to_upper(PWSName), "WATER.*POWER|WAPA"))
+viwapa_pop  <- sum(as.numeric(viwapa$PopulationServedCount), na.rm = TRUE)
+usvi_pop    <- sum(tracts$total_pop, na.rm = TRUE)
+viwapa_pct  <- round(100 * viwapa_pop / usvi_pop, 0)
+
+# CWA NPDES individual
+cwa_npdes      <- cwa |> filter(str_detect(permit_type, "NPDES Individual"), active == TRUE)
+n_npdes        <- nrow(cwa_npdes)
+n_npdes_viol   <- sum(cwa_npdes$viol_flag == 1, na.rm = TRUE)
+pct_npdes_viol <- round(100 * n_npdes_viol / n_npdes, 1)
+
+# RCRA
+rcra_active    <- rcra |> filter(active == TRUE)
+n_rcra_active  <- nrow(rcra_active)
+n_rcra_clean   <- sum(rcra_active$compl_status == "No Violation Identified", na.rm = TRUE)
+pct_rcra_clean <- round(100 * n_rcra_clean / n_rcra_active, 1)
+
+# CAA
+n_caa         <- nrow(caa)
+n_caa_major   <- sum(caa$AIRMajorFlag == "Y", na.rm = TRUE)
+n_caa_no_eval <- sum(is.na(caa$AIREvalCnt) | caa$AIREvalCnt == 0)
+ritz          <- caa |> filter(AIRPenalties > 0)
+ritz_penalty  <- if (nrow(ritz) > 0) format(max(ritz$AIRPenalties, na.rm = TRUE), big.mark = ",") else "0"
+
+n_facilities  <- nrow(master)
+```
+
+The U.S. Virgin Islands holds a peculiar position in the American environmental regulatory system. Its `r format(usvi_pop, big.mark=",")` residents are U.S. citizens. Its industries, waterways, and drinking water systems are subject to federal environmental law. But it's a territory, not a state, and the practical machinery of oversight—staffing, enforcement capacity, infrastructure funding—operates under different pressures than it does in the fifty states.
+
+This field note examines four federal environmental regulatory programs in the USVI using EPA's ECHO database: the Clean Air Act, the Clean Water Act, the Safe Drinking Water Act, and the Resource Conservation and Recovery Act. The data were retrieved in November 2026 and cover `r format(n_facilities, big.mark=",")` unique regulated facilities.
+
+---
+
+## The water
+
+The sharpest finding in the data concerns drinking water.
+
+Of `r n_active_sdwa` active water systems in ECHO, `r n_health_viol`—`r pct_health_viol` percent—carry current violations under health-based regulatory standards. The dominant driver, by a wide margin, is the federal Lead and Copper Rule: a standard requiring utilities to monitor lead and copper concentrations at the tap and to maintain corrosion control treatment that keeps those concentrations below action levels.
+
+::: {.light-content}
+![Health-based violation rates by USVI water system category. Community water systems—which serve permanent residents year-round—have a 57% health-based violation rate. Non-transient non-community systems (schools, offices, facilities with the same users daily) are at 69%. Transient systems (hotels, marinas) are at 19%.](../figures/light/sdwa_violations.png){fig-alt="Horizontal bar chart showing health-based violation rates by water system type" width="100%"}
+:::
+::: {.dark-content}
+![Health-based violation rates by USVI water system category.](../figures/dark/sdwa_violations.png){fig-alt="Horizontal bar chart showing health-based violation rates by water system type." width="100%"}
+:::
+
+Crucially, both of the territory's main public water utilities are among those in violation. The Virgin Islands Water and Power Authority (VIWAPA) operates separate water systems on St. Thomas and St. Croix, collectively serving approximately `r format(viwapa_pop, big.mark=",")` people—roughly `r viwapa_pct` percent of the USVI's 2020 population. Both systems carry current compliance failures under Lead and Copper Rule requirements.
+
+What this means concretely is worth stating carefully. The Lead and Copper Rule can be violated in several ways: failure to conduct required monitoring; failure to maintain corrosion control treatment; failure to replace lead service lines on the regulatory schedule; or exceedance of action levels at monitored taps. ECHO's facility-level data records the rule category but does not distinguish which sub-type applies. The finding is regulatory, not epidemiological—it documents compliance failures, not measured exposure levels.
+
+The significance is real nonetheless. These requirements exist because lead in drinking water poses a serious health risk, particularly to children, and they carry specific regulatory weight under federal law. When both utilities serving roughly `r viwapa_pct` percent of USVI residents have documented compliance failures under those requirements, that is a governance finding worth attending to regardless of the specific violation sub-type.
+
+The pattern holds across system types. Among the 77 community water systems in ECHO, 57 percent carry health-based violations. Among the 94 non-transient non-community systems (schools, offices), the rate reaches 69 percent.
+
+---
+
+## Clean water permits: a nuanced picture
+
+Clean Water Act compliance data are harder to summarize honestly—and that difficulty is itself informative.
+
+The ECHO database shows `r n_npdes` active NPDES individual permits in the USVI, the most stringently regulated permit category. Of those, `r n_npdes_viol` (`r pct_npdes_viol`%) carry a violation flag. For individual state-issued permits, the rate is similar. That sounds alarming. But the nature of the violations matters enormously.
+
+Of the 21 records with significant noncompliance status across all active CWA permit types, 13 are DMR non-receipt violations—the facility failed to submit a required Discharge Monitoring Report on time. Only 6 involve documented exceedances of actual effluent discharge limits.
+
+Failure to file required monitoring reports is a genuine regulatory violation. Persistent paperwork failures often indicate underlying operational problems worth attention. But they are not the same as confirmed discharge of pollution into USVI waters. The aggregate violation rate is a compliance management metric, not a direct measure of environmental impact.
+
+General permit holders—168 facilities covering smaller operations—show a 12.4% violation rate, consistent with lower regulatory scrutiny.
+
+---
+
+## Air and hazardous materials
+
+For Clean Air Act and hazardous waste regulation, the compliance record is considerably cleaner—with important caveats.
+
+All `r n_caa` CAA-regulated facilities in ECHO show no recorded violation in the most recent twelve quarters. The vast majority are minor sources. `r n_caa_major` qualify as major sources by emission classification. One facility—the Ritz-Carlton—has a recent enforcement penalty of \$`r ritz_penalty` recorded (July 2026), though its current compliance status shows "No Violation Identified," suggesting the underlying violation was resolved.
+
+The important qualifier: `r n_caa_no_eval` of `r n_caa` facilities have no evaluation record in ECHO. The absence of a recorded violation is not the same as a confirmed clean inspection result.
+
+For hazardous waste (RCRA), `r n_rcra_active` active facilities show `r pct_rcra_clean`% with no violation identified. The active universe is dominated by very small quantity generators—auto shops, construction firms, small commercial operations. Two facilities are significant noncompliers.
+
+---
+
+## The limits of regulatory data
+
+ECHO measures whether facilities are meeting permit requirements and reporting correctly. It does not directly measure the environmental conditions that residents experience. It cannot tell you whether tap water contains lead—only whether the utility met its testing and treatment obligations. It cannot capture cumulative exposure from multiple sources or from unregulated activities below permit thresholds.
+
+None of these limits are unique to the USVI. What is distinctive here is the institutional context: a small territory with limited regulatory infrastructure, dependent on the same federal framework as the fifty states, where the gap between what the law requires and what enforcement capacity can deliver may be wider than elsewhere.
+
+---
+
+## What this study adds
+
+The most consequential finding in the data is not dramatic enough to generate headlines but substantive enough to matter: the utilities responsible for most of the territory's drinking water are out of regulatory compliance under lead and copper standards. Whether that reflects temporary disruption, chronic underfunding, infrastructure age, or something else isn't answerable from these data.
+
+What it does say is that the regulatory signal points to the water, consistently and across both major utilities.
+
+The [Analysis](analysis.qmd) page examines each program in detail. The [Data](data.qmd) and [Methods](methods.qmd) pages document sources, pipeline, and analytical decisions.

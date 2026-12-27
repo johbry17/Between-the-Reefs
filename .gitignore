@@ -12,3 +12,6 @@
 # Large or derived outputs that can be reproduced
 # (all current data files are small enough to commit;
 #  add specific large files here if they appear)
+
+/.quarto/
+**/*.quarto_ipynb

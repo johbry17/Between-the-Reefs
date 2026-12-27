@@ -1,0 +1,189 @@
+---
+title: "Methods"
+subtitle: "Research design, data pipeline, and analytical decisions"
+---
+
+```{r}
+#| label: setup
+#| echo: false
+#| message: false
+#| warning: false
+library(readr)
+```
+
+## Research Design
+
+This field note asks a descriptive question: what does publicly available EPA regulatory compliance data reveal about environmental oversight across the four major federal programs in the U.S. Virgin Islands?
+
+The analysis is cross-sectional and descriptive. It maps the regulated universe, characterizes compliance status within each program, and places the regulated facilities in geographic and demographic context using 2020 Census data. It does not test a causal hypothesis, construct a comparison with other jurisdictions, or quantify environmental health outcomes. The appropriate unit of analysis differs by program, and the analyses are not aggregated into a composite environmental burden index.
+
+**Programs covered:** Clean Air Act (CAA), Clean Water Act (CWA), Safe Drinking Water Act (SDWA), Resource Conservation and Recovery Act (RCRA).
+
+**Geographic scope:** All U.S. Virgin Islands facilities returned by EPA ECHO for state code `VI`.
+
+**Temporal scope:** Data retrieved November 2026 (point-in-time snapshot). The 2020 Decennial Census of Island Areas provides demographic context with income/poverty figures from 2019 and population/race figures from April 1, 2020.
+
+---
+
+## Data Pipeline
+
+The pipeline is implemented in R and executes in this order:
+
+| Script | Purpose |
+|--------|---------|
+| `R/01_retrieve_echo.R` | Query ECHO API; save raw CSVs to `data/raw/` |
+| `R/02_clean_echo.R` | Clean all four program datasets; build facility master table |
+| `R/03_retrieve_census.R` | Retrieve tract demographics from Census DHC API; fetch sf geometry |
+| `R/04_spatial_join.R` | Assign facilities to census tracts; compute facility density per tract |
+| `R/07b_save_validation_tables.R` | Generate six validation summary tables as CSVs |
+| `R/08_visualize.R` | Produce light and dark chart exports to `figures/` |
+| `quarto render` | Render the four-page website to `docs/` |
+
+: {tbl-colwidths="[35,65]"}
+
+Validation and investigation scripts (`05_data_quality.R`, `06_validate_compliance.R`, `06b_validate_deeper.R`, `06c_nncr_probe.R`, `07_validation_report.R`) are not part of the production pipeline but document the analytical process. Exploratory scripts prefixed `00_` are early-stage reconnaissance and are not part of either pipeline.
+
+---
+
+## Data Retrieval
+
+### ECHO API
+
+Data were retrieved using the `echor` R package (wrapping the ECHO REST API v3) for CAA, CWA, and SDWA programs. RCRA was retrieved via direct HTTP GET to the ECHO REST service (`rcra_rest_services.get_facility_info`), as `echor` does not provide an RCRA wrapper function.
+
+**CAA:** `echoAirGetFacilityInfo(p_st = "VI", qcolumns = ...)` with an extended column set covering compliance history, enforcement, penalties, inspection counts, and cross-program identifiers. Default `qcolumns` returns only 7 columns; a custom column list of 38 identifiers was required.
+
+**CWA:** Two API calls merged on `SourceID`: the default call (26 columns) and a supplemental call for compliance and permit-status columns not included in the default set. The merge uses `left_join()` preserving all base records.
+
+**SDWA:** `echoSDWGetSystems(p_st = "VI")` returns all systems (active and inactive). A second filter for `StateCode == "VI"` is applied after retrieval to exclude any erroneous non-USVI records.
+
+**RCRA:** Direct ECHO REST API call with `p_st = VI`. The JSON response is parsed with `jsonlite::fromJSON()`. All active and inactive USVI handlers are retrieved.
+
+### Census API
+
+The 2020 Decennial Census of Island Areas for the USVI is queried at the census tract level via `https://api.census.gov/data/2020/dec/dhcvi` with `for=tract:*&in=state:78`. The 13 demographic variables retrieved are defined in `R/03_retrieve_census.R`. Census tract geometry is retrieved from the Census Bureau via `tigris::tracts(state = "VI", year = 2020, cb = TRUE)` (cartographic boundary file).
+
+---
+
+## Data Cleaning
+
+### CAA, CWA, RCRA (`R/02_clean_echo.R`)
+
+Each program dataset is cleaned to a standardized set of columns: `program`, `frs_id`, `echo_id`, `fac_name`, `street`, `city`, `state`, `zip`, `lat`, `lon`, `island`, `active`, `viol_flag`, plus program-specific compliance and enforcement columns.
+
+**Island assignment:** Derived from `FacFIPSCode` (county FIPS prefix: 78010 = St. Croix, 78020 = St. John, 78030 = St. Thomas) with a secondary fallback to county name text matching. This applies to CAA and RCRA. CWA island assignment uses `FacStdCountyName`. SDWA island assignment uses `CountiesServed`.
+
+**Active flag:** Defined per program:
+- CAA: `AIRStatus` does not contain "not operating," "closed," "inactive," "shutdown," or "revoked"
+- CWA: `CWPTerminationDate` is NA (permit not terminated)
+- SDWA: `PWSActivityDesc == "Active"`
+- RCRA: `RCRAStatus` starts with "Active"
+
+**Violation flag:** Standardized to `viol_flag = 1` for any recorded violation, 0 for no violation identified, NA for missing compliance status. For RCRA: `compl_status == "No Violation Identified"` → 0; blank → NA; otherwise → 1.
+
+### SDWA (`R/02_clean_echo.R`)
+
+SDWA records represent public water systems, not industrial facilities. SDWA systems lack geographic coordinates in ECHO; `lat` and `lon` are set to NA. Island assignment is derived from `CountiesServed`. SDWA systems are retained in the program records table but are excluded from spatial analysis.
+
+The `health_flag` variable is derived from `HealthFlag == "Yes"`, which ECHO populates for MCL, treatment technique, and Lead and Copper Rule violations. It is not populated for public notification, monitoring/reporting, or other administrative violations.
+
+### Census (`R/03_retrieve_census.R`)
+
+The `PBG43C_001N` sentinel value `-666666666` (Census Bureau suppression code) is recoded to NA. Rates (poverty, racial composition, Hispanic share) are computed as proportions of the appropriate denominators: `PBG73_001N` for poverty, `P3_001N` for race, `PCT6_001N` for Hispanic origin. All denominators are checked for `> 0` before division.
+
+---
+
+## Facility Deduplication and Master Table
+
+### Deduplication by FRS ID
+
+The Federal Registry System ID (`RegistryID` / FRS ID) is the unique facility identifier shared across EPA programs. The facility master table (`facility_master.csv`) contains **one row per unique FRS ID**, aggregating across all programs in which a facility appears.
+
+All `r nrow(read_csv("../data/processed/facility_master.csv", show_col_types = FALSE))` unique FRS IDs are present exactly once. Zero program records lack a RegistryID.
+
+### Coordinate priority
+
+For facilities in multiple programs, coordinates are drawn from the program with the most reliable spatial data. Priority order: CWA > RCRA > CAA. SDWA records never provide coordinates. The source program for coordinates is tracked in `coord_source`.
+
+### Multi-program aggregation
+
+For facilities appearing in multiple programs, `programs` lists all program codes (sorted alphabetically, comma-separated); `n_programs` records the count; `any_viol_flag = 1` if any program has a violation flag; `any_active = TRUE` if any program record is active.
+
+---
+
+## Spatial Integration (`R/04_spatial_join.R`)
+
+### Coordinate validation
+
+Before spatial joining, coordinates are validated against a USVI bounding box (latitude 17.6–18.5, longitude −65.2 to −64.4). Two facilities with obviously erroneous coordinates (outside this box) are excluded. `r nrow(read_csv("../data/processed/facility_tract_assignments.csv", show_col_types=FALSE)) + 26` facilities pass the bounding box check.
+
+### Point-in-polygon join
+
+Facility coordinates are converted to `sf` POINT geometry in WGS84 (EPSG:4326). Census tract polygons from `tigris` are transformed from NAD83 (EPSG:4269) to WGS84 for consistency. The spatial join uses `sf::st_join(..., join = st_within, left = TRUE)`, assigning each facility to the tract polygon that contains its point.
+
+**On unmatched coastal facilities:** 26 facilities with valid USVI coordinates were not matched to any tract. These are likely facilities whose GPS coordinates fall on shoreline edges, docks, or small cays not represented by the cartographic boundary polygons. No arbitrary nearest-centroid imputation is applied; unmatched facilities are excluded from tract-level counts. The unmatched facilities are documented in `data/processed/facilities_unmatched.csv`.
+
+### Tract-level aggregation
+
+Facility counts per tract are computed separately for:
+- All unique FRS IDs (`n_fac_all`)
+- Active FRS IDs from any program (`n_fac_active`)
+- Active non-SDWA FRS IDs (`n_fac_non_sdwa`) — the most interpretable density measure, excluding water utilities whose nature differs from industrial/commercial facilities
+
+Rates per 1,000 residents use 2020 census `total_pop` as denominator, computed only for tracts with `total_pop > 0`.
+
+---
+
+## Analytical Decisions
+
+### Excluding unpermitted CWA facilities from violation rates
+
+ECHO registers 94 facilities in the USVI CWA program as "Unpermitted Facility." These facilities do not hold individual NPDES permits; they may be covered by general permits, exempt, or awaiting permit issuance. Their compliance indicators in ECHO are unreliable (compliance expectations differ when no specific permit exists). They are excluded from permit-type violation rate calculations but retained in the full CWA record count.
+
+### Excluding associated permit records from CWA violation rates
+
+Eight CWA records are classified as "Associated Permit Record" (wastewater residuals/sludge permits linked to a primary NPDES permit). Their compliance status is driven by the primary permit. Including them in an aggregate violation rate would double-count compliance status for those facilities; they are excluded from violation rate tables.
+
+### SDWA system type stratification
+
+The aggregate SDWA violation rate (across all 255 active systems) conflates three substantively different populations: community systems serving permanent residents, non-transient systems serving the same workers or students daily, and transient systems serving tourists and travelers. These categories have different regulatory priorities and exposure implications. All SDWA analyses are stratified by `PWSTypeDesc`.
+
+### Income and poverty denominators
+
+Poverty rate uses `PBG73_001N` (persons for whom poverty status is determined) as the denominator, not total population. This excludes unrelated individuals under 15 and institutional group quarters residents, whose poverty status is not determined by Census. Coverage is 96–99% of total population across USVI tracts.
+
+Median household income (`PBG43C_001N`) refers to occupied housing units; it excludes group quarters residents entirely. It is a 2019 reference-year figure regardless of when the analysis is run.
+
+### No confidence intervals
+
+The 2020 Decennial Census of Island Areas is a full enumeration instrument, not a sample survey. No margins of error apply to the demographic variables. Confidence intervals around demographic estimates are not constructed and would not be appropriate.
+
+### No causal inference
+
+This analysis does not establish causal relationships between facility density, compliance status, and health outcomes. The spatial correlation between regulated facilities and demographic characteristics is documented but not attributed. No regression analysis is conducted; the sample size (n = 29 tracts) would not support inferential claims in any case.
+
+---
+
+## Limitations
+
+### Material limitations
+
+1. **SDWA systems cannot be spatially placed.** 866 water systems (53% of unique regulated entities) lack geographic coordinates in ECHO. Any spatial analysis covers only the facility types with coordinates (CAA, CWA, RCRA). Claims about geographic distribution of environmental burden should not be extended to water system violations.
+
+2. **LCR violation sub-types are unknown.** ECHO records which regulatory rule is violated but not which specific requirement within the Lead and Copper Rule was not met. Monitoring failures, treatment technique violations, and action-level exceedances are indistinguishable in the available data.
+
+3. **CWA violation rates are dominated by reporting failures.** For NPDES individual permits, 13 of 21 significant noncompliance records are DMR non-receipt violations. High aggregate violation rates primarily reflect monitoring-and-reporting failures, not documented discharge events.
+
+4. **CAA evaluation gap.** 108 of 126 CAA facilities have no evaluation record. "No Violation Identified" in this context means no evaluation on file, not a confirmed clean inspection.
+
+5. **Census data are 5–7 years old.** Income and poverty data reference 2019; population and race data reference April 2020. Demographic conditions may have changed since the hurricane recovery period.
+
+6. **Enforcement case data unavailable.** ECHO enforcement case APIs returned HTTP 500 during retrieval. Penalty dollar amounts for CWA and RCRA cases cannot be verified from case-level data.
+
+7. **26 coastal facilities unmatched.** Multi-program facilities including Governor Juan F. Luis Hospital (CAA + RCRA + SDWA) are not assigned to census tracts due to shoreline coordinate placement. Their compliance status is included in program-level analyses but not in spatial analyses.
+
+### Reproducibility
+
+All raw data files are retained in `data/raw/`. Processed data files, validation tables, and figures are reproducible by running the pipeline in the documented order. ECHO and Census API calls require an internet connection; Census calls additionally require a Census API key stored in `~/.Renviron` as `CENSUS_API_KEY`. Retrieved data may differ from those analyzed here if retrieved after November 2026 due to ECHO database updates.
+
+See the [README](https://github.com/johbry17/Between-the-Reefs) for step-by-step execution instructions.

@@ -8,14 +8,13 @@ project:
     - reports/data.qmd
   resources:
     - reports/scripts/site.js
+    - figures/
 
 website:
   title: "Between The Reefs"
-  # description: ""
-  # site-url: "https://johbry17.github.io/Between-The-Reefs/"
-  # favicon: reports/images/favicon.ico
-  # open-graph: true
-  # twitter-card: true
+  description: "Environmental regulation and compliance in the U.S. Virgin Islands — a field note using EPA ECHO data"
+  site-url: "https://johbry17.github.io/Between-The-Reefs/"
+  open-graph: true
   back-to-top-navigation: true
   navbar:
     left:

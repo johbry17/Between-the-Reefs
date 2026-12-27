@@ -1,0 +1,231 @@
+---
+title: "Data"
+subtitle: "Sources, variables, coverage, and known limitations"
+---
+
+```{r}
+#| label: setup
+#| echo: false
+#| message: false
+#| warning: false
+
+library(dplyr)
+library(readr)
+library(stringr)
+library(knitr)
+library(kableExtra)
+
+caa  <- read_csv("../data/raw/echo_caa_vi.csv",        show_col_types = FALSE)
+cwa  <- read_csv("../data/raw/echo_cwa_vi.csv",        show_col_types = FALSE)
+sdwa <- read_csv("../data/raw/echo_sdwa_vi.csv",       show_col_types = FALSE)
+rcra <- read_csv("../data/raw/echo_rcra_vi.csv",       show_col_types = FALSE)
+
+sdwa_vi <- sdwa |> filter(StateCode == "VI")
+sdwa_active <- sdwa_vi |> filter(PWSActivityDesc == "Active")
+rcra_active <- rcra |> filter(grepl("^Active", RCRAStatus, ignore.case = TRUE))
+
+n_sdwa_total  <- nrow(sdwa_vi)
+n_sdwa_active <- nrow(sdwa_active)
+n_rcra_total  <- nrow(rcra)
+n_rcra_active <- nrow(rcra_active)
+retrieval_date <- "November 29, 2026"
+
+# Pre-compute for inline use in coverage table
+master_df      <- read_csv("../data/processed/facility_master.csv",          show_col_types = FALSE)
+fac_assign_df  <- read_csv("../data/processed/facility_tract_assignments.csv", show_col_types = FALSE)
+n_fac_total    <- nrow(master_df)
+n_fac_coords   <- sum(!is.na(master_df$lat))
+n_fac_matched  <- nrow(fac_assign_df)
+n_fac_sdwa_only <- sum(master_df$programs == "SDWA", na.rm = TRUE)
+```
+
+## Data Sources
+
+```{r}
+#| echo: false
+
+sources_tbl <- data.frame(
+  Program = c("Clean Air Act (CAA)", "Clean Water Act (CWA)",
+               "Safe Drinking Water Act (SDWA)",
+               "Resource Conservation and Recovery Act (RCRA)",
+               "2020 Census of Island Areas"),
+  Provider = c("EPA ECHO", "EPA ECHO", "EPA ECHO", "EPA ECHO",
+                "U.S. Census Bureau"),
+  API_function = c("echoAirGetFacilityInfo()", "echoWaterGetFacilityInfo()",
+                   "echoSDWGetSystems()", "ECHO REST API (direct)",
+                   "Census API (dec/dhcvi)"),
+  Geographic_filter = c("p_st = VI", "p_st = VI", "p_st = VI", "p_st = VI",
+                         "state = 78 (USVI FIPS)"),
+  Retrieved = rep(retrieval_date, 5),
+  stringsAsFactors = FALSE
+)
+
+sources_tbl |>
+  rename(
+    `Retrieval function` = API_function,
+    `Geographic filter` = Geographic_filter,
+    `Retrieved` = Retrieved
+  ) |>
+  kable() |>
+  kable_styling(bootstrap_options = c("striped", "hover"), full_width = TRUE)
+```
+
+**EPA ECHO:** The Enforcement and Compliance History Online database aggregates compliance and enforcement data from EPA program systems. Data reflect the state of ECHO at the time of retrieval and may not capture recent enforcement actions or permit modifications. ECHO is updated regularly; retrieved data are a snapshot.
+
+**2020 Decennial Census of Island Areas (DECENNIALDHCVI2020):** The U.S. Census Bureau does not include U.S. territories in the standard ACS 5-year API. The USVI-specific decennial instrument collected demographic data with a 2020 reference date for population and race/ethnicity, and a **2019 reference year** for income and poverty. No margins of error are available; this is a full-count instrument, not a sample survey.
+
+---
+
+## Record Counts at Retrieval
+
+```{r}
+#| echo: false
+
+counts_tbl <- data.frame(
+  Program = c("CAA", "CWA", "SDWA (all)", "SDWA (active only)", "RCRA (all)", "RCRA (active)"),
+  `Raw records retrieved` = c(nrow(caa), nrow(cwa), n_sdwa_total, n_sdwa_active, n_rcra_total, n_rcra_active),
+  `Unit of observation` = c(
+    "Facility (by FRS/SourceID)",
+    "Permit record (multiple per facility possible)",
+    "Public water system",
+    "Public water system",
+    "Facility (by RCRAHandler)",
+    "Facility"
+  ),
+  check.names = FALSE
+)
+
+counts_tbl |>
+  kable(align = c("l", "r", "l")) |>
+  kable_styling(bootstrap_options = c("striped", "hover"), full_width = FALSE)
+```
+
+---
+
+## Key Variables and Definitions
+
+### SDWA variables
+
+| Variable | ECHO field | Definition |
+|----------|------------|------------|
+| Active system | `PWSActivityDesc == "Active"` | System currently authorized to operate |
+| Community water system | `PWSTypeDesc == "Community water system"` | Serves ≥ 25 year-round residents |
+| Non-transient non-community | `PWSTypeDesc == "Non-Transient..."` | Serves same ≥ 25 people > 6 months/year |
+| Transient non-community | `PWSTypeDesc == "Transient..."` | Serves different people each day |
+| Any violation flag | `VioFlag == 1` | Any violation on record (historical) |
+| Current violation flag | `CurrVioFlag == 1` | Violations in most recent quarters, unresolved |
+| Health-based violation | `HealthFlag == "Yes"` | MCL, treatment technique, or LCR violation |
+| SNC | `SNCFlag == 1` | Significant Noncompliance |
+| Serious violator | `SeriousViolator == "Yes"` | EPA serious violator designation |
+| Population served | `PopulationServedCount` | Reported estimate (not census count) |
+| Current violation contaminants | `SDWAContaminantsInCurViol` | Semicolon-separated rule codes/names |
+
+: {tbl-colwidths="[25,30,45]"}
+
+**On health-based violations:** `HealthFlag` captures whether a system has had a health-based violation (MCL exceedance, treatment technique failure, or Lead and Copper Rule violation) rather than purely administrative violations (public notification failures, record-keeping). It is the most defensible indicator of regulatory outcomes with direct potential health implications.
+
+**On Lead and Copper Rule violations:** ECHO reports LCR violations at the rule level (codes 5000 and 5200) but does not distinguish monitoring failures, treatment technique violations, action level exceedances, or service line replacement schedule failures. All are reported as "Lead and Copper Rule" violations in `SDWAContaminantsInCurViol`.
+
+### CWA variables
+
+| Variable | ECHO field | Definition |
+|----------|------------|------------|
+| Active permit | `CWPTerminationDate == NA` | Permit not terminated |
+| NPDES Individual permit | `CWPPermitTypeDesc` | Most regulated permit type (direct discharge) |
+| General Permit Covered | `CWPPermitTypeDesc` | Covered by general NPDES permit |
+| Unpermitted Facility | `CWPPermitTypeDesc` | Registered in ECHO without individual NPDES permit |
+| Violation flag | `ViolFlag == 1` | Any noncompliance recorded (all types) |
+| SNC status | `CWPSNCStatus` | Significant Noncompliance designation |
+| SNC event description | `CWPSNCEventDesc` | Type of SNC event (see Analysis page) |
+| Penalty date | `CWPDateLastPenalty` | Date of most recent enforcement penalty |
+
+: {tbl-colwidths="[25,30,45]"}
+
+**On unpermitted facilities:** ECHO registers facilities in the CWA program that do not hold individual NPDES permits. These may be under a general permit not separately tracked, may have applied for a permit, or may be exempt. Compliance indicators for these `r sum(cwa$CWPPermitTypeDesc == "Unpermitted Facility", na.rm=TRUE)` records are not reliable and are excluded from violation rate calculations.
+
+**On informal enforcement:** `CWPInformalEnfActCount` is populated for all CWA records but equals zero for all `r nrow(cwa)` records. This likely reflects a data limitation of the facility search endpoint rather than a genuine finding. Informal enforcement dollar amounts are not available from the facility search API endpoint.
+
+### CAA variables
+
+| Variable | ECHO field | Definition |
+|----------|------------|------------|
+| Major source | `AIRMajorFlag == "Y"` | Classified as major emitter under CAA |
+| Compliance status | `AIRComplStatus` | Most recent compliance determination |
+| 3-year history | `AIR3yrComplQtrsHistory` | 12-character string; `_` = no recorded violation per quarter |
+| HPV status | `AIRHpvStatus` | High Priority Violation status |
+| Evaluation count | `AIREvalCnt` | Number of compliance evaluations on record |
+| Penalty | `AIRPenalties` | Total civil penalties assessed ($) |
+
+: {tbl-colwidths="[25,30,45]"}
+
+**On `AIR3yrComplQtrsHistory`:** A string of 12 characters, one per quarter. `_` (underscore) encodes no recorded violation; `V` = violation; `S` = unresolved SNC/HPV. All 126 USVI CAA records show 12 consecutive underscores—a genuine three-year clean compliance record, not a data gap.
+
+### RCRA variables
+
+| Variable | ECHO field | Definition |
+|----------|------------|------------|
+| Active facility | `RCRAStatus` starts with "Active" | Currently regulated handler |
+| Generator universe | `RCRAUniverse` | VSQG / SQG / LQG / Transporter / TSDF |
+| Compliance status | `RCRAComplStatus` | No Violation / Violation / Significant Noncomplier |
+| SNC | `RCRASNC == "Yes"` | Significant Noncompliance |
+
+: {tbl-colwidths="[25,30,45]"}
+
+**Generator size classes:** Very Small Quantity Generators (VSQGs) generate ≤ 100 kg/month; Small Quantity Generators (SQGs) generate 100–1,000 kg/month; Large Quantity Generators (LQGs) generate ≥ 1,000 kg/month. The RCRA regulatory burden scales with generator class; VSQGs (41 of 118 active) face minimal requirements.
+
+### Census variables
+
+| Variable | Census field | Reference year | Universe |
+|----------|-------------|----------------|---------|
+| Total population | `P1_001N` | April 1, 2020 | All residents |
+| Poverty rate | `PBG73_002N / PBG73_001N` | 2019 (income) | Persons with poverty status determined |
+| Median household income | `PBG43C_001N` | 2019 (income) | Occupied housing units |
+| Race (Black/AA) | `P3_003N / P3_001N` | April 1, 2020 | Total resident population |
+| Hispanic/Latino | `PCT6_003N / PCT6_001N` | April 1, 2020 | Total resident population |
+
+: {tbl-colwidths="[25,25,20,30]"}
+
+**Income and poverty data are from 2019** — collected via a long-form instrument on the 2020 Decennial Census of Island Areas that asked about income in the prior calendar year. They are not from the ACS 5-year estimates (which do not cover U.S. territories). These figures are five to seven years old relative to the 2026 analysis.
+
+---
+
+## Coverage and Known Limitations
+
+### Spatial coverage
+
+| Category | Count |
+|----------|-------|
+| Unique facilities (all programs, by FRS ID) | `r format(n_fac_total, big.mark=",")` |
+| Facilities with valid coordinates | `r n_fac_coords` |
+| Facilities matched to census tracts | `r n_fac_matched` |
+| Facilities with coordinates outside tract boundaries | 26 |
+| SDWA-only facilities (no coordinates in ECHO) | `r n_fac_sdwa_only` |
+| Facilities with erroneous coordinates (excluded) | 2 |
+
+: {tbl-colwidths="[65,35]"}
+
+SDWA systems do not have geographic coordinates in ECHO, which is a material limitation for spatial analysis. The 866 water systems that are SDWA-only represent 53% of all unique regulated entities and cannot be mapped to census tracts.
+
+### Census tract geometry
+
+Three of 32 USVI census tracts (990000-series, one per island) do not appear in the 2020 cartographic boundary file available via `tigris`. These are special/water tracts covering uninhabited or water-only areas with negligible population. The 29 tracts with geometry cover the full residential population of the USVI for practical purposes.
+
+### Data currency
+
+Raw data were retrieved on `r retrieval_date`. ECHO is updated regularly. Compliance status, violation flags, and enforcement records may have changed since retrieval. This is a point-in-time analysis.
+
+### Enforcement case data
+
+ECHO enforcement case-level APIs (which provide penalty dollar amounts for CWA and CAA cases) returned HTTP 500 (server error) during the retrieval window. Penalty dollar amounts for CWA are therefore not available; for CAA, one facility-level penalty amount (`AIRPenalties`) is available from the facility search endpoint. RCRA penalty amounts are similarly unavailable from the facility endpoint.
+
+---
+
+## Licensing and Attribution
+
+**ECHO data:** EPA public data, no license restrictions. See [EPA Terms of Service](https://www.epa.gov/privacy/terms-and-conditions-using-epa-web-sites).
+
+**Census data:** U.S. Census Bureau public data. See [Census Terms of Service](https://www.census.gov/data/developers/about/terms-of-service.html).
+
+**R packages:** `echor` (ECHO API), `tigris` (Census boundary files), `sf` (spatial operations), `dplyr`, `ggplot2`, `leaflet`, and others. See `sessionInfo()` output for versions.
+
+**Code and report:** Source code is released under the [MIT License](../LICENSE-CODE.md). Written content and figures are released under [CC BY 4.0](../LICENSE.md). Third-party data remain subject to their respective terms.

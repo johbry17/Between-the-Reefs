@@ -1,0 +1,469 @@
+---
+title: "Analysis"
+subtitle: "Program-by-program findings from EPA ECHO data"
+---
+
+```{r}
+#| label: setup
+#| echo: false
+#| message: false
+#| warning: false
+
+library(dplyr)
+library(readr)
+library(stringr)
+library(tidyr)
+library(knitr)
+library(kableExtra)
+library(leaflet)
+
+# Load all data needed for this page
+sdwa_by_type <- read_csv("../data/processed/validation_sdwa_by_type.csv",    show_col_types = FALSE)
+cwa_by_type  <- read_csv("../data/processed/validation_cwa_by_type.csv",      show_col_types = FALSE)
+cwa_snc      <- read_csv("../data/processed/validation_cwa_snc_detail.csv",   show_col_types = FALSE)
+rcra_active  <- read_csv("../data/processed/validation_rcra_active.csv",      show_col_types = FALSE)
+sdwa_contam  <- read_csv("../data/processed/validation_sdwa_contaminants.csv", show_col_types = FALSE)
+caa_sum      <- read_csv("../data/processed/validation_caa_summary.csv",      show_col_types = FALSE)
+sdwa         <- read_csv("../data/processed/sdwa_clean.csv",                   show_col_types = FALSE)
+sdwa_raw     <- read_csv("../data/raw/echo_sdwa_vi.csv",                       show_col_types = FALSE)
+cwa          <- read_csv("../data/processed/cwa_clean.csv",                    show_col_types = FALSE)
+master       <- read_csv("../data/processed/facility_master.csv",              show_col_types = FALSE)
+tracts       <- read_csv("../data/processed/tract_analysis_table.csv",         show_col_types = FALSE)
+fac_assign   <- read_csv("../data/processed/facility_tract_assignments.csv",   show_col_types = FALSE)
+unmatched    <- read_csv("../data/processed/facilities_unmatched.csv",         show_col_types = FALSE)
+tracts_all   <- read_csv("../data/processed/census_tracts_table.csv",          show_col_types = FALSE)
+
+sdwa_active  <- sdwa |> filter(active == TRUE)
+sdwa_raw_vi  <- sdwa_raw |> filter(StateCode == "VI", PWSActivityDesc == "Active")
+
+# VIWAPA systems — using pattern from 07_validation_report.R
+viwapa <- sdwa_raw_vi |>
+  filter(str_detect(str_to_upper(PWSName), "WATER.*POWER|WAPA"))
+viwapa_pop <- sum(as.numeric(viwapa$PopulationServedCount), na.rm = TRUE)
+usvi_pop   <- sum(tracts_all$total_pop, na.rm = TRUE)
+viwapa_pct <- round(100 * viwapa_pop / usvi_pop, 0)
+
+# CAA numbers
+caa_raw       <- read_csv("../data/raw/echo_caa_vi.csv", show_col_types = FALSE)
+
+# Pre-compute RCRA totals for inline use
+rcra_clean_all <- read_csv("../data/processed/rcra_clean.csv", show_col_types = FALSE)
+n_rcra_all     <- nrow(rcra_clean_all)
+n_rcra_act     <- sum(rcra_clean_all$active, na.rm = TRUE)
+rm(rcra_clean_all)
+n_caa         <- nrow(caa_raw)
+n_caa_major   <- sum(caa_raw$AIRMajorFlag == "Y", na.rm = TRUE)
+n_caa_no_eval <- sum(is.na(caa_raw$AIREvalCnt) | caa_raw$AIREvalCnt == 0)
+n_caa_eval    <- sum(caa_raw$AIREvalCnt > 0, na.rm = TRUE)
+ritz          <- caa_raw |> filter(AIRPenalties > 0)
+ritz_name     <- if (nrow(ritz) > 0) ritz$AIRName[1] else "N/A"
+ritz_penalty  <- if (nrow(ritz) > 0) format(max(ritz$AIRPenalties, na.rm = TRUE), big.mark = ",") else "0"
+ritz_date     <- if (nrow(ritz) > 0) ritz$AIRLastPenaltyDate[1] else "N/A"
+```
+
+This page examines compliance indicators from EPA's ECHO database for each of the four federal environmental regulatory programs operating in the USVI: the Safe Drinking Water Act, the Clean Water Act, the Clean Air Act, and the Resource Conservation and Recovery Act.
+
+Each program serves a different regulatory purpose, tracks a different universe of regulated entities, and uses different compliance metrics. Reading the numbers across programs as a single combined score is not meaningful; the denominators and indicator definitions are incomparable.
+
+---
+
+## Drinking Water (SDWA)
+
+::: {.callout-note appearance="minimal"}
+**Universe:** `r nrow(sdwa_active)` active public water systems — 77 community, 94 non-transient non-community, 84 transient non-community.
+:::
+
+### Violation rates by system type
+
+The Safe Drinking Water Act regulates public water systems. ECHO tracks three categories: community water systems (CWS) serve permanent residents year-round; non-transient non-community systems (NTNC) serve the same population more than six months per year (schools, offices, resorts); transient non-community systems (TNC) serve different people each day (hotels, gas stations, marinas).
+
+Health-based violations are the most defensible public health indicator. They include maximum contaminant level (MCL) failures and treatment technique violations—regulatory shortfalls with direct potential health implications, as distinct from administrative or public notification violations.
+
+::: {.light-content}
+![](../figures/light/sdwa_violations.png){fig-alt="Bar chart: health-based violation rates by USVI water system type" width="100%"}
+:::
+::: {.dark-content}
+![](../figures/dark/sdwa_violations.png){fig-alt="Bar chart: health-based violation rates by USVI water system type" width="100%"}
+:::
+
+```{r}
+#| label: tbl-sdwa-by-type
+#| echo: false
+
+sdwa_by_type |>
+  mutate(
+    pws_type = str_replace(pws_type, "Non-Transient non-community system",
+                           "Non-Transient Non-Community"),
+    pws_type = str_replace(pws_type, "Transient non-community system",
+                           "Transient Non-Community")
+  ) |>
+  select(
+    `System type` = pws_type,
+    `Active\nsystems` = n,
+    `Any violation` = any_viol, `Any %` = pct_any,
+    `Current violation` = curr_viol, `Current %` = pct_curr,
+    `Health-based` = health_viol, `Health %` = pct_health,
+    `SNC` = snc, `Serious\nviolator` = serious
+  ) |>
+  kable(align = c("l", rep("r", 9))) |>
+  kable_styling(bootstrap_options = c("striped", "hover"), full_width = FALSE)
+```
+
+Non-transient non-community systems have the highest health-based violation rate (69%), followed by community water systems (57%). Transient systems are lower (19%) but still notable. The community water system figure is the most policy-relevant: these are the systems on which USVI permanent residents depend for daily drinking water.
+
+### Lead and Copper Rule: the dominant driver
+
+::: {.light-content}
+![](../figures/light/lcr_summary.png){fig-alt="Bar chart showing Lead and Copper Rule is the dominant current violation category" width="100%"}
+:::
+::: {.dark-content}
+![](../figures/dark/lcr_summary.png){fig-alt="Bar chart showing Lead and Copper Rule is the dominant current violation category" width="100%"}
+:::
+
+```{r}
+#| label: tbl-sdwa-contam
+#| echo: false
+
+sdwa_contam |>
+  mutate(rule_desc = str_to_title(rule_desc)) |>
+  select(
+    `Rule` = rule_desc,
+    `Rule code` = rule_code,
+    `Systems with current violation` = n_systems
+  ) |>
+  kable(align = c("l", "c", "r")) |>
+  kable_styling(bootstrap_options = c("striped", "hover"), full_width = FALSE)
+```
+
+Lead and Copper Rule Revisions (rule code 5200) drive the overwhelming majority of current violations, appearing in 124 of the 130 active systems with current violations. The next most frequent category—Revised Total Coliform Rule—affects 18 systems.
+
+::: {.callout-important appearance="minimal"}
+**On interpreting LCR violations:** Lead and Copper Rule violations in ECHO record that a system has not met regulatory requirements—but do not specify which requirement. Violations may reflect failure to conduct required monitoring, failure to implement or maintain corrosion control treatment, failure to replace lead service lines on schedule, or exceedance of action levels at the tap. ECHO does not distinguish these sub-types in its facility-level data. A regulatory violation under the LCR does not by itself establish that any resident is drinking water with elevated lead or copper concentrations—though it does mean the utility has not demonstrated compliance with the requirements designed to prevent that.
+:::
+
+### VIWAPA: the utilities serving most USVI residents
+
+The Virgin Islands Water and Power Authority operates USVI's two largest public water utilities—one serving St. Croix, one serving St. Thomas. Combined, they serve approximately `r format(viwapa_pop, big.mark=",")` people, or roughly `r viwapa_pct`% of the USVI's 2020 population.
+
+```{r}
+#| label: tbl-viwapa
+#| echo: false
+
+viwapa |>
+  select(
+    `System` = PWSName,
+    `Type` = PWSTypeDesc,
+    `Pop. served` = PopulationServedCount,
+    `Current violation` = CurrVioFlag,
+    `Health-based` = HealthFlag,
+    `SNC` = SNCFlag,
+    `Contaminants` = SDWAContaminantsInCurViol
+  ) |>
+  mutate(
+    `Pop. served` = format(as.numeric(`Pop. served`), big.mark = ","),
+    `Contaminants` = str_replace_all(`Contaminants`, ";", "; ")
+  ) |>
+  kable() |>
+  kable_styling(bootstrap_options = c("striped", "hover"), full_width = TRUE)
+```
+
+Both VIWAPA systems have current health-based violations under the Lead and Copper Rule Revisions requirement. These are the utilities responsible for water reaching the majority of USVI residential taps.
+
+### Population-served arithmetic
+
+ECHO reports that the 255 active USVI water systems collectively claim to serve `r format(sum(as.numeric(sdwa_raw_vi$PopulationServedCount), na.rm = TRUE), big.mark = ",")` people—substantially more than the USVI's total 2020 population of `r format(usvi_pop, big.mark = ",")`. This is not an error. Transient systems (hotels, marinas) report maximum daily visitors, not residents. Service areas for community and non-transient systems overlap in some cases. The reported population-served figure is a rough estimate, not a census of people drinking from each system, and should not be compared directly to the total residential population.
+
+---
+
+## Clean Water Act (CWA)
+
+::: {.callout-note appearance="minimal"}
+**Universe:** `r nrow(cwa)` permit records; `r n_distinct(cwa$frs_id)` unique facilities (FRS IDs). `r sum(cwa$active, na.rm = TRUE)` active permits; `r sum(cwa$permit_terminated, na.rm = TRUE)` terminated.
+:::
+
+The CWA regulates point-source discharges into U.S. waters through the NPDES (National Pollutant Discharge Elimination System) permit program and state-equivalent programs. Permit types are not comparable: the regulated universe, permit intensity, and expected violation rates differ substantially across categories.
+
+### Violation rates by permit type
+
+::: {.light-content}
+![](../figures/light/cwa_permit_types.png){fig-alt="Lollipop chart showing CWA violation rates by permit type" width="100%"}
+:::
+::: {.dark-content}
+![](../figures/dark/cwa_permit_types.png){fig-alt="Lollipop chart showing CWA violation rates by permit type" width="100%"}
+:::
+
+```{r}
+#| label: tbl-cwa-by-type
+#| echo: false
+
+cwa_by_type |>
+  mutate(
+    permit_type = case_when(
+      str_detect(permit_type, "NPDES Individual") ~ "NPDES Individual",
+      str_detect(permit_type, "Individual State") ~ "Individual State (Non-NPDES)",
+      str_detect(permit_type, "General")          ~ "General Permit",
+      str_detect(permit_type, "Unpermitted")      ~ "Unpermitted Facility†",
+      str_detect(permit_type, "Associated")       ~ "Associated Permit Record‡",
+      TRUE ~ permit_type
+    )
+  ) |>
+  select(
+    `Permit type` = permit_type,
+    `All records` = n_all,
+    `Active` = n_active,
+    `Terminated` = n_terminated,
+    `Violation flag (active)` = n_viol_active,
+    `% with violation` = pct_viol_active,
+    `SNC records` = n_snc,
+    `Penalty dates` = n_penalty_dates,
+    `Inspected (5yr)` = n_insp_5yr
+  ) |>
+  kable(align = c("l", rep("r", 8))) |>
+  kable_styling(bootstrap_options = c("striped", "hover"), full_width = FALSE)
+```
+
+*† Unpermitted facilities are registered in ECHO but do not hold an NPDES permit. They may be covered by general permits, exempt, or awaiting permit issuance. Compliance indicators for these records are unreliable.*  
+*‡ Associated Permit Records track wastewater residuals/sludge permits linked to a primary facility permit; compliance is driven by the primary permit.*
+
+### Reading the violation rates honestly
+
+The 88–89% violation flag rates for NPDES individual and state-issued permits require careful interpretation.
+
+```{r}
+#| label: tbl-cwa-snc
+#| echo: false
+
+cwa_snc |>
+  mutate(
+    snc_event_desc = coalesce(snc_event_desc, "(not specified)"),
+    active_lbl = if_else(active, "Active", "Terminated")
+  ) |>
+  select(
+    `Facility` = fac_name,
+    `Permit type` = permit_type,
+    `Status` = active_lbl,
+    `SNC event` = snc_event_desc,
+    `Qtrs with SNC` = qtrs_with_snc
+  ) |>
+  arrange(`SNC event`, `Permit type`) |>
+  kable() |>
+  kable_styling(bootstrap_options = c("striped", "hover"), full_width = TRUE,
+                font_size = 12)
+```
+
+Of the 21 significant noncompliance (SNC) records across all CWA permit types:
+
+- **13 are DMR non-receipt violations** — the facility failed to submit a required Discharge Monitoring Report. No data exists on what the facility actually discharged; the violation is a reporting failure.
+- **6 involve actual effluent limit exceedances** (SNC Effluent Violation Monthly Average or Non-Monthly Average) — these represent documented cases where measured discharge exceeded permit limits.
+- **2 are schedule event violations** — failures to meet permit compliance schedule milestones.
+
+The high nominal violation rates for individual permits primarily reflect a monitoring-and-reporting failure, not a documented pattern of harmful discharges. The 6 effluent violations represent the most substantive CWA compliance findings in the data.
+
+::: {.callout-note appearance="minimal"}
+**Informal enforcement:** The CWA database shows `CWPInformalEnfActCount = 0` for all `r nrow(cwa)` permit records. This is likely a data quality limitation of the facility search endpoint rather than a genuine finding of zero informal enforcement actions across all USVI water permittees.
+:::
+
+---
+
+## Clean Air Act (CAA)
+
+::: {.callout-note appearance="minimal"}
+**Universe:** `r n_caa` CAA-regulated facilities — `r n_caa_major` classified as major sources; `r n_caa - n_caa_major` as minor/area sources. All `r n_caa` have `AIRComplStatus = "No Violation Identified"` and `AIR3yrComplQtrsHistory = "____________"` (12 compliant quarters).
+:::
+
+### Compliance history
+
+All CAA-regulated facilities in the USVI show a clean three-year compliance history in ECHO. `AIR3yrComplQtrsHistory = "____________"` (twelve underscores) indicates no recorded violation in any of the 12 most recent quarters. This is a genuine data finding—the quarterly compliance history field is populated and uses a specific encoding, not simply blank.
+
+```{r}
+#| label: tbl-caa-major
+#| echo: false
+
+caa_sum |>
+  filter(major_flag == "Y") |>
+  select(
+    `Facility` = fac_name,
+    `Island` = island,
+    `Status` = status,
+    `Evaluations` = eval_cnt,
+    `Informal enf.` = iea_cnt,
+    `Formal enf.` = fea_cnt,
+    `Penalty ($)` = penalties
+  ) |>
+  arrange(Island, Facility) |>
+  kable(align = c("l", "l", "l", "r", "r", "r", "r")) |>
+  kable_styling(bootstrap_options = c("striped", "hover"), full_width = FALSE)
+```
+
+The `r n_caa_major` major-source facilities include power generation facilities, the Limetree Bay terminal, and several large industrial or institutional operations across both main islands.
+
+### An important caveat: the evaluation gap
+
+`r n_caa_no_eval` of `r n_caa` facilities have no evaluation record (AIREvalCnt = 0 or NA). These facilities have not had an inspection or evaluation documented in ECHO, which means their "clean" compliance status reflects the absence of documented scrutiny, not a confirmed inspection result. The 18 facilities that have been evaluated show clean records. The remaining `r n_caa_no_eval` are simply unevaluated in the ECHO system.
+
+### The Ritz-Carlton penalty
+
+One facility—`r ritz_name`—has a penalty of \$`r ritz_penalty` recorded in ECHO, with a penalty date of `r ritz_date`. Its current compliance status shows "No Violation Identified," which typically indicates the underlying violation was resolved and the compliance cycle updated. The penalty itself is a matter of enforcement record; the current status reflects the most recent regulatory cycle.
+
+---
+
+## Hazardous Waste (RCRA)
+
+::: {.callout-note appearance="minimal"}
+**Universe:** `r n_rcra_all` total RCRA records (active + inactive); `r n_rcra_act` active. Analysis below focuses on active facilities.
+:::
+
+```{r}
+#| label: tbl-rcra
+#| echo: false
+
+rcra_active |>
+  mutate(
+    rcra_universe = str_replace(rcra_universe, "LQG", "Large Quantity Generator"),
+    rcra_universe = str_replace(rcra_universe, "SQG", "Small Quantity Generator"),
+    rcra_universe = str_replace(rcra_universe, "VSQG", "Very Small Quantity Generator"),
+    rcra_universe = str_replace(rcra_universe, "Legacy TSDF", "Legacy Treatment/Storage/Disposal")
+  ) |>
+  group_by(`Generator class` = rcra_universe) |>
+  summarise(
+    `Active facilities` = sum(n),
+    `No violation` = sum(n[compl_status == "No Violation Identified"], na.rm = TRUE),
+    `Violation` = sum(n[compl_status == "Violation"], na.rm = TRUE),
+    `SNC` = sum(n[compl_status == "Significant Noncomplier"], na.rm = TRUE),
+    `Any inspection` = sum(any_insp),
+    `Formal enf.` = sum(any_fea),
+    `Informal enf.` = sum(any_iea),
+    .groups = "drop"
+  ) |>
+  kable(align = c("l", rep("r", 6))) |>
+  kable_styling(bootstrap_options = c("striped", "hover"), full_width = FALSE)
+```
+
+The active RCRA universe is dominated by very small quantity generators (VSQGs) — the lightest regulated category — along with transporters and small quantity generators (SQGs). Most generate small quantities of hazardous waste and have minimal regulatory footprint. Two active facilities are significant noncompliers: one SQG and one "Other" category facility. Nine of `r sum(rcra_active$n)` active facilities have any inspection on record, a low coverage rate that reflects limited federal RCRA inspection resources in the territory.
+
+---
+
+## Spatial Distribution
+
+### Facility density across census tracts
+
+::: {.light-content}
+![Active CAA, CWA, and RCRA facilities per 1,000 residents by census tract. St. Thomas commercial and industrial tracts have the highest concentration. All 29 tracts with boundary geometry contain at least one facility.](../figures/light/facility_map.png){fig-alt="Choropleth map of USVI census tracts colored by active facility density" width="100%"}
+:::
+::: {.dark-content}
+![Active CAA, CWA, and RCRA facilities per 1,000 residents by census tract.](../figures/dark/facility_map.png){fig-alt="Choropleth map of USVI census tracts" width="100%"}
+:::
+
+All 29 USVI census tracts with cartographic boundary geometry contain at least one active non-SDWA regulated facility. This means the analysis cannot compare tracts "with" versus "without" facilities. The meaningful comparison is intensity: how many facilities relative to population.
+
+```{r}
+#| label: tbl-island-summary
+#| echo: false
+
+tracts |>
+  group_by(`Island` = island) |>
+  summarise(
+    `Tracts` = n(),
+    `Population (2020)` = sum(total_pop, na.rm = TRUE),
+    `Total facilities` = sum(n_fac_all, na.rm = TRUE),
+    `Active non-SDWA` = sum(n_fac_non_sdwa, na.rm = TRUE),
+    `Median income (2019)` = paste0("$", format(round(median(median_hhinc, na.rm=TRUE)), big.mark=",")),
+    `Mean poverty rate` = paste0(round(mean(poverty_rate, na.rm=TRUE)*100, 1), "%"),
+    .groups = "drop"
+  ) |>
+  kable(align = c("l", rep("r", 5), "r", "r")) |>
+  kable_styling(bootstrap_options = c("striped", "hover"), full_width = FALSE)
+```
+
+St. Thomas, the territory's commercial center, has the most active regulated facilities. St. Croix, the larger island by area, hosts major industrial operations including former oil refinery facilities and power generation infrastructure. St. John, the smallest island, has fewer regulated facilities.
+
+### Facility density and income
+
+::: {.light-content}
+![Relationship between 2019 median household income and active non-SDWA facility density by census tract, colored by island.](../figures/light/income_density.png){fig-alt="Scatter plot: median household income vs facility density by census tract" width="100%"}
+:::
+::: {.dark-content}
+![Relationship between 2019 median household income and active non-SDWA facility density by census tract, colored by island.](../figures/dark/income_density.png){fig-alt="Scatter plot: median household income vs facility density" width="100%"}
+:::
+
+The scatter plot shows facility density by tract income. With 29 data points across three islands, no inferential conclusion is warranted. What is visible: the highest-density tracts tend to be in St. Thomas (commercial zones with high facility concentration but varying income levels); St. Croix shows wider variation in both income and facility density.
+
+### Spatial coverage limitations
+
+This spatial analysis covers `r nrow(fac_assign)` of `r nrow(master)` total unique regulated facilities:
+
+- **`r nrow(master) - sum(!is.na(master$lat))`** SDWA-only systems (866 water systems) have no geographic coordinates in ECHO and cannot be spatially placed.
+- **26** facilities with valid USVI coordinates were not matched to any census tract (coastal and shoreline locations outside polygon boundaries).
+- **2** ECHO records have obviously erroneous coordinates (non-USVI locations) and were excluded.
+
+The spatial analysis covers the facility types with the most direct environmental burden implications (air, water discharge, hazardous waste). The unlocatable water systems represent a significant gap in any geographic analysis of environmental burden.
+
+```{r}
+#| label: tbl-unmatched
+#| echo: false
+
+unmatched |>
+  filter(str_count(programs, ",") >= 1) |>
+  select(
+    `Facility` = fac_name,
+    `Programs` = programs,
+    `Island` = island
+  ) |>
+  kable() |>
+  kable_styling(bootstrap_options = c("striped", "hover"), full_width = FALSE,
+                font_size = 12) |>
+  add_header_above(c("Multi-program facilities not matched to a census tract" = 3))
+```
+
+The unmatched multi-program facilities include some of the territory's most significant regulated sites. Governor Juan F. Luis Hospital and the USVI Department of Health clinic appear in three programs each. Manual coordinate review and potentially TIGER/Line (non-cartographic) polygon boundaries could improve the match rate for these facilities.
+
+---
+
+## Interactive Facility Map
+
+```{r}
+#| label: fig-leaflet
+#| echo: false
+#| fig-cap: "Active USVI regulated facilities with valid coordinates. Click a point for facility details."
+
+# Color facilities by number of programs (single = more transparent; multi = stronger)
+fac_map_data <- master |>
+  filter(!is.na(lat), !is.na(lon)) |>
+  mutate(
+    lat = as.numeric(lat),
+    lon = as.numeric(lon),
+    color = case_when(
+      n_programs >= 3 ~ "#c0634a",   # coral for multi-program
+      n_programs == 2 ~ "#2d7d8e",   # teal for two-program
+      TRUE            ~ "#1a3a52"    # navy for single-program
+    ),
+    popup_text = paste0(
+      "<strong>", fac_name, "</strong><br>",
+      "Programs: ", programs, "<br>",
+      "Island: ", coalesce(island, "Unknown"), "<br>",
+      if_else(any_viol_flag == 1, "<span style='color:#c0634a'>Violation flag</span>", "No violation flag")
+    )
+  ) |>
+  filter(lat >= 17.5, lat <= 18.6, lon >= -65.3, lon <= -64.3)  # USVI bbox guard
+
+leaflet(fac_map_data) |>
+  addProviderTiles(providers$CartoDB.Positron) |>
+  addCircleMarkers(
+    lat    = ~lat,
+    lng    = ~lon,
+    color  = ~color,
+    radius = ~if_else(n_programs >= 2, 7, 5),
+    weight = 1,
+    opacity = 0.9,
+    fillOpacity = 0.75,
+    popup  = ~popup_text,
+    label  = ~fac_name
+  ) |>
+  addLegend(
+    position = "bottomright",
+    colors   = c("#c0634a", "#2d7d8e", "#1a3a52"),
+    labels   = c("3+ programs", "2 programs", "1 program"),
+    title    = "Number of regulatory programs",
+    opacity  = 0.9
+  )
+```
