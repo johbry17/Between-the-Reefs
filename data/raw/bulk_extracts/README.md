@@ -19,7 +19,7 @@ Rscript archive/scripts/fix_npdes_extraction.R
 ```
 
 The national archives must be present at `data/raw/echo_bulk/` for extraction.
-See `data/raw/echo_bulk/data_sources.md` for original download URLs.
+See `data_sources.md` for original download URLs.
 
 ---
 

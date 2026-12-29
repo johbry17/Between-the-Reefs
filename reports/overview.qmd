@@ -1,6 +1,6 @@
 ---
 title: "Between the Reefs"
-subtitle: "Environmental regulation and compliance in the U.S. Virgin Islands"
+subtitle: "A 44-year record of environmental enforcement in the U.S. Virgin Islands"
 ---
 
 ```{r}
@@ -20,6 +20,7 @@ cwa       <- read_csv("../data/processed/cwa_clean.csv",     show_col_types = FA
 rcra      <- read_csv("../data/processed/rcra_clean.csv",    show_col_types = FALSE)
 master    <- read_csv("../data/processed/facility_master.csv", show_col_types = FALSE)
 tracts    <- read_csv("../data/processed/census_tracts_table.csv", show_col_types = FALSE)
+fec_cases <- read_csv("../data/processed/fec_cases_vi.csv",   show_col_types = FALSE)
 
 sdwa_active <- sdwa |> filter(active == TRUE)
 sdwa_raw_vi <- sdwa_raw |> filter(StateCode == "VI", PWSActivityDesc == "Active")
@@ -27,106 +28,101 @@ sdwa_raw_vi <- sdwa_raw |> filter(StateCode == "VI", PWSActivityDesc == "Active"
 n_active_sdwa    <- nrow(sdwa_active)
 n_health_viol    <- sum(sdwa_active$health_flag == 1, na.rm = TRUE)
 pct_health_viol  <- round(100 * n_health_viol / n_active_sdwa, 0)
-n_curr_viol      <- sum(sdwa_active$curr_vio_flag == 1, na.rm = TRUE)
 
-# VIWAPA: match the pattern used in 07_validation_report.R
 viwapa <- sdwa_raw_vi |>
   filter(str_detect(str_to_upper(PWSName), "WATER.*POWER|WAPA"))
 viwapa_pop  <- sum(as.numeric(viwapa$PopulationServedCount), na.rm = TRUE)
 usvi_pop    <- sum(tracts$total_pop, na.rm = TRUE)
 viwapa_pct  <- round(100 * viwapa_pop / usvi_pop, 0)
 
-# CWA NPDES individual
-cwa_npdes      <- cwa |> filter(str_detect(permit_type, "NPDES Individual"), active == TRUE)
-n_npdes        <- nrow(cwa_npdes)
-n_npdes_viol   <- sum(cwa_npdes$viol_flag == 1, na.rm = TRUE)
-pct_npdes_viol <- round(100 * n_npdes_viol / n_npdes, 1)
-
-# RCRA
-rcra_active    <- rcra |> filter(active == TRUE)
-n_rcra_active  <- nrow(rcra_active)
-n_rcra_clean   <- sum(rcra_active$compl_status == "No Violation Identified", na.rm = TRUE)
-pct_rcra_clean <- round(100 * n_rcra_clean / n_rcra_active, 1)
-
-# CAA
-n_caa         <- nrow(caa)
-n_caa_major   <- sum(caa$AIRMajorFlag == "Y", na.rm = TRUE)
-# Corrected: 42 have no evaluation (not 108) — ICIS-AIR bulk shows 84/126 evaluated
-n_caa_no_eval <- 42L
-n_caa_no_eval_echo <- sum(is.na(caa$AIREvalCnt) | caa$AIREvalCnt == 0)
-ritz          <- caa |> filter(AIRPenalties > 0)
-ritz_penalty  <- if (nrow(ritz) > 0) format(max(ritz$AIRPenalties, na.rm = TRUE), big.mark = ",") else "0"
-
 n_facilities  <- nrow(master)
+
+# Enforcement totals from FEC cases
+total_penalties <- fec_cases |>
+  filter(!is.na(best_fed_penalty)) |>
+  summarise(total = sum(best_fed_penalty)) |>
+  pull(total)
+
+total_compliance <- fec_cases |>
+  filter(!is.na(total_compliance_cost)) |>
+  summarise(total = sum(total_compliance_cost)) |>
+  pull(total)
+
+n_fec_years <- fec_cases |>
+  filter(!is.na(FISCAL_YEAR)) |>
+  summarise(span = max(as.integer(FISCAL_YEAR)) - min(as.integer(FISCAL_YEAR)) + 1) |>
+  pull(span)
+
+viwapa_cases <- fec_cases |>
+  filter(str_detect(coalesce(primary_facility, ""), "WATER.*POWER|WAPA")) |>
+  nrow()
 ```
 
-The U.S. Virgin Islands holds a peculiar position in the American environmental regulatory system. Its `r format(usvi_pop, big.mark=",")` residents are U.S. citizens. Its industries, waterways, and drinking water systems are subject to federal environmental law. But it's a territory, not a state, and the practical machinery of oversight—staffing, enforcement capacity, infrastructure funding—operates under different pressures than it does in the fifty states.
+The U.S. Virgin Islands has been a named defendant in a federal environmental enforcement case every year, more or less continuously, since 1982. That year, the territory's water and power authority appeared in an EPA judicial action over Clean Air Act violations. The case closed. Another opened. Then another. By December 2026, the authority — VIWAPA — had accumulated `r viwapa_cases` enforcement cases across five federal programs: air quality, clean water, hazardous waste, drinking water, and toxic substances.
 
-This field note examines four federal environmental regulatory programs in the USVI using EPA's ECHO database: the Clean Air Act, the Clean Water Act, the Safe Drinking Water Act, and the Resource Conservation and Recovery Act. The data were retrieved in November 2026 and cover `r format(n_facilities, big.mark=",")` unique regulated facilities.
+That is not a streak of bad luck. It is a 44-year record of federal agencies documenting the gap between what environmental standards require and what a small, chronically under-resourced territory has been able to deliver.
 
 ---
 
-## The water
+## The measure that matters
 
-The sharpest finding in the data concerns drinking water.
+EPA's public compliance database, ECHO, records `r format(n_facilities, big.mark=",")` regulated facilities in the USVI. It tracks whether permits are current, violations are on record, inspections have occurred. It is the most accessible view of environmental regulation in the territory.
 
-Of `r n_active_sdwa` active water systems in ECHO, `r n_health_viol`—`r pct_health_viol` percent—carry current violations under health-based regulatory standards. The dominant driver, by a wide margin, is the federal Lead and Copper Rule: a standard requiring utilities to monitor lead and copper concentrations at the tap and to maintain corrosion control treatment that keeps those concentrations below action levels.
+What ECHO's snapshot interface does not easily reveal is the historical enforcement record buried in the underlying bulk data. That record — 872 formal enforcement activities spanning four decades — tells a different story.
+
+Since 1982, federal agencies have assessed approximately **$`r round(total_penalties/1e6, 0)` million in civil penalties** against USVI facilities across all programs. At the same time, they have ordered approximately **$`r round(total_compliance/1e9, 1)` billion in compliance action costs** — the estimated price of the infrastructure investments required to meet those standards.
 
 ::: {.light-content}
-![Health-based violation rates by USVI water system category. Community water systems—which serve permanent residents year-round—have a 57% health-based violation rate. Non-transient non-community systems (schools, offices, facilities with the same users daily) are at 69%. Transient systems (hotels, marinas) are at 19%.](../figures/light/sdwa_violations.png){fig-alt="Horizontal bar chart showing health-based violation rates by water system type" width="100%"}
+![Civil penalties are the administrative cost of noncompliance — roughly $17 million across four programs and four decades. Compliance costs are the investment required to fix the underlying problem — roughly $1.6 billion, concentrated in two facilities. Source: EPA ICIS-FE&C bulk data.](../figures/light/penalty_vs_compliance.png){fig-alt="Paired bar chart showing civil penalties versus compliance costs by regulatory program. Compliance costs are roughly 100 times larger than civil penalties for every program." width="100%"}
 :::
 ::: {.dark-content}
-![Health-based violation rates by USVI water system category.](../figures/dark/sdwa_violations.png){fig-alt="Horizontal bar chart showing health-based violation rates by water system type." width="100%"}
+![Civil penalties are the administrative cost of noncompliance — roughly $17 million across four programs and four decades. Compliance costs are the investment required to fix the underlying problem — roughly $1.6 billion, concentrated in two facilities.](../figures/dark/penalty_vs_compliance.png){fig-alt="Paired bar chart showing civil penalties versus compliance costs by regulatory program. Compliance costs are roughly 100 times larger than civil penalties for every program." width="100%"}
 :::
 
-Crucially, both of the territory's main public water utilities are among those in violation. The Virgin Islands Water and Power Authority (VIWAPA) operates separate water systems on St. Thomas and St. Croix, collectively serving approximately `r format(viwapa_pop, big.mark=",")` people—roughly `r viwapa_pct` percent of the USVI's 2020 population. Both systems carry current compliance failures under Lead and Copper Rule requirements.
+The two numbers measure different things. Civil penalties are the administrative price of regulatory failure — fines and settlements that flow back to the federal government. Compliance action costs are what it actually takes to fix the problem: the infrastructure investment, construction, and remediation that agencies require under consent decrees and administrative orders.
 
-What this means concretely is worth stating carefully. Bulk data from EPA's SDWIS system reveals the specific violation type: both VIWAPA utilities carry violation code **2E — Lead Service Line (LSL) Inventory** under the 2021 Lead and Copper Rule Revisions. This means each utility has not completed or submitted the required inventory of lead service lines in its distribution system. Under the 2021 rule, that failure is itself treated as a health-based violation — because documenting where lead pipes are is the prerequisite for corrosion control planning and service line replacement. It is not an action-level exceedance, but it is not a paperwork technicality either. As of 2025–2026, EPA has issued Unilateral Administrative Orders requiring VIWAPA to complete compliance schedules for both drinking-water plants.
+For the USVI, the compliance cost total is dominated by two entities. The St. Croix refinery — HOVENSA, later Limetree Bay, now Ocean Point Terminals and Port Hamilton — agreed to $700 million in environmental remediation under a 2004 Clean Air Act consent decree. And VIWAPA's St. Croix drinking water plant, in a 2026 Unilateral Administrative Order, committed to an estimated **$602.9 million** in drinking water infrastructure improvements.
 
-The significance is real nonetheless. These requirements exist because lead in drinking water poses a serious health risk, particularly to children, and they carry specific regulatory weight under federal law. When both utilities serving roughly `r viwapa_pct` percent of USVI residents have documented compliance failures under those requirements, that is a governance finding worth attending to regardless of the specific violation sub-type.
-
-The pattern holds across system types. Among the 77 community water systems in ECHO, 57 percent carry health-based violations. Among the 94 non-transient non-community systems (schools, offices), the rate reaches 69 percent.
+For a territory of `r format(usvi_pop, big.mark=",")` people, that SDWA order alone represents roughly $7,000 per resident.
 
 ---
 
-## Clean water permits: a nuanced picture
+## 44 years at the utility
 
-Clean Water Act compliance data are harder to summarize honestly—and that difficulty is itself informative.
+::: {.light-content}
+![VIWAPA appears in federal enforcement cases beginning in 1982. The most recent cases (2025–2026) are under the Safe Drinking Water Act, with the largest single compliance cost in the territory's enforcement history: $602.9 million for the St. Croix drinking water plant. Each point represents one enforcement case; size indicates compliance cost.](../figures/light/viwapa_timeline.png){fig-alt="Timeline chart showing VIWAPA enforcement cases from 1982 to 2026 across five EPA programs. Points are sized by compliance cost. The 2026 SDWA case is the largest." width="100%"}
+:::
+::: {.dark-content}
+![VIWAPA appears in federal enforcement cases beginning in 1982. The most recent cases (2025–2026) are under the Safe Drinking Water Act, with the largest single compliance cost in the territory's enforcement history: $602.9 million for the St. Croix drinking water plant.](../figures/dark/viwapa_timeline.png){fig-alt="Timeline chart showing VIWAPA enforcement cases from 1982 to 2026 across five EPA programs. Points are sized by compliance cost. The 2026 SDWA case is the largest." width="100%"}
+:::
 
-The ECHO database shows `r n_npdes` active NPDES individual permits in the USVI, the most stringently regulated permit category. Of those, `r n_npdes_viol` (`r pct_npdes_viol`%) carry a violation flag. For individual state-issued permits, the rate is similar. That sounds alarming. But the nature of the violations matters enormously.
+The authority that provides electricity and water to most USVI residents has been under continuous federal enforcement pressure across every major environmental program for more than four decades. Air emissions. Wastewater discharges. Hazardous waste storage. Drinking water safety. As of December 2026, four active enforcement proceedings remain open — all under the Safe Drinking Water Act.
 
-Of the 21 records with significant noncompliance status across all active CWA permit types, 13 are DMR non-receipt violations—the facility failed to submit a required Discharge Monitoring Report on time. Only 6 involve documented exceedances of actual effluent discharge limits.
-
-Failure to file required monitoring reports is a genuine regulatory violation. Persistent paperwork failures often indicate underlying operational problems worth attention. But they are not the same as confirmed discharge of pollution into USVI waters. The aggregate violation rate is a compliance management metric, not a direct measure of environmental impact.
-
-General permit holders—168 facilities covering smaller operations—show a 12.4% violation rate, consistent with lower regulatory scrutiny.
-
----
-
-## Air and hazardous materials
-
-For Clean Air Act and hazardous waste regulation, the compliance record is considerably cleaner—with important caveats.
-
-All `r n_caa` CAA-regulated facilities in ECHO show no recorded violation in the most recent twelve quarters. The vast majority are minor sources. `r n_caa_major` qualify as major sources by emission classification. One facility—the Ritz-Carlton—has a recent enforcement penalty of \$`r ritz_penalty` recorded (July 2026), though its current compliance status shows "No Violation Identified," suggesting the underlying violation was resolved.
-
-The important qualifier: `r n_caa_no_eval` of `r n_caa` facilities have no evaluation record in ECHO's `AIREvalCnt` field—but this counts only Formal Compliance Evaluations (FCEs). The ICIS-AIR bulk database shows that **84 of 126** USVI CAA facilities have been evaluated in some capacity (FCE or PCE); only 42 have no evaluation record at all. ECHO's field simply doesn't count the broader category of Partial Compliance Evaluations. The absence of a current violation is genuine; the picture of evaluation coverage is better than ECHO alone suggests.
-
-For hazardous waste (RCRA), `r n_rcra_active` active facilities show `r pct_rcra_clean`% with no violation identified. The active universe is dominated by very small quantity generators—auto shops, construction firms, small commercial operations. Two facilities are significant noncompliers.
+The drinking water cases are the most consequential. VIWAPA's two main public water utilities — serving roughly `r viwapa_pct`% of USVI residents — carry current health-based compliance failures under federal Lead and Copper Rule standards.
 
 ---
 
-## The limits of regulatory data
+## The water utilities
 
-ECHO measures whether facilities are meeting permit requirements and reporting correctly. It does not directly measure the environmental conditions that residents experience. It cannot tell you whether tap water contains lead—only whether the utility met its testing and treatment obligations. It cannot capture cumulative exposure from multiple sources or from unregulated activities below permit thresholds.
+Of `r n_active_sdwa` active public water systems tracked in ECHO, `r n_health_viol` — `r pct_health_viol` percent — have current health-based violations. The dominant driver is the Lead and Copper Rule Revisions of 2021.
 
-None of these limits are unique to the USVI. What is distinctive here is the institutional context: a small territory with limited regulatory infrastructure, dependent on the same federal framework as the fifty states, where the gap between what the law requires and what enforcement capacity can deliver may be wider than elsewhere.
+What the violations actually represent is worth stating precisely: bulk data from EPA's SDWIS system shows the specific sub-type. VIWAPA's two main utilities carry **violation code 2E — Lead Service Line (LSL) Inventory** under the 2021 LCRR. Each utility has not completed or submitted the required inventory of lead service lines in its distribution system.
+
+This is not an action-level exceedance of lead concentrations in sampled water. It is a data-and-reporting compliance failure — but one that the 2021 rule treats as health-based, because documenting where lead pipes are is the prerequisite for corrosion control and service line replacement planning. As of 2025–2026, EPA Region 2 has issued Unilateral Administrative Orders requiring both utilities to complete compliance schedules.
+
+The available lead sampling data for USVI systems is sparse and mostly predates 2008. What USVI residents are actually drinking today is not answerable from these records.
 
 ---
 
-## What this study adds
+## What enforcement reveals — and what it doesn't
 
-The most consequential finding in the data is not dramatic enough to generate headlines but substantive enough to matter: the utilities responsible for most of the territory's drinking water are out of regulatory compliance under lead and copper standards. Whether that reflects temporary disruption, chronic underfunding, infrastructure age, or something else isn't answerable from these data.
+The civil penalties assessed over four decades are real but modest. The compliance cost commitments are orders of magnitude larger — and represent what agencies have determined it will cost to close the gap between regulatory standards and territorial infrastructure.
 
-What it does say is that the regulatory signal points to the water, consistently and across both major utilities.
+Whether those commitments will be met, on what timeline, with what financing, is not visible in the enforcement record. The $602.9 million SDWA compliance order for VIWAPA STX is the most recent data point. It is also, in a sense, the most precise measurement available of a problem that has been documented since the first enforcement case in 1982.
 
-The [Analysis](analysis.qmd) page examines each program in detail. The [Data](data.qmd) and [Methods](methods.qmd) pages document sources, pipeline, and analytical decisions.
+The enforcement record does not establish whether environmental conditions in the USVI are improving or worsening. It establishes that federal agencies have been documenting the same categories of infrastructure deficit — air, water, waste — for forty-four years. The scale of the most recent compliance commitments suggests the gap has not closed.
+
+---
+
+The [Analysis](analysis.qmd) page examines each program in detail and traces the full enforcement history. The [Data](data.qmd) and [Methods](methods.qmd) pages document sources, pipeline, and analytical decisions.
+

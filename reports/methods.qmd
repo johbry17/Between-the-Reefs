@@ -36,8 +36,8 @@ The pipeline is implemented in R and executes in this order:
 | `R/03_retrieve_census.R` | Retrieve tract demographics from Census DHC API; fetch sf geometry |
 | `R/04_spatial_join.R` | Assign facilities to census tracts; compute facility density per tract |
 | `R/07b_save_validation_tables.R` | Generate six validation summary tables as CSVs |
-| `R/08_visualize.R` | Produce light and dark chart exports to `figures/` |
 | `R/09_analyze_enforcement.R` | Analyze ICIS bulk extracts; produce enforcement summary tables |
+| `R/08_visualize.R` | Produce six light and dark chart exports to `figures/` |
 | `quarto render` | Render the four-page website to `docs/` |
 
 : {tbl-colwidths="[35,65]"}

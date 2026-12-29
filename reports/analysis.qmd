@@ -1,6 +1,6 @@
 ---
 title: "Analysis"
-subtitle: "Program-by-program findings from EPA ECHO data"
+subtitle: "Enforcement history and program findings from EPA ECHO and ICIS bulk data"
 ---
 
 ```{r}
@@ -80,7 +80,9 @@ n_npdes_informal <- 2809L   # from npdes_informal_enforcement_vi.csv
 n_caa_formal_fac <- 24L     # from air_formal_actions_vi.csv
 ```
 
-This page examines compliance indicators from EPA's ECHO database for each of the four federal environmental regulatory programs operating in the USVI: the Safe Drinking Water Act, the Clean Water Act, the Clean Air Act, and the Resource Conservation and Recovery Act.
+This page examines compliance indicators from EPA's ECHO database for each of the four federal environmental regulatory programs operating in the USVI — the Safe Drinking Water Act, the Clean Water Act, the Clean Air Act, and the Resource Conservation and Recovery Act — and the historical enforcement record from ICIS bulk data.
+
+The [Overview](overview.qmd) introduced the central finding: compliance cost commitments (~$1.6 billion across all programs and four decades) dwarf the civil penalties (~$17 million) that show up in the headline enforcement numbers. What follows develops the evidence.
 
 Each program serves a different regulatory purpose, tracks a different universe of regulated entities, and uses different compliance metrics. Reading the numbers across programs as a single combined score is not meaningful; the denominators and indicator definitions are incomparable.
 
@@ -352,9 +354,20 @@ Its current compliance status shows "No Violation Identified." That is accurate:
 
 ---
 
-## Enforcement history: what ECHO's current-status view misses
+## Enforcement history
 
-ECHO's facility-level compliance fields reflect current status. The ICIS-FE&C bulk database reveals the historical enforcement record — which looks substantially different.
+ECHO's facility-level compliance fields reflect current status. The ICIS-FE&C bulk database reveals the historical enforcement record — which looks substantially different from the clean compliance snapshot ECHO presents today.
+
+### Penalties vs. compliance costs
+
+The 872 formal enforcement activities in the ICIS-FE&C database represent 44 years of federal agency action against USVI facilities. The civil penalty totals — roughly $17 million across all programs — are real but modest. The compliance action costs — the estimated price of infrastructure investments ordered under consent decrees and administrative orders — are orders of magnitude larger.
+
+::: {.light-content}
+![Civil penalties are assessed by federal agencies as the administrative cost of regulatory failure. Compliance action costs represent the investment required to actually fix the environmental problem. For the USVI, compliance costs are roughly 100× civil penalties, dominated by two facilities: HOVENSA ($700M, CAA, 2004) and VIWAPA STX ($602.9M, SDWA, 2026).](../figures/light/penalty_vs_compliance.png){fig-alt="Paired bar chart comparing civil penalties versus compliance action costs by regulatory program. Compliance costs are roughly 100 times larger." width="100%"}
+:::
+::: {.dark-content}
+![Civil penalties are assessed by federal agencies as the administrative cost of regulatory failure. Compliance action costs represent the investment required to actually fix the environmental problem.](../figures/dark/penalty_vs_compliance.png){fig-alt="Paired bar chart comparing civil penalties versus compliance action costs by regulatory program." width="100%"}
+:::
 
 ```{r}
 #| label: tbl-top-penalties
@@ -379,9 +392,18 @@ fec_cases |>
   kable_styling(bootstrap_options = c("striped","hover"), full_width = FALSE, font_size = 12)
 ```
 
-**HOVENSA** (now Limetree Bay / Ocean Point Terminal on St. Croix) accounts for the two largest penalties: $5.1M CAA (2004) and $2.3M RCRA (1996). Both cases remain in "Final Order Entered" status — meaning compliance schedules are still active.
+**HOVENSA** (now Limetree Bay / Ocean Point Terminal on St. Croix) accounts for the two largest civil penalties: $5.1M CAA (2004) and $2.3M RCRA (1996), both under consent decrees with active compliance schedules. The 2004 CAA consent decree also carries $700 million in compliance costs — the largest single compliance commitment in USVI enforcement history. Active enforcement against successor companies (Ocean Point Terminals, Port Hamilton Refining) has continued through 2024.
 
-**VIWAPA** appears repeatedly across all programs going back to 1982. Its most recent enforcement actions (2025–2026) are under SDWA — Unilateral Administrative Orders requiring compliance schedules for the drinking-water plants on St. Thomas and St. Croix. The compliance action costs associated with the 2025–2026 orders reflect major infrastructure requirements.
+### VIWAPA: 44 years
+
+**VIWAPA** appears as a named defendant in 31 enforcement cases across five programs from 1982 to 2026 — a 44-year continuous enforcement history.
+
+::: {.light-content}
+![VIWAPA's enforcement timeline, 1982–2026. Each point represents one enforcement case, sized by compliance cost. Early cases (1982–1996) address air quality and chemical storage. Mid-period (2004–2015) addresses water discharges. Recent cases (2017–2026) address drinking water safety, culminating in a $602.9M compliance commitment for the St. Croix drinking water plant in 2026.](../figures/light/viwapa_timeline.png){fig-alt="Dot timeline of VIWAPA enforcement cases by program and year, 1982 to 2026. The 2026 SDWA case has the largest compliance cost dot." width="100%"}
+:::
+::: {.dark-content}
+![VIWAPA's enforcement timeline, 1982–2026. Each point represents one enforcement case, sized by compliance cost.](../figures/dark/viwapa_timeline.png){fig-alt="Dot timeline of VIWAPA enforcement cases by program and year, 1982 to 2026. The 2026 SDWA case has the largest compliance cost dot." width="100%"}
+:::
 
 ```{r}
 #| label: tbl-viwapa-enforcement
@@ -389,8 +411,12 @@ fec_cases |>
 
 fec_cases |>
   filter(str_detect(coalesce(primary_facility, ""), "WATER.*POWER|WAPA")) |>
-  filter(as.numeric(FISCAL_YEAR) >= 2015) |>
   mutate(
+    penalty_fmt = if_else(
+      !is.na(best_fed_penalty) & best_fed_penalty > 0,
+      paste0("$", format(round(best_fed_penalty), big.mark = ",")),
+      "—"
+    ),
     compliance_fmt = if_else(
       !is.na(total_compliance_cost) & total_compliance_cost > 0,
       paste0("$", format(round(total_compliance_cost), big.mark = ",")),
@@ -401,15 +427,18 @@ fec_cases |>
     `Case` = CASE_NUMBER,
     `Year` = FISCAL_YEAR,
     `Program` = primary_law,
-    `Outcome` = ENF_OUTCOME_DESC,
+    `Status` = ACTIVITY_STATUS_DESC,
+    `Civil penalty` = penalty_fmt,
     `Compliance cost` = compliance_fmt
   ) |>
   arrange(`Year`) |>
-  kable(align = c("l","c","c","l","r")) |>
-  kable_styling(bootstrap_options = c("striped","hover"), full_width = FALSE, font_size = 12)
+  kable(align = c("l","c","c","l","r","r")) |>
+  kable_styling(bootstrap_options = c("striped","hover"), full_width = FALSE, font_size = 11)
 ```
 
-The 2025–2026 SDWA orders against VIWAPA's drinking water plants are the enforcement counterpart to the LCR violations in ECHO: they represent EPA Region 2 requiring VIWAPA to complete its lead service line inventory and implement associated remediation steps.
+The pattern across VIWAPA's enforcement history: civil penalties have been modest (the largest single penalty is $1.3M in 2016, for the 2011 CAA consent decree covering the St. Thomas and St. John power plants). Compliance costs have been substantial, escalating to the $602.9M SDWA commitment in 2026. As of December 2026, four active SDWA enforcement proceedings remain open.
+
+The 2025–2026 SDWA orders are the enforcement counterpart to the LCR violations in ECHO: EPA Region 2 requiring VIWAPA to complete its lead service line inventory and implement the associated compliance steps.
 
 ---
 
@@ -482,17 +511,6 @@ tracts |>
 ```
 
 St. Thomas, the territory's commercial center, has the most active regulated facilities. St. Croix, the larger island by area, hosts major industrial operations including former oil refinery facilities and power generation infrastructure. St. John, the smallest island, has fewer regulated facilities.
-
-### Facility density and income
-
-::: {.light-content}
-![Relationship between 2019 median household income and active non-SDWA facility density by census tract, colored by island.](../figures/light/income_density.png){fig-alt="Scatter plot: median household income vs facility density by census tract" width="100%"}
-:::
-::: {.dark-content}
-![Relationship between 2019 median household income and active non-SDWA facility density by census tract, colored by island.](../figures/dark/income_density.png){fig-alt="Scatter plot: median household income vs facility density" width="100%"}
-:::
-
-The scatter plot shows facility density by tract income. With 29 data points across three islands, no inferential conclusion is warranted. What is visible: the highest-density tracts tend to be in St. Thomas (commercial zones with high facility concentration but varying income levels); St. Croix shows wider variation in both income and facility density.
 
 ### Spatial coverage limitations
 

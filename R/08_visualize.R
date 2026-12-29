@@ -8,12 +8,14 @@
 #           data/processed/tract_analysis.rds  (sf, requires sf package)
 #           data/processed/tract_analysis_table.csv
 #           data/processed/facility_master.csv
+#           data/processed/fec_cases_vi.csv     (from 09_analyze_enforcement.R)
+#           data/raw/bulk_extracts/fec_case_facilities_vi.csv
 #
 # Outputs:  figures/light/*.png
 #           figures/dark/*.png
 #
 # Run after: 02_clean_echo.R, 03_retrieve_census.R, 04_spatial_join.R,
-#            07b_save_validation_tables.R
+#            07b_save_validation_tables.R, 09_analyze_enforcement.R
 #
 # Theme notes: Palettes match the Archipelago light/dark SCSS theme in
 #   reports/themes/.  See plot-styling-guide.md for the canonical palette
@@ -37,6 +39,8 @@ cwa_by_type  <- read_csv("data/processed/validation_cwa_by_type.csv",      show_
 sdwa_contam  <- read_csv("data/processed/validation_sdwa_contaminants.csv", show_col_types = FALSE)
 tract_tbl    <- read_csv("data/processed/tract_analysis_table.csv",         show_col_types = FALSE)
 tracts_sf    <- readRDS("data/processed/tract_analysis.rds")
+fec_cases    <- read_csv("data/processed/fec_cases_vi.csv",                 show_col_types = FALSE)
+fac_links    <- read_csv("data/raw/bulk_extracts/fec_case_facilities_vi.csv", show_col_types = FALSE)
 
 # ---- Archipelago palette definitions ----
 # Source: reports/themes/plot-styling-guide.md
@@ -386,6 +390,164 @@ plot_income_density <- function(pal) {
 }
 
 # ======================================================================
+# Chart 5: Penalty vs. compliance cost by program
+# ======================================================================
+# Civil penalties are the administrative cost of noncompliance.
+# Compliance action costs are the estimated investment required to fix
+# the underlying environmental problem. For the USVI, compliance costs
+# are roughly 100× the civil penalties — concentrated in two facilities
+# (HOVENSA $700M CAA; VIWAPA STX $602.9M SDWA).
+# CERCLA cases are excluded (no civil penalties; compliance costs only).
+# Note: compliance costs are estimated amounts from administrative orders,
+# not necessarily amounts spent or verified independently.
+
+plot_penalty_vs_compliance <- function(pal) {
+  plot_data <- fec_cases |>
+    filter(!is.na(primary_law), primary_law %in% c("CAA", "CWA", "RCRA", "SDWA")) |>
+    group_by(primary_law) |>
+    summarise(
+      civil_penalties   = sum(best_fed_penalty,     na.rm = TRUE),
+      compliance_costs  = sum(total_compliance_cost, na.rm = TRUE),
+      .groups = "drop"
+    ) |>
+    pivot_longer(
+      cols      = c(civil_penalties, compliance_costs),
+      names_to  = "type",
+      values_to = "amount"
+    ) |>
+    mutate(
+      type_label = if_else(type == "civil_penalties",
+                           "Civil penalties", "Compliance costs"),
+      type_label = factor(type_label, levels = c("Civil penalties", "Compliance costs")),
+      program    = factor(primary_law, levels = c("CAA", "RCRA", "CWA", "SDWA"))
+    )
+
+  ggplot(plot_data, aes(x = amount, y = program, fill = type_label)) +
+    geom_col(position = "dodge", width = 0.65) +
+    geom_text(
+      aes(
+        label = if_else(
+          amount >= 1e6,
+          paste0("$", round(amount / 1e6, 0), "M"),
+          if_else(amount >= 1e3, paste0("$", round(amount / 1e3, 0), "K"), "$0")
+        )
+      ),
+      position = position_dodge(width = 0.65),
+      hjust    = -0.1,
+      size     = 3,
+      color    = pal$text
+    ) +
+    scale_x_continuous(
+      labels = label_dollar(scale = 1 / 1e6, suffix = "M"),
+      limits = c(0, 1.15e9),
+      expand = expansion(mult = c(0, 0))
+    ) +
+    scale_fill_manual(
+      values = c("Civil penalties"  = pal$series3,
+                 "Compliance costs" = pal$series1),
+      name = NULL
+    ) +
+    labs(
+      title    = "Compliance costs dwarf civil penalties across all programs",
+      subtitle = "Cumulative historical amounts (all years) | four major EPA programs",
+      x        = "Amount (USD millions)",
+      y        = NULL,
+      caption  = paste0(
+        "Source: EPA ICIS-FE\u0026C bulk data, December 2026. Civil penalties = FED_PENALTY_ASSESSED_AMT\n",
+        "(assessed; collection status unknown). Compliance costs = COMPLIANCE_ACTION_COST from\n",
+        "settlement records (estimated cost of compliance schedules ordered under consent\n",
+        "decrees and UAOs; not independently verified). CAA compliance costs dominated by HOVENSA\n",
+        "$700M (2004); SDWA by VIWAPA STX $602.9M (2026). CERCLA, TSCA, and other programs excluded."
+      )
+    ) +
+    make_theme(pal, base_size = 11) +
+    theme(
+      panel.grid.major.y = element_blank(),
+      legend.position    = "top"
+    )
+}
+
+# ======================================================================
+# Chart 6: VIWAPA 44-year enforcement timeline
+# ======================================================================
+# VIWAPA has been a named defendant in 31 federal enforcement cases across
+# CAA, CWA, RCRA, SDWA, and TSCA from 1982 to 2026. This chart shows each
+# case as a point, colored by program and sized by compliance cost.
+# Cases with no compliance cost are shown at minimum size.
+# The 2026 SDWA case ($602.9M) is explicitly annotated.
+
+plot_viwapa_timeline <- function(pal) {
+  viwapa_act_ids <- fac_links |>
+    filter(str_detect(FACILITY_NAME, "WATER.*POWER|WAPA")) |>
+    pull(ACTIVITY_ID) |>
+    unique()
+
+  timeline_data <- fec_cases |>
+    filter(ACTIVITY_ID %in% viwapa_act_ids) |>
+    mutate(
+      fy_num  = as.integer(FISCAL_YEAR),
+      program = coalesce(primary_law, "Unknown"),
+      comp_cost_m = coalesce(total_compliance_cost, 0) / 1e6,
+      point_size  = pmax(comp_cost_m, 1),
+      is_large    = comp_cost_m > 50
+    ) |>
+    filter(!is.na(fy_num))
+
+  program_colors <- c(
+    "CAA"   = pal$series1,
+    "CWA"   = pal$series2,
+    "SDWA"  = pal$series3,
+    "RCRA"  = pal$muted,
+    "TSCA"  = pal$reference,
+    "Unknown" = pal$muted
+  )
+
+  ggplot(timeline_data, aes(x = fy_num, y = program, color = program, size = point_size)) +
+    geom_jitter(width = 0, height = 0.15, alpha = 0.85) +
+    geom_text(
+      data  = timeline_data |> filter(is_large),
+      aes(
+        label = paste0("$", round(comp_cost_m, 0), "M\ncompliance\ncost"),
+        y     = program
+      ),
+      nudge_y    = 0.4,
+      size       = 2.6,
+      lineheight = 0.85,
+      color      = pal$text,
+      fontface   = "bold"
+    ) +
+    scale_color_manual(values = program_colors, guide = "none") +
+    scale_size_continuous(
+      range  = c(2, 14),
+      name   = "Compliance\ncost ($M)",
+      breaks = c(1, 10, 100, 603),
+      labels = c("< $1M", "$10M", "$100M", "$603M")
+    ) +
+    scale_x_continuous(
+      name   = "Enforcement case fiscal year",
+      breaks = seq(1980, 2030, by = 10),
+      minor_breaks = NULL
+    ) +
+    labs(
+      title    = "VIWAPA under federal enforcement: 1982\u20132026",
+      subtitle = "31 enforcement cases across five EPA programs | point size = compliance cost",
+      y        = NULL,
+      caption  = paste0(
+        "Source: EPA ICIS-FE\u0026C bulk data, December 2026. Each point = one enforcement case.\n",
+        "Programs: CAA (Clean Air Act), CWA (Clean Water Act), SDWA (Safe Drinking Water Act),\n",
+        "RCRA (hazardous waste), TSCA (toxic substances). Compliance costs are estimated amounts\n",
+        "ordered in administrative orders and consent decrees. 2026 SDWA case (02-2026-8051): $602.9M."
+      )
+    ) +
+    make_theme(pal, base_size = 11) +
+    theme(
+      panel.grid.major.x = element_line(color = pal$grid, linewidth = 0.5),
+      panel.grid.major.y = element_line(color = pal$grid, linewidth = 0.3),
+      legend.position    = "right"
+    )
+}
+
+# ======================================================================
 # Save all figures (light + dark)
 # ======================================================================
 
@@ -400,10 +562,11 @@ save_both <- function(stem, plot_fn, width = 8.5, height = 5.5) {
 }
 
 cat("Generating figures...\n")
-save_both("sdwa_violations",  plot_sdwa_violations, width = 8.5, height = 4.5)
-save_both("lcr_summary",      plot_lcr_summary,     width = 7.5, height = 4)
-save_both("cwa_permit_types", plot_cwa_by_type,     width = 8,   height = 4)
-save_both("income_density",   plot_income_density,  width = 7.5, height = 5)
+save_both("sdwa_violations",         plot_sdwa_violations,          width = 8.5, height = 4.5)
+save_both("lcr_summary",             plot_lcr_summary,              width = 7.5, height = 4)
+save_both("cwa_permit_types",        plot_cwa_by_type,              width = 8,   height = 4)
+save_both("penalty_vs_compliance",   plot_penalty_vs_compliance,    width = 9,   height = 5)
+save_both("viwapa_timeline",         plot_viwapa_timeline,          width = 10,  height = 5)
 
 # Map: wider/taller for the three-island geography
 cat("  facility_map (slow - loading sf)\n")
@@ -414,8 +577,9 @@ ggsave("figures/dark/facility_map.png",  p_map_dark,  width = 9, height = 6, dpi
 
 cat("\nAll figures saved to figures/light/ and figures/dark/\n")
 cat("Files:\n")
-cat("  sdwa_violations.png  — SDWA health-based violation rates by system type\n")
-cat("  lcr_summary.png      — Lead and Copper Rule violation breakdown\n")
-cat("  cwa_permit_types.png — CWA violation rates by permit type\n")
-cat("  income_density.png   — Facility density vs. tract income scatter\n")
-cat("  facility_map.png     — Choropleth of active facility density by tract\n")
+cat("  sdwa_violations.png        — SDWA health-based violation rates by system type\n")
+cat("  lcr_summary.png            — Lead and Copper Rule violation breakdown\n")
+cat("  cwa_permit_types.png       — CWA violation rates by permit type\n")
+cat("  penalty_vs_compliance.png  — Civil penalties vs. compliance costs by program\n")
+cat("  viwapa_timeline.png        — VIWAPA 44-year enforcement timeline\n")
+cat("  facility_map.png           — Choropleth of active facility density by tract\n")

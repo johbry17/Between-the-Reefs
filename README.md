@@ -1,7 +1,7 @@
 # Between the Reefs
-## Environmental Regulation and Compliance in the U.S. Virgin Islands
+## A 44-year record of environmental enforcement in the U.S. Virgin Islands
 
-A field note examining what EPA regulatory compliance data reveals — and doesn't reveal — about environmental oversight across four federal programs in the USVI.
+An investigation of federal environmental regulation in the U.S. Virgin Islands, combining ECHO point-in-time compliance data with historical ICIS enforcement records across four major programs.
 
 **[Overview](https://johbry17.github.io/Between-The-Reefs/reports/overview.html)** · **[Analysis](https://johbry17.github.io/Between-The-Reefs/reports/analysis.html)** · **[Data](https://johbry17.github.io/Between-The-Reefs/reports/data.html)** · **[Methods](https://johbry17.github.io/Between-The-Reefs/reports/methods.html)**
 
@@ -9,37 +9,45 @@ A field note examining what EPA regulatory compliance data reveals — and doesn
 
 ## The Research Question
 
-The U.S. Virgin Islands is an American territory of roughly 87,000 people subject to federal environmental law — but operating under a different institutional reality than the fifty states. This study asks: what does publicly available EPA compliance data reveal about the regulated environmental universe in the USVI, and what does it leave unseen?
+What does four decades of federal environmental enforcement reveal about environmental protection in the U.S. Virgin Islands?
 
-The answer turns out to involve a lot of water.
+The territory's 87,000 residents are U.S. citizens subject to the same federal environmental framework as the fifty states. The enforcement record — 872 formal enforcement activities across all programs from 1982 to 2026 — tells a specific story: not primarily about bad actors but about a persistent gap between what federal standards require and what a small, remote, chronically under-resourced territory has been able to deliver.
 
 ---
 
 ## Key Findings
 
-**Drinking water is the most striking finding.** Of 255 active public water systems tracked in EPA's ECHO database, **125 (49%) have current health-based violations** — compliance failures under standards covering maximum contaminant levels and treatment technique requirements. The dominant driver is the **Lead and Copper Rule Revisions (LCRR)**: 124 of 130 systems with current violations cite LCR requirements.
+**The enforcement price tag is not in the penalties.** Since 1982, federal agencies have assessed approximately **$17 million in civil penalties** against USVI facilities. Over the same period, they have ordered approximately **$1.6 billion in compliance action costs** — the estimated investment required under consent decrees and administrative orders to bring facilities into compliance. Compliance costs are roughly 100× civil penalties. The gap reflects not regulatory failure but infrastructure reality.
 
-Both of the territory's main public water utilities — VIWAPA systems on St. Thomas and St. Croix, collectively serving roughly **79% of USVI residents** — carry current health-based violations. Bulk SDWIS data reveals the specific violation type: **violation code 2E — Lead Service Line (LSL) Inventory** under the 2021 LCRR. Both utilities have not completed or submitted the required inventory of lead service lines. This is a data-and-reporting compliance failure, not an action-level exceedance, but it is the prerequisite for corrosion control planning and service line replacement. As of 2025–2026, EPA Region 2 has issued Unilateral Administrative Orders requiring both utilities to complete compliance schedules.
+**VIWAPA has been under continuous federal enforcement since 1982** — 31 cases across five programs (CAA, CWA, RCRA, SDWA, TSCA) over 44 years. As of December 2026, four active SDWA enforcement proceedings remain open. The most recent (case 02-2026-8051, FY2026) carries an estimated **$602.9 million** drinking water infrastructure compliance commitment for the St. Croix drinking water plant — roughly $7,000 per USVI resident.
 
-**CWA violation rates require careful reading.** The 61 active NPDES individual permit holders show an 88.5% violation flag rate — but 13 of 21 significant-noncompliance records are DMR non-receipt violations (failure to file monitoring reports). Only **6 facilities have documented effluent limit exceedances**. High nominal rates primarily reflect a monitoring-and-reporting failure, not confirmed discharges.
+**Half of active USVI water systems have health-based violations.** Of 255 active public water systems in ECHO, 125 (49%) carry current health-based violations. The dominant driver is the **Lead and Copper Rule Revisions of 2021**: 124 of 130 systems with current violations cite LCRR requirements. VIWAPA's two main utilities (serving ~79% of USVI residents) carry violation code **2E — Lead Service Line (LSL) Inventory** — a failure to submit the required inventory of lead service lines in their distribution systems. This is a data-and-reporting compliance failure, not a measured action-level exceedance.
 
-**CWA informal enforcement is not zero.** ECHO's facility endpoint shows zero informal actions — a known field-level artifact. The ICIS-NPDES bulk database documents **2,809 informal enforcement actions** against 107 USVI NPDES facilities, including 1,924 by EPA and 885 by state agencies.
+**CWA informal enforcement is not zero.** ECHO's public interface reports zero informal enforcement actions for all USVI CWA facilities — a known field-level artifact. The ICIS-NPDES bulk database documents **2,809 informal enforcement actions** against 107 USVI facilities, including 1,924 by EPA and 885 by state agencies.
 
-**Air and hazardous waste show cleaner current records.** All 126 CAA-regulated facilities show no current violation in the most recent 12 quarters. 96.6% of 118 active RCRA facilities have no violation identified. The important caveat: ECHO's `AIREvalCnt` counts only Formal Compliance Evaluations (FCEs). ICIS-AIR bulk data shows **84 of 126** USVI CAA facilities (67%) have been evaluated in some capacity; only **42 have no evaluation record** at all — not 108 as the ECHO field suggests.
+**84 of 126 CAA facilities have been evaluated**, not 18 as ECHO's `AIREvalCnt` field suggests. ECHO counts only Formal Compliance Evaluations (FCEs); the ICIS-AIR bulk database also captures Partial Compliance Evaluations (PCEs). Only 42 of 126 USVI CAA facilities have no evaluation record at all.
 
-**The enforcement history tells a different story than current status.** ICIS-FE&C records 872 enforcement activities against USVI facilities: CAA penalties of $8.7M cumulative, RCRA $5.1M, CWA $2.7M, SDWA $242K. HOVENSA accounts for the two largest individual penalties ($5.1M CAA, 2004; $2.3M RCRA, 1996). VIWAPA appears as a defendant across all programs going back to 1982.
+**The St. Croix refinery legacy continues.** HOVENSA (now Limetree Bay / Ocean Point Terminals / Port Hamilton Refining) has accumulated ~$5.9M in civil penalties and ~$743M in compliance costs since 1992, with active enforcement against successor companies continuing through 2024.
 
 ---
 
 ## Selected Figures
 
-**Drinking water: health-based violations by system type**
+**Compliance costs dwarf civil penalties**
 
-![Health-based violation rates by USVI water system category. Community systems (permanent residents) are at 57%; non-transient systems (schools, offices) are at 69%.](figures/light/sdwa_violations.png)
+![Civil penalties versus compliance action costs by program. Compliance costs — the investment required to fix the environmental problem — are roughly 100× the civil penalties assessed by federal agencies. Dominated by HOVENSA ($700M CAA, 2004) and VIWAPA STX ($602.9M SDWA, 2026).](figures/light/penalty_vs_compliance.png)
 
-**Facility density by census tract**
+**VIWAPA under enforcement: 1982–2026**
 
-![Active CAA + CWA + RCRA facilities per 1,000 residents by 2020 census tract. St. Thomas commercial zones have the highest concentration.](figures/light/facility_map.png)
+![VIWAPA enforcement timeline showing 31 cases across five EPA programs from 1982 to 2026. Each point represents one enforcement case; size indicates compliance cost. The 2026 SDWA case ($602.9M) is the largest compliance commitment in USVI enforcement history.](figures/light/viwapa_timeline.png)
+
+**Half of USVI water systems have health-based violations**
+
+![Health-based violation rates by USVI water system category. Community water systems (57%), non-transient non-community systems (69%), and transient systems (19%) all show substantial violation rates. The dominant driver: Lead and Copper Rule Revisions.](figures/light/sdwa_violations.png)
+
+**Active regulated facilities by census tract**
+
+![Active CAA + CWA + RCRA facilities per 1,000 residents by 2020 census tract. St. Thomas commercial zones have the highest concentration; all 29 tracts contain at least one active regulated facility.](figures/light/facility_map.png)
 
 ---
 
@@ -48,12 +56,13 @@ Both of the territory's main public water utilities — VIWAPA systems on St. Th
 | Dimension | Description |
 |-----------|-------------|
 | **Approach** | Descriptive cross-sectional analysis |
-| **Programs** | CAA, CWA, SDWA, RCRA (EPA ECHO) |
+| **Programs** | CAA, CWA, SDWA, RCRA (ECHO) + ICIS FE&C, ICIS-Air, ICIS-NPDES, SDWIS (bulk) |
 | **Geography** | U.S. Virgin Islands (FIPS state 78) |
 | **Facility universe** | 1,632 unique FRS IDs across four programs |
+| **Enforcement universe** | 872 FE&C enforcement activities, 1982–2026 |
 | **Spatial scope** | 29 of 32 USVI census tracts (cartographic geometry) |
 | **Demographic source** | 2020 Decennial Census of Island Areas (DECENNIALDHCVI2020) |
-| **Data retrieved** | November 2026 (ECHO point-in-time snapshot) |
+| **Data retrieved** | ECHO: November 2026; ICIS bulk: December 28, 2026 |
 
 ---
 
@@ -62,11 +71,13 @@ Both of the territory's main public water utilities — VIWAPA systems on St. Th
 | Source | Provider | Coverage |
 |--------|----------|---------|
 | EPA ECHO (CAA, CWA, SDWA, RCRA) | U.S. EPA | All USVI facilities in ECHO, November 2026 |
-| EPA ICIS bulk downloads (ICIS-Air, ICIS-NPDES, ICIS-FE&C, SDWIS) | U.S. EPA | USVI-only extracts in `data/raw/bulk_extracts/`; downloaded December 28, 2026 |
+| ICIS-FE&C bulk (`case_downloads.zip`) | U.S. EPA | 872 USVI enforcement activities, 1982–2026 |
+| ICIS-Air bulk (`ICIS-AIR_downloads.zip`) | U.S. EPA | 126 USVI CAA facilities, 865 FCE/PCE records |
+| ICIS-NPDES bulk (`npdes_downloads.zip`) | U.S. EPA | 390 USVI NPDES facilities, 2,809 informal actions |
+| SDWIS bulk (`SDWA_latest_downloads.zip`) | U.S. EPA | 830 USVI water systems, violation records, 2026Q3 |
 | 2020 Census of Island Areas (DHC) | U.S. Census Bureau | 32 USVI census tracts; 2020 pop/race, 2019 income/poverty |
-| USVI tract geometry | Census/tigris | 29 of 32 tracts (cartographic boundary 2020) |
 
-**National EPA archives are temporary source material.** The original national ZIP archives (`data/raw/echo_bulk/`) were downloaded for extraction only and are not retained in the repository. The compact USVI extracts in `data/raw/bulk_extracts/` (35 CSV files, ~4 MB total) are retained and are sufficient for the full analytical pipeline. See `data/raw/bulk_extracts/README.md` for provenance documentation.
+Compact USVI-only extracts from the national archives are retained at `data/raw/bulk_extracts/` (35 CSV files). The original national ZIP archives are temporary source material and are not retained. See `data/raw/bulk_extracts/README.md` for provenance.
 
 ---
 
@@ -74,12 +85,12 @@ Both of the territory's main public water utilities — VIWAPA systems on St. Th
 
 - **R 4.4.1** — data processing, analysis, and visualization
 - **Quarto 1.10** — publication and website rendering
-- **R packages:** `echor` (ECHO API), `sf` + `tigris` (spatial), `ggplot2` + `scales` (visualization), `leaflet` (interactive map), `dplyr` + `readr` + `tidyr` + `stringr` (data wrangling), `knitr` + `kableExtra` (tables)
+- **R packages:** `echor` (ECHO API), `sf` + `tigris` (spatial), `ggplot2` + `scales` (visualization), `leaflet` (interactive map), `dplyr` + `readr` + `tidyr` + `stringr`, `knitr` + `kableExtra`
 - **SCSS/Bootstrap** — Archipelago theme (light and dark variants)
 
 ---
 
-## Pipeline and Execution Order
+## Pipeline and Execution
 
 > API retrieval requires an internet connection. Census retrieval requires a Census API key in `~/.Renviron` as `CENSUS_API_KEY`.
 
@@ -109,19 +120,16 @@ Rscript R/08_visualize.R
 quarto render
 ```
 
-**The ordinary pipeline does not require the national EPA bulk archives.** The compact USVI extracts in `data/raw/bulk_extracts/` are retained in the repository and are sufficient for steps 6–8. The original national ZIP archives (`data/raw/echo_bulk/`) were temporary source material.
+The ordinary pipeline does not require the original national EPA bulk archives — the compact USVI extracts in `data/raw/bulk_extracts/` are sufficient for steps 6–8.
 
 **To re-extract from original archives** (requires `data/raw/echo_bulk/*.zip`):
-
 ```bash
 Rscript archive/scripts/extract_usvi_bulk.R
 Rscript archive/scripts/fix_fec_part2.R
 Rscript archive/scripts/fix_npdes_extraction.R
 ```
 
-**Validation scripts** (`R/05_data_quality.R`, `R/06_validate_compliance.R`, `R/06b_validate_deeper.R`, `R/07_validation_report.R`) are not required for the production pipeline but document the analytical process and can be run for deeper inspection.
-
-**Exploratory scripts** (`R/00_*.R`) are early-stage reconnaissance. Not part of either pipeline.
+Validation scripts (`R/05_data_quality.R`, `R/06_validate_compliance.R`, `R/06b_validate_deeper.R`, `R/07_validation_report.R`) are not part of the production pipeline but document the analytical process.
 
 ---
 
@@ -143,15 +151,9 @@ Between-the-Reefs/
 │   └── 09_analyze_enforcement.R   # ICIS bulk enforcement analysis
 ├── archive/
 │   └── scripts/                   # Bulk extraction scripts (require original archives)
-│       ├── extract_usvi_bulk.R
-│       ├── fix_fec_part2.R
-│       └── fix_npdes_extraction.R
 ├── data/
 │   ├── raw/
-│   │   ├── echo_caa_vi.csv        # ECHO CAA raw (API)
-│   │   ├── echo_cwa_vi.csv        # ECHO CWA raw (API)
-│   │   ├── echo_sdwa_vi.csv       # ECHO SDWA raw (API)
-│   │   ├── echo_rcra_vi.csv       # ECHO RCRA raw (API)
+│   │   ├── echo_*.csv             # ECHO API data (4 programs)
 │   │   └── bulk_extracts/         # USVI-only ICIS bulk extracts (35 files)
 │   └── processed/                 # Cleaned data, master tables, validation tables
 ├── figures/
@@ -173,13 +175,13 @@ Between-the-Reefs/
 
 ## Important Limitations
 
-1. **866 SDWA-only water systems cannot be spatially placed** — ECHO provides no coordinates for water systems, so the spatial analysis covers only CAA, CWA, and RCRA facilities (53% of unique regulated entities excluded from mapping).
-2. **LCR violation type now known** — VIWAPA's health-based LCR violation is specifically violation code 2E (Lead Service Line Inventory) under the 2021 LCRR. It is a data-and-reporting compliance failure, not an action-level exceedance of lead concentrations.
-3. **CWA high violation rates primarily reflect reporting failures**, not documented discharges.
-4. **84 of 126 CAA facilities have been evaluated** (using ICIS-AIR FCE+PCE data). ECHO's `AIREvalCnt` counts only FCEs, so it shows only 18 as evaluated; 42 have no evaluation record at all.
-5. **Census income/poverty data are from 2019**, not contemporaneous with the 2026 analysis.
-6. **ECHO CWPInformalEnfActCount = 0 is a field-level artifact.** The ICIS-NPDES bulk database documents 2,809 informal enforcement actions against 107 USVI NPDES facilities.
-7. **Data are a November/December 2026 snapshot** — ECHO is updated regularly.
+1. **866 SDWA-only water systems cannot be spatially placed** — ECHO provides no coordinates for water systems; the spatial analysis covers only CAA, CWA, and RCRA facilities.
+2. **LCR violations are reporting failures, not measured exceedances** — VIWAPA's health-based violation (code 2E) is failure to submit the required lead service line inventory under the 2021 LCRR. No recent tap sampling data is available to characterize current lead levels.
+3. **CWA high violation rates primarily reflect reporting failures** — 13 of 21 significant-noncompliance records are DMR non-receipt violations, not documented discharge events.
+4. **Compliance action costs are estimated, not independently verified** — The $602.9M VIWAPA SDWA compliance cost is from ICIS-FE&C records; the underlying administrative order document is not retained in this repository.
+5. **Civil penalty status** — Assessed penalties are recorded; whether they were collected cannot be determined from available fields.
+6. **Census income/poverty data are from 2019**, not contemporaneous with the 2026 analysis.
+7. **ECHO CWPInformalEnfActCount = 0 is a field-level artifact** — The ICIS-NPDES bulk database documents 2,809 informal enforcement actions.
 
 ---
 

@@ -847,7 +847,9 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>Total federal penalties recorded in ICIS-FE&amp;C: CAA $8.7M, RCRA $5.1M, CWA $2.7M, SDWA $242K (cumulative historical, all years). The ECHO facility endpoint <code>CWPInformalEnfActCount = 0</code> is a known field-level artifact; the NPDES bulk database documents extensive informal enforcement history.</p>
+<p><strong>Civil penalties</strong> (from <code>FED_PENALTY_ASSESSED_AMT</code> in <code>fec_case_conclusions_vi.csv</code>, summed per case to avoid double-counting multi-settlement cases): CAA $8.7M, RCRA $5.1M, CWA $2.7M, SDWA $242K (cumulative historical, all years). These are assessed amounts; collection status is not available from these records.</p>
+<p><strong>Compliance action costs</strong> (from <code>COMPLIANCE_ACTION_COST</code> in <code>fec_case_conclusions_vi.csv</code>): CAA $971M, SDWA $605M, CWA $11M, RCRA $16.8M. These are estimated costs of compliance schedule obligations ordered in consent decrees and UAOs — the investment required to achieve compliance — not fines or penalty amounts. The SDWA total is dominated by VIWAPA STX case 02-2026-8051 ($602,949,200, FY2026). These figures are not independently verified in this analysis.</p>
+<p>The ECHO facility endpoint <code>CWPInformalEnfActCount = 0</code> is a known field-level artifact; the NPDES bulk database documents extensive informal enforcement history.</p>
 <hr>
 </section>
 </section>
