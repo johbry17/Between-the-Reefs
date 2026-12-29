@@ -48,15 +48,18 @@ sources_tbl <- data.frame(
   Program = c("Clean Air Act (CAA)", "Clean Water Act (CWA)",
                "Safe Drinking Water Act (SDWA)",
                "Resource Conservation and Recovery Act (RCRA)",
+               "ICIS-FE&C, ICIS-Air, ICIS-NPDES, SDWIS (bulk)",
                "2020 Census of Island Areas"),
   Provider = c("EPA ECHO", "EPA ECHO", "EPA ECHO", "EPA ECHO",
-                "U.S. Census Bureau"),
+                "EPA ECHO bulk downloads", "U.S. Census Bureau"),
   API_function = c("echoAirGetFacilityInfo()", "echoWaterGetFacilityInfo()",
                    "echoSDWGetSystems()", "ECHO REST API (direct)",
+                   "National ZIP archives; USVI extracts in data/raw/bulk_extracts/",
                    "Census API (dec/dhcvi)"),
   Geographic_filter = c("p_st = VI", "p_st = VI", "p_st = VI", "p_st = VI",
+                         "STATE_CODE = VI / PWSID prefix VI",
                          "state = 78 (USVI FIPS)"),
-  Retrieved = rep(retrieval_date, 5),
+  Retrieved = c(rep(retrieval_date, 4), "December 28, 2026", retrieval_date),
   stringsAsFactors = FALSE
 )
 
@@ -216,7 +219,18 @@ Raw data were retrieved on `r retrieval_date`. ECHO is updated regularly. Compli
 
 ### Enforcement case data
 
-ECHO enforcement case-level APIs (which provide penalty dollar amounts for CWA and CAA cases) returned HTTP 500 (server error) during the retrieval window. Penalty dollar amounts for CWA are therefore not available; for CAA, one facility-level penalty amount (`AIRPenalties`) is available from the facility search endpoint. RCRA penalty amounts are similarly unavailable from the facility endpoint.
+ECHO enforcement case-level APIs returned HTTP 500 during the original retrieval. This limitation has been addressed by using national EPA ICIS bulk downloads (downloaded December 28, 2026). Compact USVI-only extracts are retained in `data/raw/bulk_extracts/`. See `data/raw/bulk_extracts/README.md` for the full provenance record.
+
+**Key enforcement counts from bulk data:**
+
+| Source | Records | Facilities |
+|--------|---------|-----------|
+| ICIS-FE&C enforcement activities | 872 | 389 registry IDs |
+| ICIS-NPDES formal enforcement | 251 | 97 |
+| ICIS-NPDES informal enforcement | 2,809 | 107 |
+| ICIS-AIR formal actions | 59 | 24 |
+
+Total federal penalties recorded in ICIS-FE&C: CAA $8.7M, RCRA $5.1M, CWA $2.7M, SDWA $242K (cumulative historical, all years). The ECHO facility endpoint `CWPInformalEnfActCount = 0` is a known field-level artifact; the NPDES bulk database documents extensive informal enforcement history.
 
 ---
 

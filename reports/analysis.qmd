@@ -24,6 +24,9 @@ cwa_snc      <- read_csv("../data/processed/validation_cwa_snc_detail.csv",   sh
 rcra_active  <- read_csv("../data/processed/validation_rcra_active.csv",      show_col_types = FALSE)
 sdwa_contam  <- read_csv("../data/processed/validation_sdwa_contaminants.csv", show_col_types = FALSE)
 caa_sum      <- read_csv("../data/processed/validation_caa_summary.csv",      show_col_types = FALSE)
+caa_evals    <- read_csv("../data/processed/caa_evaluations_vi.csv",          show_col_types = FALSE)
+fec_cases    <- read_csv("../data/processed/fec_cases_vi.csv",                show_col_types = FALSE)
+lcr_detail   <- read_csv("../data/processed/lcr_violation_detail_vi.csv",     show_col_types = FALSE)
 sdwa         <- read_csv("../data/processed/sdwa_clean.csv",                   show_col_types = FALSE)
 sdwa_raw     <- read_csv("../data/raw/echo_sdwa_vi.csv",                       show_col_types = FALSE)
 cwa          <- read_csv("../data/processed/cwa_clean.csv",                    show_col_types = FALSE)
@@ -36,29 +39,37 @@ tracts_all   <- read_csv("../data/processed/census_tracts_table.csv",          s
 sdwa_active  <- sdwa |> filter(active == TRUE)
 sdwa_raw_vi  <- sdwa_raw |> filter(StateCode == "VI", PWSActivityDesc == "Active")
 
-# VIWAPA systems — using pattern from 07_validation_report.R
+# VIWAPA systems
 viwapa <- sdwa_raw_vi |>
   filter(str_detect(str_to_upper(PWSName), "WATER.*POWER|WAPA"))
 viwapa_pop <- sum(as.numeric(viwapa$PopulationServedCount), na.rm = TRUE)
 usvi_pop   <- sum(tracts_all$total_pop, na.rm = TRUE)
 viwapa_pct <- round(100 * viwapa_pop / usvi_pop, 0)
 
-# CAA numbers
+# CAA numbers — ECHO summary
 caa_raw       <- read_csv("../data/raw/echo_caa_vi.csv", show_col_types = FALSE)
-
-# Pre-compute RCRA totals for inline use
-rcra_clean_all <- read_csv("../data/processed/rcra_clean.csv", show_col_types = FALSE)
-n_rcra_all     <- nrow(rcra_clean_all)
-n_rcra_act     <- sum(rcra_clean_all$active, na.rm = TRUE)
-rm(rcra_clean_all)
 n_caa         <- nrow(caa_raw)
 n_caa_major   <- sum(caa_raw$AIRMajorFlag == "Y", na.rm = TRUE)
-n_caa_no_eval <- sum(is.na(caa_raw$AIREvalCnt) | caa_raw$AIREvalCnt == 0)
-n_caa_eval    <- sum(caa_raw$AIREvalCnt > 0, na.rm = TRUE)
+# Corrected using ICIS-AIR bulk data: 42 have no evaluation (not 108)
+n_caa_no_eval_echo <- sum(is.na(caa_raw$AIREvalCnt) | caa_raw$AIREvalCnt == 0)
+n_caa_eval_any     <- sum(caa_evals$has_any_eval, na.rm = TRUE)   # 84 from ICIS-AIR
+n_caa_no_eval      <- n_caa - n_caa_eval_any                       # 42
+
 ritz          <- caa_raw |> filter(AIRPenalties > 0)
 ritz_name     <- if (nrow(ritz) > 0) ritz$AIRName[1] else "N/A"
 ritz_penalty  <- if (nrow(ritz) > 0) format(max(ritz$AIRPenalties, na.rm = TRUE), big.mark = ",") else "0"
 ritz_date     <- if (nrow(ritz) > 0) ritz$AIRLastPenaltyDate[1] else "N/A"
+
+# RCRA
+rcra_clean_all <- read_csv("../data/processed/rcra_clean.csv", show_col_types = FALSE)
+n_rcra_all     <- nrow(rcra_clean_all)
+n_rcra_act     <- sum(rcra_clean_all$active, na.rm = TRUE)
+rm(rcra_clean_all)
+
+# Enforcement counts from bulk data
+n_fec_cases      <- n_distinct(fec_cases$CASE_NUMBER)
+n_npdes_informal <- 2809L   # from npdes_informal_enforcement_vi.csv
+n_caa_formal_fac <- 24L     # from air_formal_actions_vi.csv
 ```
 
 This page examines compliance indicators from EPA's ECHO database for each of the four federal environmental regulatory programs operating in the USVI: the Safe Drinking Water Act, the Clean Water Act, the Clean Air Act, and the Resource Conservation and Recovery Act.
@@ -138,7 +149,9 @@ sdwa_contam |>
 Lead and Copper Rule Revisions (rule code 5200) drive the overwhelming majority of current violations, appearing in 124 of the 130 active systems with current violations. The next most frequent category—Revised Total Coliform Rule—affects 18 systems.
 
 ::: {.callout-important appearance="minimal"}
-**On interpreting LCR violations:** Lead and Copper Rule violations in ECHO record that a system has not met regulatory requirements—but do not specify which requirement. Violations may reflect failure to conduct required monitoring, failure to implement or maintain corrosion control treatment, failure to replace lead service lines on schedule, or exceedance of action levels at the tap. ECHO does not distinguish these sub-types in its facility-level data. A regulatory violation under the LCR does not by itself establish that any resident is drinking water with elevated lead or copper concentrations—though it does mean the utility has not demonstrated compliance with the requirements designed to prevent that.
+**On interpreting LCR violations:** Bulk SDWA data from EPA's SDWIS system reveals the specific violation subtypes for USVI systems. The two main utilities (VIWAPA STT and STX) carry violation code **2E — Lead Service Line (LSL) Inventory** under rule 351, the 2021 Lead and Copper Rule Revisions. This is a failure to complete or submit the required inventory of lead service lines in the distribution system. It is a data-and-reporting compliance violation, not an action-level exceedance of lead or copper concentrations in sampled water. Both utilities also carry code `51` (Initial Tap Sampling under the original LCR) and code `4G` (LSL Reporting under LCRR 2021). The health-based designation applies to code 2E only.
+
+Knowing what the violation *is* matters enormously here: an LSL inventory failure means the utility has not documented where its lead service lines are, which is itself a condition EPA treats as a health-based compliance failure because knowing pipe inventory is the prerequisite for corrosion control and service line replacement planning.
 :::
 
 ### VIWAPA: the utilities serving most USVI residents
@@ -260,7 +273,7 @@ Of the 21 significant noncompliance (SNC) records across all CWA permit types:
 The high nominal violation rates for individual permits primarily reflect a monitoring-and-reporting failure, not a documented pattern of harmful discharges. The 6 effluent violations represent the most substantive CWA compliance findings in the data.
 
 ::: {.callout-note appearance="minimal"}
-**Informal enforcement:** The CWA database shows `CWPInformalEnfActCount = 0` for all `r nrow(cwa)` permit records. This is likely a data quality limitation of the facility search endpoint rather than a genuine finding of zero informal enforcement actions across all USVI water permittees.
+**Informal enforcement:** The ECHO facility search API reports `CWPInformalEnfActCount = 0` for all `r nrow(cwa)` permit records — a known field-level data quality limitation. The ICIS-NPDES bulk database documents **`r n_npdes_informal` informal enforcement actions** against USVI NPDES facilities (1,924 by EPA, 885 by state agencies), including 107 unique permit holders. The dominant action type is Letter of Violation or Warning Letter (2,178 records). This is not zero; the ECHO API field simply does not capture this history.
 :::
 
 ---
@@ -297,13 +310,98 @@ caa_sum |>
 
 The `r n_caa_major` major-source facilities include power generation facilities, the Limetree Bay terminal, and several large industrial or institutional operations across both main islands.
 
-### An important caveat: the evaluation gap
+### An important correction: the evaluation gap
 
-`r n_caa_no_eval` of `r n_caa` facilities have no evaluation record (AIREvalCnt = 0 or NA). These facilities have not had an inspection or evaluation documented in ECHO, which means their "clean" compliance status reflects the absence of documented scrutiny, not a confirmed inspection result. The 18 facilities that have been evaluated show clean records. The remaining `r n_caa_no_eval` are simply unevaluated in the ECHO system.
+ECHO's `AIREvalCnt` field counts only **Formal Compliance Evaluations (FCEs)**. The ICIS-AIR bulk database records both FCEs and **Partial Compliance Evaluations (PCEs)**, which represent a broader inspection category.
 
-### The Ritz-Carlton penalty
+Corrected count using ICIS-AIR data:
+- **84 of 126** facilities (67%) have at least one FCE or PCE on record
+- **42 of 126** (33%) have no evaluation of any kind in ICIS-AIR
+- **48** have PCE-only evaluations — not counted in ECHO's AIREvalCnt field
+- **18** have both FCE and PCE records (matching ECHO's 18 with AIREvalCnt > 0)
 
-One facility—`r ritz_name`—has a penalty of \$`r ritz_penalty` recorded in ECHO, with a penalty date of `r ritz_date`. Its current compliance status shows "No Violation Identified," which typically indicates the underlying violation was resolved and the compliance cycle updated. The penalty itself is a matter of enforcement record; the current status reflects the most recent regulatory cycle.
+The previous analysis cited "108 of 126 facilities have no evaluation record" based on ECHO's AIREvalCnt. The correct finding is that **42 of 126 have no evaluation record** in ICIS-AIR, and the remaining 84 have been evaluated in some capacity. The clean compliance record (all 126 showing no current violation in ECHO) is consistent with what ICIS-AIR shows: 23 facilities have historical violation records, all resolved.
+
+ECHO's `AIREvalCnt` field undercounts evaluations by design — it was never intended to capture PCEs. This is not an error in ECHO; it is a documentation gap that affects interpretation of the "unevaluated" claim.
+
+### The Ritz-Carlton: a multi-program enforcement history
+
+One facility — `r ritz_name` — has a penalty of \$`r ritz_penalty` recorded in ECHO's CAA facility data, with a penalty date of `r ritz_date`. That penalty reflects the 2026 Clean Air Act enforcement action. But the Ritz-Carlton's regulatory history runs deeper.
+
+ICIS-FE&C records six enforcement settlements against the Ritz-Carlton across three federal programs:
+
+| Year | Program | Case | Amount |
+|------|---------|------|--------|
+| 2005 | SDWA | 02-2005-8116 | UAO (no penalty) |
+| 2006 | SDWA | 02-2006-8418 | $1,000 |
+| 2012 | SDWA | 02-2012-8052 | UAO (no penalty) |
+| 2023 | CWA | 02-2023-3301 | $29,987 + $27,000 SEP |
+| 2026 | CAA | 02-2026-1007 | $349,600 |
+
+The 2023 CWA action (case 02-2023-3301) involved wastewater discharge monitoring and reporting violations; the penalty and supplemental environmental project are confirmed by EPA's public press release. The 2026 CAA action (case 02-2026-1007) is a Section 113(d) administrative settlement — a formal compliance order with penalty.
+
+Its current compliance status shows "No Violation Identified." That is accurate: a resolved enforcement settlement doesn't remain a current violation. This distinction illustrates why a point-in-time snapshot and a historical enforcement record tell different stories about the same facility.
+
+---
+
+## Enforcement history: what ECHO's current-status view misses
+
+ECHO's facility-level compliance fields reflect current status. The ICIS-FE&C bulk database reveals the historical enforcement record — which looks substantially different.
+
+```{r}
+#| label: tbl-top-penalties
+#| echo: false
+
+fec_cases |>
+  filter(!is.na(best_fed_penalty), best_fed_penalty > 0) |>
+  arrange(desc(best_fed_penalty)) |>
+  head(12) |>
+  mutate(
+    penalty_fmt = paste0("$", format(round(best_fed_penalty), big.mark = ","))
+  ) |>
+  select(
+    `Case` = CASE_NUMBER,
+    `Year` = FISCAL_YEAR,
+    `Facility` = primary_facility,
+    `Program` = primary_law,
+    `Penalty` = penalty_fmt,
+    `Status` = ACTIVITY_STATUS_DESC
+  ) |>
+  kable(align = c("l","c","l","c","r","l")) |>
+  kable_styling(bootstrap_options = c("striped","hover"), full_width = FALSE, font_size = 12)
+```
+
+**HOVENSA** (now Limetree Bay / Ocean Point Terminal on St. Croix) accounts for the two largest penalties: $5.1M CAA (2004) and $2.3M RCRA (1996). Both cases remain in "Final Order Entered" status — meaning compliance schedules are still active.
+
+**VIWAPA** appears repeatedly across all programs going back to 1982. Its most recent enforcement actions (2025–2026) are under SDWA — Unilateral Administrative Orders requiring compliance schedules for the drinking-water plants on St. Thomas and St. Croix. The compliance action costs associated with the 2025–2026 orders reflect major infrastructure requirements.
+
+```{r}
+#| label: tbl-viwapa-enforcement
+#| echo: false
+
+fec_cases |>
+  filter(str_detect(coalesce(primary_facility, ""), "WATER.*POWER|WAPA")) |>
+  filter(as.numeric(FISCAL_YEAR) >= 2015) |>
+  mutate(
+    compliance_fmt = if_else(
+      !is.na(total_compliance_cost) & total_compliance_cost > 0,
+      paste0("$", format(round(total_compliance_cost), big.mark = ",")),
+      "—"
+    )
+  ) |>
+  select(
+    `Case` = CASE_NUMBER,
+    `Year` = FISCAL_YEAR,
+    `Program` = primary_law,
+    `Outcome` = ENF_OUTCOME_DESC,
+    `Compliance cost` = compliance_fmt
+  ) |>
+  arrange(`Year`) |>
+  kable(align = c("l","c","c","l","r")) |>
+  kable_styling(bootstrap_options = c("striped","hover"), full_width = FALSE, font_size = 12)
+```
+
+The 2025–2026 SDWA orders against VIWAPA's drinking water plants are the enforcement counterpart to the LCR violations in ECHO: they represent EPA Region 2 requiring VIWAPA to complete its lead service line inventory and implement associated remediation steps.
 
 ---
 

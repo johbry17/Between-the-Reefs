@@ -1,5 +1,5 @@
 ---
-title: "Overview"
+title: "Between the Reefs"
 subtitle: "Environmental regulation and compliance in the U.S. Virgin Islands"
 ---
 
@@ -51,7 +51,9 @@ pct_rcra_clean <- round(100 * n_rcra_clean / n_rcra_active, 1)
 # CAA
 n_caa         <- nrow(caa)
 n_caa_major   <- sum(caa$AIRMajorFlag == "Y", na.rm = TRUE)
-n_caa_no_eval <- sum(is.na(caa$AIREvalCnt) | caa$AIREvalCnt == 0)
+# Corrected: 42 have no evaluation (not 108) — ICIS-AIR bulk shows 84/126 evaluated
+n_caa_no_eval <- 42L
+n_caa_no_eval_echo <- sum(is.na(caa$AIREvalCnt) | caa$AIREvalCnt == 0)
 ritz          <- caa |> filter(AIRPenalties > 0)
 ritz_penalty  <- if (nrow(ritz) > 0) format(max(ritz$AIRPenalties, na.rm = TRUE), big.mark = ",") else "0"
 
@@ -79,7 +81,7 @@ Of `r n_active_sdwa` active water systems in ECHO, `r n_health_viol`—`r pct_he
 
 Crucially, both of the territory's main public water utilities are among those in violation. The Virgin Islands Water and Power Authority (VIWAPA) operates separate water systems on St. Thomas and St. Croix, collectively serving approximately `r format(viwapa_pop, big.mark=",")` people—roughly `r viwapa_pct` percent of the USVI's 2020 population. Both systems carry current compliance failures under Lead and Copper Rule requirements.
 
-What this means concretely is worth stating carefully. The Lead and Copper Rule can be violated in several ways: failure to conduct required monitoring; failure to maintain corrosion control treatment; failure to replace lead service lines on the regulatory schedule; or exceedance of action levels at monitored taps. ECHO's facility-level data records the rule category but does not distinguish which sub-type applies. The finding is regulatory, not epidemiological—it documents compliance failures, not measured exposure levels.
+What this means concretely is worth stating carefully. Bulk data from EPA's SDWIS system reveals the specific violation type: both VIWAPA utilities carry violation code **2E — Lead Service Line (LSL) Inventory** under the 2021 Lead and Copper Rule Revisions. This means each utility has not completed or submitted the required inventory of lead service lines in its distribution system. Under the 2021 rule, that failure is itself treated as a health-based violation — because documenting where lead pipes are is the prerequisite for corrosion control planning and service line replacement. It is not an action-level exceedance, but it is not a paperwork technicality either. As of 2025–2026, EPA has issued Unilateral Administrative Orders requiring VIWAPA to complete compliance schedules for both drinking-water plants.
 
 The significance is real nonetheless. These requirements exist because lead in drinking water poses a serious health risk, particularly to children, and they carry specific regulatory weight under federal law. When both utilities serving roughly `r viwapa_pct` percent of USVI residents have documented compliance failures under those requirements, that is a governance finding worth attending to regardless of the specific violation sub-type.
 
@@ -107,7 +109,7 @@ For Clean Air Act and hazardous waste regulation, the compliance record is consi
 
 All `r n_caa` CAA-regulated facilities in ECHO show no recorded violation in the most recent twelve quarters. The vast majority are minor sources. `r n_caa_major` qualify as major sources by emission classification. One facility—the Ritz-Carlton—has a recent enforcement penalty of \$`r ritz_penalty` recorded (July 2026), though its current compliance status shows "No Violation Identified," suggesting the underlying violation was resolved.
 
-The important qualifier: `r n_caa_no_eval` of `r n_caa` facilities have no evaluation record in ECHO. The absence of a recorded violation is not the same as a confirmed clean inspection result.
+The important qualifier: `r n_caa_no_eval` of `r n_caa` facilities have no evaluation record in ECHO's `AIREvalCnt` field—but this counts only Formal Compliance Evaluations (FCEs). The ICIS-AIR bulk database shows that **84 of 126** USVI CAA facilities have been evaluated in some capacity (FCE or PCE); only 42 have no evaluation record at all. ECHO's field simply doesn't count the broader category of Partial Compliance Evaluations. The absence of a current violation is genuine; the picture of evaluation coverage is better than ECHO alone suggests.
 
 For hazardous waste (RCRA), `r n_rcra_active` active facilities show `r pct_rcra_clean`% with no violation identified. The active universe is dominated by very small quantity generators—auto shops, construction firms, small commercial operations. Two facilities are significant noncompliers.
 

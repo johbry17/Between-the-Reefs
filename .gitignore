@@ -1,6 +1,9 @@
 # Environment variables / secrets
 .env
 
+# Large temporary national EPA bulk archives (temporary source material — delete after extraction)
+echo_bulk/
+
 # R session artifacts
 .Rhistory
 .RData

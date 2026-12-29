@@ -1,0 +1,858 @@
+ACTIVITY_ID,CASE_NUMBER,VIOLATION_TYPE_CODE,RANK_ORDER,VIOLATION_TYPE_DESC
+7615,02-2000-8023,REP,1,Violations Of Reporting Requirements
+7616,02-2000-8024,REP,1,Violations Of Reporting Requirements
+7617,02-2000-8025,REP,1,Violations Of Reporting Requirements
+7618,02-2000-8026,REP,1,Violations Of Reporting Requirements
+7665,02-2000-8073,REP,1,Violations Of Reporting Requirements
+7666,02-2000-8074,REP,1,Violations Of Reporting Requirements
+7667,02-2000-8075,REP,1,Violations Of Reporting Requirements
+7668,02-2000-8076,REP,1,Violations Of Reporting Requirements
+8657,02-2001-8264,AOVIOL,1,Violation Of A Previously Issued AO
+7642,02-2000-8050,REP,1,Violations Of Reporting Requirements
+7643,02-2000-8051,REP,1,Violations Of Reporting Requirements
+7644,02-2000-8052,REP,1,Violations Of Reporting Requirements
+7614,02-2000-8022,REP,1,Violations Of Reporting Requirements
+7687,02-2000-8095,REP,1,Violations Of Reporting Requirements
+7688,02-2000-8096,REP,1,Violations Of Reporting Requirements
+7689,02-2000-8097,REP,1,Violations Of Reporting Requirements
+7690,02-2000-8098,REP,1,Violations Of Reporting Requirements
+7596,02-2000-8004,REP,1,Violations Of Reporting Requirements
+7597,02-2000-8005,REP,1,Violations Of Reporting Requirements
+7598,02-2000-8006,REP,1,Violations Of Reporting Requirements
+7599,02-2000-8007,REP,1,Violations Of Reporting Requirements
+7600,02-2000-8008,REP,1,Violations Of Reporting Requirements
+7601,02-2000-8009,REP,1,Violations Of Reporting Requirements
+7602,02-2000-8010,REP,1,Violations Of Reporting Requirements
+7603,02-2000-8011,REP,1,Violations Of Reporting Requirements
+8855,02-2002-8003,PWSMR,1,PWS Monitoring/Reporting
+6197,02-1997-0293,UST,1,"UST Requirements, Other Than LDAR"
+7590,02-2000-7919,GFR,1,General Facility Requirements
+8856,02-2002-8004,PWSMR,1,PWS Monitoring/Reporting
+8859,02-2002-8007,PWSMR,1,PWS Monitoring/Reporting
+8862,02-2002-8010,PWSMR,1,PWS Monitoring/Reporting
+6255,02-1997-0352,UST,1,"UST Requirements, Other Than LDAR"
+6255,02-1997-0352,CLO,2,Closure & Post-Closure Requirements
+6054,02-1997-0141,CLO,1,Closure & Post-Closure Requirements
+5185,02-1994-0284,PRMTVL,1,Violation Of A Permit Requirement
+8129,02-2000-8739,AOVIOL,1,Violation Of A Previously Issued AO
+8130,02-2000-8740,AOVIOL,1,Violation Of A Previously Issued AO
+8131,02-2000-8741,AOVIOL,1,Violation Of A Previously Issued AO
+5031,02-1994-0120,OTHER,1,Other/Miscellaneous
+7669,02-2000-8077,REP,1,Violations Of Reporting Requirements
+7670,02-2000-8078,REP,1,Violations Of Reporting Requirements
+7671,02-2000-8079,REP,1,Violations Of Reporting Requirements
+8128,02-2000-8738,AOVIOL,1,Violation Of A Previously Issued AO
+6664,02-1998-0314,UST,1,"UST Requirements, Other Than LDAR"
+3790,02-1990-0042,PWSSA,1,PWS Sampling & Analyzing
+3790,02-1990-0042,REP,2,Violations Of Reporting Requirements
+5803,02-1996-0203,GFR,1,General Facility Requirements
+5803,02-1996-0203,LDT,2,Land Disposal & Treatment
+8663,02-2001-8270,AOVIOL,1,Violation Of A Previously Issued AO
+8665,02-2001-8272,AOVIOL,1,Violation Of A Previously Issued AO
+8519,02-2001-8004,REP,1,Violations Of Reporting Requirements
+7579,02-2000-7908,GFR,1,General Facility Requirements
+7581,02-2000-7910,GFR,1,General Facility Requirements
+7582,02-2000-7911,REC,1,Violation Of Req. To Monitior/Maintain Records
+7648,02-2000-8056,REP,1,Violations Of Reporting Requirements
+7649,02-2000-8057,REP,1,Violations Of Reporting Requirements
+7650,02-2000-8058,REP,1,Violations Of Reporting Requirements
+8649,02-2001-8256,AOVIOL,1,Violation Of A Previously Issued AO
+7604,02-2000-8012,REP,1,Violations Of Reporting Requirements
+5125,02-1994-0222,NOPRMT,1,"Discharge, Emission Or Activity WO Required Permit"
+7605,02-2000-8013,REP,1,Violations Of Reporting Requirements
+7606,02-2000-8014,REP,1,Violations Of Reporting Requirements
+7645,02-2000-8053,REP,1,Violations Of Reporting Requirements
+7646,02-2000-8054,REP,1,Violations Of Reporting Requirements
+7647,02-2000-8055,REP,1,Violations Of Reporting Requirements
+8865,02-2002-8013,PWSMR,1,PWS Monitoring/Reporting
+6073,02-1997-0160,UST,1,"UST Requirements, Other Than LDAR"
+6073,02-1997-0160,GFR,2,General Facility Requirements
+6073,02-1997-0160,CLO,3,Closure & Post-Closure Requirements
+7672,02-2000-8080,REP,1,Violations Of Reporting Requirements
+7673,02-2000-8081,REP,1,Violations Of Reporting Requirements
+7674,02-2000-8082,REP,1,Violations Of Reporting Requirements
+7675,02-2000-8083,REP,1,Violations Of Reporting Requirements
+7676,02-2000-8084,REP,1,Violations Of Reporting Requirements
+7677,02-2000-8085,REP,1,Violations Of Reporting Requirements
+7678,02-2000-8086,REP,1,Violations Of Reporting Requirements
+7679,02-2000-8087,REP,1,Violations Of Reporting Requirements
+7680,02-2000-8088,REP,1,Violations Of Reporting Requirements
+7681,02-2000-8089,REP,1,Violations Of Reporting Requirements
+7682,02-2000-8090,REP,1,Violations Of Reporting Requirements
+7683,02-2000-8091,REP,1,Violations Of Reporting Requirements
+7684,02-2000-8092,REP,1,Violations Of Reporting Requirements
+7685,02-2000-8093,REP,1,Violations Of Reporting Requirements
+7686,02-2000-8094,REP,1,Violations Of Reporting Requirements
+7622,02-2000-8030,REP,1,Violations Of Reporting Requirements
+7623,02-2000-8031,REP,1,Violations Of Reporting Requirements
+7624,02-2000-8032,REP,1,Violations Of Reporting Requirements
+7625,02-2000-8033,REP,1,Violations Of Reporting Requirements
+7626,02-2000-8034,REP,1,Violations Of Reporting Requirements
+7627,02-2000-8035,REP,1,Violations Of Reporting Requirements
+7628,02-2000-8036,REP,1,Violations Of Reporting Requirements
+5093,02-1994-0188,AOVIOL,1,Violation Of A Previously Issued AO
+5345,02-1995-0144,AOVIOL,1,Violation Of A Previously Issued AO
+5345,02-1995-0144,PWSSA,2,PWS Sampling & Analyzing
+5345,02-1995-0144,PWSNP,3,PWS Notification To Public
+8659,02-2001-8266,AOVIOL,1,Violation Of A Previously Issued AO
+8661,02-2001-8268,AOVIOL,1,Violation Of A Previously Issued AO
+7657,02-2000-8065,REP,1,Violations Of Reporting Requirements
+7658,02-2000-8066,REP,1,Violations Of Reporting Requirements
+7659,02-2000-8067,REP,1,Violations Of Reporting Requirements
+7651,02-2000-8059,REP,1,Violations Of Reporting Requirements
+7652,02-2000-8060,REP,1,Violations Of Reporting Requirements
+7653,02-2000-8061,REP,1,Violations Of Reporting Requirements
+7654,02-2000-8062,REP,1,Violations Of Reporting Requirements
+7655,02-2000-8063,REP,1,Violations Of Reporting Requirements
+7656,02-2000-8064,REP,1,Violations Of Reporting Requirements
+8868,02-2002-8016,PWSMR,1,PWS Monitoring/Reporting
+7629,02-2000-8037,REP,1,Violations Of Reporting Requirements
+7630,02-2000-8038,REP,1,Violations Of Reporting Requirements
+7631,02-2000-8039,REP,1,Violations Of Reporting Requirements
+7632,02-2000-8040,REP,1,Violations Of Reporting Requirements
+7633,02-2000-8041,REP,1,Violations Of Reporting Requirements
+7634,02-2000-8042,REP,1,Violations Of Reporting Requirements
+7635,02-2000-8043,REP,1,Violations Of Reporting Requirements
+7636,02-2000-8044,REP,1,Violations Of Reporting Requirements
+7637,02-2000-8045,REP,1,Violations Of Reporting Requirements
+7638,02-2000-8046,REP,1,Violations Of Reporting Requirements
+7639,02-2000-8047,REP,1,Violations Of Reporting Requirements
+7640,02-2000-8048,REP,1,Violations Of Reporting Requirements
+7641,02-2000-8049,REP,1,Violations Of Reporting Requirements
+7619,02-2000-8027,REP,1,Violations Of Reporting Requirements
+7620,02-2000-8028,REP,1,Violations Of Reporting Requirements
+7621,02-2000-8029,REP,1,Violations Of Reporting Requirements
+7660,02-2000-8068,REP,1,Violations Of Reporting Requirements
+7661,02-2000-8069,REP,1,Violations Of Reporting Requirements
+7662,02-2000-8070,REP,1,Violations Of Reporting Requirements
+7663,02-2000-8071,REP,1,Violations Of Reporting Requirements
+7664,02-2000-8072,REP,1,Violations Of Reporting Requirements
+7564,02-2000-7302,GFR,1,General Facility Requirements
+7607,02-2000-8015,REP,1,Violations Of Reporting Requirements
+7608,02-2000-8016,REP,1,Violations Of Reporting Requirements
+7609,02-2000-8017,REP,1,Violations Of Reporting Requirements
+7610,02-2000-8018,REP,1,Violations Of Reporting Requirements
+7611,02-2000-8019,REP,1,Violations Of Reporting Requirements
+7612,02-2000-8020,REP,1,Violations Of Reporting Requirements
+7613,02-2000-8021,REP,1,Violations Of Reporting Requirements
+7574,02-2000-7903,GFR,1,General Facility Requirements
+7577,02-2000-7906,GFR,1,General Facility Requirements
+4685,02-1993-0045,PRMTVL,1,Violation Of A Permit Requirement
+5571,02-1995-0376,NESHAP,1,National Emission Standard For Hazardous Air Pollutant
+4842,02-1993-0214,NA,1,Not Applicable (RCRA/3008h)
+2323,02-1986-0421,SIP,1,"Violation Of A SIP, Not Otherwise Specified"
+8134,02-2000-8744,AOVIOL,1,Violation Of A Previously Issued AO
+4956,02-1994-0044,STRAT,1,Stratosperic Ozone Protection Violation
+4997,02-1994-0086,REP,1,Violations Of Reporting Requirements
+8127,02-2000-8737,AOVIOL,1,Violation Of A Previously Issued AO
+6838,02-1999-0509,404PMT,1,Discharge Without Or In Violation Of A 404 Permit
+8669,02-2001-8276,AOVIOL,1,Violation Of A Previously Issued AO
+8670,02-2001-8277,AOVIOL,1,Violation Of A Previously Issued AO
+8640,02-2001-8131,PWSMR,1,PWS Monitoring/Reporting
+8641,02-2001-8132,PWSMR,1,PWS Monitoring/Reporting
+8643,02-2001-8135,PWSMR,1,PWS Monitoring/Reporting
+8645,02-2001-8252,AOVIOL,1,Violation Of A Previously Issued AO
+8647,02-2001-8254,AOVIOL,1,Violation Of A Previously Issued AO
+8666,02-2001-8273,AOVIOL,1,Violation Of A Previously Issued AO
+8646,02-2001-8253,AOVIOL,1,Violation Of A Previously Issued AO
+8870,02-2002-8018,PWSMR,1,PWS Monitoring/Reporting
+91250,02-2003-8032,PWSMR,NA,PWS Monitoring/Reporting
+91254,02-2003-8033,PWSMR,NA,PWS Monitoring/Reporting
+91257,02-2003-8034,PWSMR,NA,PWS Monitoring/Reporting
+91206,02-2003-8035,PWSMR,NA,PWS Monitoring/Reporting
+5032,02-1994-0121,GFR,1,General Facility Requirements
+91207,02-2003-8081,PWSMR,NA,PWS Monitoring/Reporting
+8132,02-2000-8742,AOVIOL,1,Violation Of A Previously Issued AO
+8133,02-2000-8743,AOVIOL,1,Violation Of A Previously Issued AO
+5009,02-1994-0098,PRMTVL,1,Violation Of A Permit Requirement
+5059,02-1994-0149,REP,1,Violations Of Reporting Requirements
+8496,02-2001-7901,GFR,1,General Facility Requirements
+8854,02-2002-8002,PWSMR,1,PWS Monitoring/Reporting
+8858,02-2002-8006,PWSMR,1,PWS Monitoring/Reporting
+108304,02-2004-8001,PWTCR,NA,PWS Total Coliform Rule
+4554,02-1992-0205,INFO,1,CAA/114 (Info)
+8844,02-2002-7907,STR,1,Violation Of Storage Facility Requirements
+7137,02-1999-7511,GFR,1,General Facility Requirements
+3793,02-1990-0045,PWSSA,1,PWS Sampling & Analyzing
+3793,02-1990-0045,REP,2,Violations Of Reporting Requirements
+7249,02-2000-0512,PSD,1,Prevention Of Significant Deterioration
+7589,02-2000-7918,CLO,1,Closure & Post-Closure Requirements
+7592,02-2000-7921,GFR,1,General Facility Requirements
+5342,02-1995-0141,AOVIOL,1,Violation Of A Previously Issued AO
+5342,02-1995-0141,PWSSA,2,PWS Sampling & Analyzing
+5342,02-1995-0141,PWSNP,3,PWS Notification To Public
+3792,02-1990-0044,PWSSA,1,PWS Sampling & Analyzing
+3792,02-1990-0044,REP,2,Violations Of Reporting Requirements
+8863,02-2002-8011,PWSMR,1,PWS Monitoring/Reporting
+8660,02-2001-8267,AOVIOL,1,Violation Of A Previously Issued AO
+8655,02-2001-8262,AOVIOL,1,Violation Of A Previously Issued AO
+8490,02-2001-7301,BENZW,1,Benzene Waste
+8869,02-2002-8017,PWSMR,1,PWS Monitoring/Reporting
+8860,02-2002-8008,PWSMR,1,PWS Monitoring/Reporting
+8861,02-2002-8009,PWSMR,1,PWS Monitoring/Reporting
+3048,02-1988-0487,NESHAP,1,National Emission Standard For Hazardous Air Pollutant
+5344,02-1995-0143,AOVIOL,1,Violation Of A Previously Issued AO
+5344,02-1995-0143,PWSSA,2,PWS Sampling & Analyzing
+5344,02-1995-0143,PWSNP,3,PWS Notification To Public
+5348,02-1995-0147,AOVIOL,1,Violation Of A Previously Issued AO
+5348,02-1995-0147,PWSSA,2,PWS Sampling & Analyzing
+5348,02-1995-0147,PWSNP,3,PWS Notification To Public
+4482,02-1992-0131,PRMTVL,1,Violation Of A Permit Requirement
+8662,02-2001-8269,AOVIOL,1,Violation Of A Previously Issued AO
+8651,02-2001-8258,AOVIOL,1,Violation Of A Previously Issued AO
+7554,02-2000-7102,CON,1,Container Requirements
+7554,02-2000-7102,GFR,2,General Facility Requirements
+5470,02-1995-0271,CON,1,Container Requirements
+5572,02-1995-0377,NSPS,1,New Source Performance Standard
+3281,02-1988-0754,GFR,1,General Facility Requirements
+3282,02-1988-0755,GFR,1,General Facility Requirements
+8648,02-2001-8255,AOVIOL,1,Violation Of A Previously Issued AO
+2852,02-1988-0163,IND,1,Industrial Source
+2853,02-1988-0164,IND,1,Industrial Source
+1954,02-1985-0053,PWSMCL,1,PWS Maximum Contaminant Level
+3789,02-1990-0041,PWSSA,1,PWS Sampling & Analyzing
+3789,02-1990-0041,REP,2,Violations Of Reporting Requirements
+3013,02-1988-0392,PRMTVL,1,Violation Of A Permit Requirement
+2863,02-1988-0178,SIP,1,"Violation Of A SIP, Not Otherwise Specified"
+4540,02-1992-0190,REP,1,Violations Of Reporting Requirements
+4540,02-1992-0190,GFR,2,General Facility Requirements
+3389,02-1989-0024,SIP,1,"Violation Of A SIP, Not Otherwise Specified"
+3389,02-1989-0024,NSPS,2,New Source Performance Standard
+4532,02-1992-0181,SPILL,1,Oil Spill Violation Under CWA/OPA
+8656,02-2001-8263,AOVIOL,1,Violation Of A Previously Issued AO
+8658,02-2001-8265,AOVIOL,1,Violation Of A Previously Issued AO
+5346,02-1995-0145,AOVIOL,1,Violation Of A Previously Issued AO
+5346,02-1995-0145,PWSSA,2,PWS Sampling & Analyzing
+5346,02-1995-0145,PWSNP,3,PWS Notification To Public
+3788,02-1990-0040,PWSSA,1,PWS Sampling & Analyzing
+3788,02-1990-0040,REP,2,Violations Of Reporting Requirements
+8667,02-2001-8274,AOVIOL,1,Violation Of A Previously Issued AO
+8498,02-2001-7903,GFR,1,General Facility Requirements
+3791,02-1990-0043,PWSSA,1,PWS Sampling & Analyzing
+3791,02-1990-0043,REP,2,Violations Of Reporting Requirements
+8650,02-2001-8257,AOVIOL,1,Violation Of A Previously Issued AO
+3407,02-1989-0044,NESHAP,1,National Emission Standard For Hazardous Air Pollutant
+143945,02-2005-8034,PWSMR,NA,PWS Monitoring/Reporting
+142367,02-2005-8035,PWSMR,NA,PWS Monitoring/Reporting
+90260,02-2003-8028,PWSMR,NA,PWS Monitoring/Reporting
+150225,02-2005-8065,PWSMR,NA,PWS Monitoring/Reporting
+150228,02-2005-8112,PWSMR,NA,PWS Monitoring/Reporting
+150229,02-2005-8165,PWSMR,NA,PWS Monitoring/Reporting
+150231,02-2005-8117,PWSMR,NA,PWS Monitoring/Reporting
+150235,02-2005-8125,PWSMR,NA,PWS Monitoring/Reporting
+150238,02-2005-8133,PWSMR,NA,PWS Monitoring/Reporting
+87860,02-2002-7301,GFR,NA,General Facility Requirements
+89464,02-2003-8014,PWSMR,NA,PWS Monitoring/Reporting
+89465,02-2003-8015,PWSMR,NA,PWS Monitoring/Reporting
+153903,02-2005-8089,PWSMR,NA,PWS Monitoring/Reporting
+150483,02-2005-8036,PWSMR,NA,PWS Monitoring/Reporting
+142359,02-2005-8039,PWSMR,NA,PWS Monitoring/Reporting
+135274,02-2005-8006,PWSMR,NA,PWS Monitoring/Reporting
+165535,02-2006-3401,NOPRMT,NA,"Discharge, Emission Or Activity WO Required Permit"
+103902,02-2003-8104,PWSMR,NA,PWS Monitoring/Reporting
+143401,02-2005-8169,PWSMR,NA,PWS Monitoring/Reporting
+143409,02-2005-8124,PWSMR,NA,PWS Monitoring/Reporting
+143410,02-2005-8059,PWSMR,NA,PWS Monitoring/Reporting
+143412,02-2005-8122,PWSMR,NA,PWS Monitoring/Reporting
+153067,02-2005-8129,PWSMR,NA,PWS Monitoring/Reporting
+153069,02-2005-8141,PWSMR,NA,PWS Monitoring/Reporting
+153070,02-2005-8093,PWSMR,NA,PWS Monitoring/Reporting
+153071,02-2005-8159,PWSMR,NA,PWS Monitoring/Reporting
+153072,02-2005-8142,PWSMR,NA,PWS Monitoring/Reporting
+143092,02-2005-8091,PWSMR,NA,PWS Monitoring/Reporting
+143179,02-2005-8096,PWSMR,NA,PWS Monitoring/Reporting
+143212,02-2005-8064,PWSMR,NA,PWS Monitoring/Reporting
+143217,02-2005-8066,PWSMR,NA,PWS Monitoring/Reporting
+90261,02-2003-8027,PWSMR,NA,PWS Monitoring/Reporting
+90778,02-2003-8031,PWSMR,NA,PWS Monitoring/Reporting
+161266,02-2005-8187,PWSMR,NA,PWS Monitoring/Reporting
+143188,02-2005-8051,PWSMR,NA,PWS Monitoring/Reporting
+143180,02-2005-8062,PWSMR,NA,PWS Monitoring/Reporting
+143181,02-2005-8126,PWSMR,NA,PWS Monitoring/Reporting
+143183,02-2005-8097,PWSMR,NA,PWS Monitoring/Reporting
+143185,02-2005-8144,PWSMR,NA,PWS Monitoring/Reporting
+150419,02-2005-8135,PWSMR,NA,PWS Monitoring/Reporting
+142340,02-2005-8049,PWSMR,NA,PWS Monitoring/Reporting
+142356,02-2005-8043,PWSMR,NA,PWS Monitoring/Reporting
+143168,02-2005-8079,PWSMR,NA,PWS Monitoring/Reporting
+130021,02-2004-7115,NONOTE,NA,Failure To Notify
+110152,02-2004-3015,STORM,NA,Stormwater Overflows
+150421,02-2005-8138,PWSMR,NA,PWS Monitoring/Reporting
+150422,02-2005-8139,PWSMR,NA,PWS Monitoring/Reporting
+150424,02-2005-8143,PWSMR,NA,PWS Monitoring/Reporting
+142523,02-2005-8047,PWSMR,NA,PWS Monitoring/Reporting
+142525,02-2005-8131,PWSMR,NA,PWS Monitoring/Reporting
+90777,02-2003-8030,PWSMR,NA,PWS Monitoring/Reporting
+143396,02-2005-8086,PWSMR,NA,PWS Monitoring/Reporting
+143397,02-2005-8108,PWSMR,NA,PWS Monitoring/Reporting
+143398,02-2005-8153,PWSMR,NA,PWS Monitoring/Reporting
+143400,02-2005-8162,PWSMR,NA,PWS Monitoring/Reporting
+130891,02-2004-0020,GFR,NA,General Facility Requirements
+142528,02-2005-8113,PWSMR,NA,PWS Monitoring/Reporting
+142535,02-2005-8111,PWSMR,NA,PWS Monitoring/Reporting
+135135,02-2005-8005,PWSMR,NA,PWS Monitoring/Reporting
+150449,02-2005-8163,PWSMR,NA,PWS Monitoring/Reporting
+89501,02-2003-8017,PWSMR,NA,PWS Monitoring/Reporting
+89502,02-2003-8018,PWSMR,NA,PWS Monitoring/Reporting
+85574,02-2002-1288,EMIS,NA,Air Emissions Not Otherwise Specified
+104914,02-2003-3340,INFREQ,NA,Violation Of Information Request Letter Req.
+142354,02-2005-8050,PWSMR,NA,PWS Monitoring/Reporting
+92716,02-2003-8029,PWSMR,NA,PWS Monitoring/Reporting
+105128,02-2003-3118,INFREQ,NA,Violation Of Information Request Letter Req.
+88187,02-2002-1028,EMIS,NA,Air Emissions Not Otherwise Specified
+143193,02-2005-8053,PWSMR,NA,PWS Monitoring/Reporting
+86193,02-2002-7501,GFR,NA,General Facility Requirements
+150477,02-2005-8150,PWSMR,NA,PWS Monitoring/Reporting
+88177,02-2002-1027,EMIS,NA,Air Emissions Not Otherwise Specified
+143411,02-2005-8123,PWSMR,NA,PWS Monitoring/Reporting
+89500,02-2003-8016,PWSMR,NA,PWS Monitoring/Reporting
+8491,02-2001-7302,GFR,1,General Facility Requirements
+5069,02-1994-0159,AOVIOL,1,Violation Of A Previously Issued AO
+5069,02-1994-0159,NONOTE,2,Failure To Notify
+5069,02-1994-0159,UST,3,"UST Requirements, Other Than LDAR"
+5069,02-1994-0159,GFR,4,General Facility Requirements
+4190,02-1991-0198,NONOTE,1,Failure To Notify
+4190,02-1991-0198,UST,2,"UST Requirements, Other Than LDAR"
+1851,02-1982-0040,NSPS,1,New Source Performance Standard
+1851,02-1982-0040,PSD,2,Prevention Of Significant Deterioration
+3077,02-1988-0536,NOPRMT,1,"Discharge, Emission Or Activity WO Required Permit"
+8135,02-2000-8745,AOVIOL,1,Violation Of A Previously Issued AO
+8864,02-2002-8012,PWSMR,1,PWS Monitoring/Reporting
+5336,02-1995-0135,AOVIOL,1,Violation Of A Previously Issued AO
+5336,02-1995-0135,PWSSA,2,PWS Sampling & Analyzing
+5336,02-1995-0135,PWSNP,3,PWS Notification To Public
+8653,02-2001-8260,AOVIOL,1,Violation Of A Previously Issued AO
+5918,02-1997-0005,NONOTE,1,Failure To Notify
+5918,02-1997-0005,OTHER,2,Other/Miscellaneous
+8644,02-2001-8251,PWSMCL,NA,PWS Maximum Contaminant Level
+8644,02-2001-8251,AOVIOL,NA,Violation Of A Previously Issued AO
+5805,02-1996-0206,CON,1,Container Requirements
+5805,02-1996-0206,GFR,2,General Facility Requirements
+5805,02-1996-0206,OTHER,3,Other/Miscellaneous
+109436,02-2004-4401,TRI,NA,Toxic Release Inventory (Section 313)
+8652,02-2001-8259,AOVIOL,1,Violation Of A Previously Issued AO
+4592,02-1992-0244,UST,1,"UST Requirements, Other Than LDAR"
+1879,02-1983-0014,SIP,1,"Violation Of A SIP, Not Otherwise Specified"
+1879,02-1983-0014,PSD,2,Prevention Of Significant Deterioration
+6917,02-1999-1254,VHAP,1,Volatile Hazardous Air Pollutants
+3384,02-1989-0006,NSPS,1,New Source Performance Standard
+600024892,02-2007-8005,PWSMR,NA,PWS Monitoring/Reporting
+3280,02-1988-0753,GFR,1,General Facility Requirements
+8867,02-2002-8015,PWSMR,1,PWS Monitoring/Reporting
+8866,02-2002-8014,PWSMR,1,PWS Monitoring/Reporting
+5347,02-1995-0146,AOVIOL,1,Violation Of A Previously Issued AO
+5347,02-1995-0146,PWSSA,2,PWS Sampling & Analyzing
+5347,02-1995-0146,PWSNP,3,PWS Notification To Public
+3000012954,02-2012-8022,PWSMR,NA,PWS Monitoring/Reporting
+4560,02-1992-0211,INFO,NA,CAA/114 (Info)
+4560,02-1992-0211,NSPS,NA,New Source Performance Standard
+4483,02-1992-0132,PRMTVL,1,Violation Of A Permit Requirement
+8668,02-2001-8275,AOVIOL,1,Violation Of A Previously Issued AO
+3279,02-1988-0752,REP,1,Violations Of Reporting Requirements
+5799,02-1996-0199,GFR,1,General Facility Requirements
+6658,02-1998-0308,LDAR,1,UST Leak Detection And Repair
+5343,02-1995-0142,AOVIOL,1,Violation Of A Previously Issued AO
+5343,02-1995-0142,PWSSA,2,PWS Sampling & Analyzing
+5343,02-1995-0142,PWSNP,3,PWS Notification To Public
+1852,02-1982-0042,NOPRMT,1,"Discharge, Emission Or Activity WO Required Permit"
+4527,02-1992-0176,PRMTVL,1,Violation Of A Permit Requirement
+600024883,02-2007-8001,PWSMR,NA,PWS Monitoring/Reporting
+600024887,02-2007-8003,PWSMR,NA,PWS Monitoring/Reporting
+600024890,02-2007-8004,PWSMR,NA,PWS Monitoring/Reporting
+143386,02-2005-8073,PWSMR,NA,PWS Monitoring/Reporting
+151042,02-2005-8168,PWSMR,NA,PWS Monitoring/Reporting
+147824,02-2005-8098,PWSMR,NA,PWS Monitoring/Reporting
+147838,02-2005-8099,PWSMR,NA,PWS Monitoring/Reporting
+150439,02-2005-8149,PWSMR,NA,PWS Monitoring/Reporting
+150443,02-2005-8154,PWSMR,NA,PWS Monitoring/Reporting
+8857,02-2002-8005,PWSMR,1,PWS Monitoring/Reporting
+159977,02-2005-8063,PWSMR,NA,PWS Monitoring/Reporting
+135136,02-2005-8002,PWSMR,NA,PWS Monitoring/Reporting
+159887,02-2005-3197,NOPRMT,NA,"Discharge, Emission Or Activity WO Required Permit"
+200003064,02-2006-8421,AOVIOL,NA,Violation Of A Previously Issued AO
+200003138,02-2006-8425,AOVIOL,NA,Violation Of A Previously Issued AO
+200003045,02-2006-8413,AOVIOL,NA,Violation Of A Previously Issued AO
+200003059,02-2006-8417,AOVIOL,NA,Violation Of A Previously Issued AO
+600016130,02-2006-1031,NORPTG,NA,Failure To Report Information As Required
+3472,02-1989-0145,NSPS,1,New Source Performance Standard
+7580,02-2000-7909,GFR,1,General Facility Requirements
+143173,02-2005-8045,PWSMR,NA,PWS Monitoring/Reporting
+143176,02-2005-8046,PWSMR,NA,PWS Monitoring/Reporting
+150453,02-2005-8164,PWSMR,NA,PWS Monitoring/Reporting
+150459,02-2005-8166,PWSMR,NA,PWS Monitoring/Reporting
+200003062,02-2006-8420,AOVIOL,NA,Violation Of A Previously Issued AO
+200003065,02-2006-8422,AOVIOL,NA,Violation Of A Previously Issued AO
+200003067,02-2006-8423,AOVIOL,NA,Violation Of A Previously Issued AO
+200003061,02-2006-8419,AOVIOL,NA,Violation Of A Previously Issued AO
+147802,02-2005-8071,PWSMR,NA,PWS Monitoring/Reporting
+147804,02-2005-8075,PWSMR,NA,PWS Monitoring/Reporting
+147808,02-2005-8076,PWSMR,NA,PWS Monitoring/Reporting
+147813,02-2005-8081,PWSMR,NA,PWS Monitoring/Reporting
+161245,02-2005-8104,PWSMR,NA,PWS Monitoring/Reporting
+142361,02-2005-8038,PWSMR,NA,PWS Monitoring/Reporting
+150445,02-2005-8156,PWSMR,NA,PWS Monitoring/Reporting
+150446,02-2005-8160,PWSMR,NA,PWS Monitoring/Reporting
+200003070,02-2006-8424,AOVIOL,NA,Violation Of A Previously Issued AO
+147815,02-2005-8084,PWSMR,NA,PWS Monitoring/Reporting
+147816,02-2005-8087,PWSMR,NA,PWS Monitoring/Reporting
+152569,02-2005-8067,PWSMR,NA,PWS Monitoring/Reporting
+143388,02-2005-8082,PWSMR,NA,PWS Monitoring/Reporting
+200003048,02-2006-8414,AOVIOL,NA,Violation Of A Previously Issued AO
+200003049,02-2006-8415,AOVIOL,NA,Violation Of A Previously Issued AO
+175751,02-2006-8403,AOVIOL,NA,Violation Of A Previously Issued AO
+161210,02-2005-3272,NORPTG,NA,Failure To Report Information As Required
+147849,02-2005-8100,PWSMR,NA,PWS Monitoring/Reporting
+147850,02-2005-8105,PWSMR,NA,PWS Monitoring/Reporting
+147852,02-2005-8106,PWSMR,NA,PWS Monitoring/Reporting
+143109,02-2005-8128,PWSMR,NA,PWS Monitoring/Reporting
+143115,02-2005-8161,PWSMR,NA,PWS Monitoring/Reporting
+143120,02-2005-8101,PWSMR,NA,PWS Monitoring/Reporting
+143135,02-2005-8078,PWSMR,NA,PWS Monitoring/Reporting
+143104,02-2005-8127,PWSMR,NA,PWS Monitoring/Reporting
+161185,02-2005-8119,PWSMR,NA,PWS Monitoring/Reporting
+161186,02-2005-8120,PWSMR,NA,PWS Monitoring/Reporting
+141906,02-2005-3008,NOPRMT,NA,"Discharge, Emission Or Activity WO Required Permit"
+143198,02-2005-8054,PWSMR,NA,PWS Monitoring/Reporting
+143203,02-2005-8055,PWSMR,NA,PWS Monitoring/Reporting
+143205,02-2005-8056,PWSMR,NA,PWS Monitoring/Reporting
+150240,02-2005-8134,PWSMR,NA,PWS Monitoring/Reporting
+200003053,02-2006-8416,AOVIOL,NA,Violation Of A Previously Issued AO
+161116,02-2005-8118,PWSMR,NA,PWS Monitoring/Reporting
+8654,02-2001-8261,AOVIOL,1,Violation Of A Previously Issued AO
+161256,02-2005-8186,PWSMR,NA,PWS Monitoring/Reporting
+200003003,02-2006-8408,AOVIOL,NA,Violation Of A Previously Issued AO
+200004129,02-2006-8427,AOVIOL,NA,Violation Of A Previously Issued AO
+147887,02-2005-8107,PWSMR,NA,PWS Monitoring/Reporting
+147888,02-2005-8109,PWSMR,NA,PWS Monitoring/Reporting
+147889,02-2005-8110,PWSMR,NA,PWS Monitoring/Reporting
+147890,02-2005-8114,PWSMR,NA,PWS Monitoring/Reporting
+147891,02-2005-8115,PWSMR,NA,PWS Monitoring/Reporting
+147892,02-2005-8116,PWSMR,NA,PWS Monitoring/Reporting
+106649,02-2003-0031,EFF,NA,"Effluent Limit Violations,Not Otherwise Specified"
+143391,02-2005-8083,PWSMR,NA,PWS Monitoring/Reporting
+143393,02-2005-8085,PWSMR,NA,PWS Monitoring/Reporting
+135132,02-2005-8004,PWSMR,NA,PWS Monitoring/Reporting
+160812,02-2005-3273,NORPTG,NA,Failure To Report Information As Required
+160817,02-2005-3271,NORPTG,NA,Failure To Report Information As Required
+142690,02-2005-8060,PWSMR,NA,PWS Monitoring/Reporting
+200004068,02-2006-8418,AOVIOL,NA,Violation Of A Previously Issued AO
+200002760,02-2006-8407,AOVIOL,NA,Violation Of A Previously Issued AO
+200003035,02-2006-8409,AOVIOL,NA,Violation Of A Previously Issued AO
+200003038,02-2006-8410,AOVIOL,NA,Violation Of A Previously Issued AO
+200003042,02-2006-8411,AOVIOL,NA,Violation Of A Previously Issued AO
+200003043,02-2006-8412,AOVIOL,NA,Violation Of A Previously Issued AO
+143723,02-2005-8069,PWSMR,NA,PWS Monitoring/Reporting
+142662,02-2005-8058,PWSMR,NA,PWS Monitoring/Reporting
+161188,02-2005-8102,PWSMR,NA,PWS Monitoring/Reporting
+143414,02-2005-8121,PWSMR,NA,PWS Monitoring/Reporting
+143415,02-2005-8092,PWSMR,NA,PWS Monitoring/Reporting
+143416,02-2005-8072,PWSMR,NA,PWS Monitoring/Reporting
+150464,02-2005-8167,PWSMR,NA,PWS Monitoring/Reporting
+150475,02-2005-8155,PWSMR,NA,PWS Monitoring/Reporting
+600013855,02-2006-0013,REC,NA,Violation Of Req. To Monitior/Maintain Records
+600013855,02-2006-0013,REP,NA,Violations Of Reporting Requirements
+600013855,02-2006-0013,NESHAP,NA,National Emission Standard For Hazardous Air Pollutant
+600013855,02-2006-0013,AOVIOL,NA,Violation Of A Previously Issued AO
+4550,02-1992-0201,SIP,1,"Violation Of A SIP, Not Otherwise Specified"
+143208,02-2005-8057,PWSMR,NA,PWS Monitoring/Reporting
+142357,02-2005-8033,PWSMR,NA,PWS Monitoring/Reporting
+150428,02-2005-8148,PWSMR,NA,PWS Monitoring/Reporting
+156503,02-2005-1214,PSD,NA,Prevention Of Significant Deterioration
+142694,02-2005-8061,PWSMR,NA,PWS Monitoring/Reporting
+161451,02-2005-7302,OTHER,NA,Other/Miscellaneous
+143761,02-2005-8158,PWSMR,NA,PWS Monitoring/Reporting
+150425,02-2005-8145,PWSMR,NA,PWS Monitoring/Reporting
+150426,02-2005-8147,PWSMR,NA,PWS Monitoring/Reporting
+143763,02-2005-8090,PWSMR,NA,PWS Monitoring/Reporting
+149961,02-2005-8068,PWSMR,NA,PWS Monitoring/Reporting
+149962,02-2005-8140,PWSMR,NA,PWS Monitoring/Reporting
+149973,02-2005-8137,PWSMR,NA,PWS Monitoring/Reporting
+149976,02-2005-8136,PWSMR,NA,PWS Monitoring/Reporting
+143192,02-2005-8052,PWSMR,NA,PWS Monitoring/Reporting
+146473,02-2005-8048,PWSMR,NA,PWS Monitoring/Reporting
+147818,02-2005-8088,PWSMR,NA,PWS Monitoring/Reporting
+147820,02-2005-8094,PWSMR,NA,PWS Monitoring/Reporting
+147821,02-2005-8095,PWSMR,NA,PWS Monitoring/Reporting
+150488,02-2005-8151,PWSMR,NA,PWS Monitoring/Reporting
+142363,02-2005-8044,PWSMR,NA,PWS Monitoring/Reporting
+600040611,02-2007-8033,PWSMR,NA,PWS Monitoring/Reporting
+600069640,02-2007-1225,WKPR,NA,Asbesto Demolition/Renovation Work Pratice Req.
+600091774,02-2008-8092,PWSMR,NA,PWS Monitoring/Reporting
+600091780,02-2008-8088,PWSMR,NA,PWS Monitoring/Reporting
+600090437,02-2008-8037,UICMON,NA,Monitoring Requirements
+1400036849,02-2009-8401,PWSMR,NA,PWS Monitoring/Reporting
+166949,02-2006-7101,CON,NA,Container Requirements
+166949,02-2006-7101,GFR,NA,General Facility Requirements
+166949,02-2006-7101,LBLMRK,NA,Labeling/Marking Requirements
+166949,02-2006-7101,STR,NA,Violation Of Storage Facility Requirements
+600074501,02-2008-8012,PWSMR,NA,PWS Monitoring/Reporting
+600074505,02-2008-8016,PWSMR,NA,PWS Monitoring/Reporting
+600074513,02-2008-8007,PWSMR,NA,PWS Monitoring/Reporting
+600092221,02-2008-8084,PWSMR,NA,PWS Monitoring/Reporting
+600064696,02-2007-8551,UICUNI,NA,Unauthorized Injection
+600074517,02-2008-8002,PWSMR,NA,PWS Monitoring/Reporting
+600074521,02-2008-8003,PWSMR,NA,PWS Monitoring/Reporting
+600074536,02-2008-8006,PWSMR,NA,PWS Monitoring/Reporting
+600069825,02-2007-1022,WKPR,NA,Asbesto Demolition/Renovation Work Pratice Req.
+600091787,02-2008-8081,PWSMR,NA,PWS Monitoring/Reporting
+600091788,02-2008-8079,PWSMR,NA,PWS Monitoring/Reporting
+600054382,02-2007-8041,PWSMR,NA,PWS Monitoring/Reporting
+1000002519,02-2008-8048,PWSMR,NA,PWS Monitoring/Reporting
+1400036852,02-2009-8001,PWSMR,NA,PWS Monitoring/Reporting
+1400042290,02-2009-7990,UST,NA,"UST Requirements, Other Than LDAR"
+600091764,02-2008-8095,PWSMR,NA,PWS Monitoring/Reporting
+600074504,02-2008-8015,PWSMR,NA,PWS Monitoring/Reporting
+600074507,02-2008-8018,PWSMR,NA,PWS Monitoring/Reporting
+600088136,02-2008-8403,AOVIOL,NA,Violation Of A Previously Issued AO
+200003148,02-2006-8428,AOVIOL,NA,Violation Of A Previously Issued AO
+600047734,02-2007-8037,PWSMR,NA,PWS Monitoring/Reporting
+600040603,02-2007-8031,PWSMR,NA,PWS Monitoring/Reporting
+600091789,02-2008-8043,PWSMR,NA,PWS Monitoring/Reporting
+600091794,02-2008-8042,PWSMR,NA,PWS Monitoring/Reporting
+600091761,02-2008-8098,PWSMR,NA,PWS Monitoring/Reporting
+600088130,02-2008-8078,PWSMR,NA,PWS Monitoring/Reporting
+600084304,02-2008-8017,PWSMR,NA,PWS Monitoring/Reporting
+161108,02-2005-7111,CON,NA,Container Requirements
+161108,02-2005-7111,DSP,NA,Disposal Facility Req. - Not Otherwise Spec.
+161108,02-2005-7111,GFR,NA,General Facility Requirements
+161108,02-2005-7111,LBLMRK,NA,Labeling/Marking Requirements
+161108,02-2005-7111,TRT,NA,RCRA Treatment Facility Requirements
+600002698,02-2006-7109,GFR,NA,General Facility Requirements
+600002698,02-2006-7109,DSP,NA,Disposal Facility Req. - Not Otherwise Spec.
+104266,02-2003-0019,UST,NA,"UST Requirements, Other Than LDAR"
+1000009970,02-2008-8099,PWSMR,NA,PWS Monitoring/Reporting
+1000009977,02-2008-8090,PWSMR,NA,PWS Monitoring/Reporting
+600036342,02-2007-7103,GFR,NA,General Facility Requirements
+600053504,02-2007-8039,UICMON,NA,Monitoring Requirements
+600091930,02-2008-8039,UICMON,NA,Monitoring Requirements
+600015716,02-2006-7114,LDT,NA,Land Disposal & Treatment
+600015716,02-2006-7114,LBLMRK,NA,Labeling/Marking Requirements
+600015716,02-2006-7114,GFR,NA,General Facility Requirements
+600015716,02-2006-7114,REC,NA,Violation Of Req. To Monitior/Maintain Records
+600015716,02-2006-7114,CON,NA,Container Requirements
+1000011445,02-2008-8047,PWSMR,NA,PWS Monitoring/Reporting
+1000011454,02-2008-8044,PWSMR,NA,PWS Monitoring/Reporting
+1000011459,02-2008-8096,PWSMR,NA,PWS Monitoring/Reporting
+1000011436,02-2008-8046,PWSMR,NA,PWS Monitoring/Reporting
+1000011510,02-2008-8405,PWSMR,NA,PWS Monitoring/Reporting
+600084393,02-2008-8009,PWSMR,NA,PWS Monitoring/Reporting
+600040607,02-2007-8032,PWSMR,NA,PWS Monitoring/Reporting
+600065636,02-2007-8902,UICUNI,NA,Unauthorized Injection
+600087710,02-2008-7307,GFR,NA,General Facility Requirements
+600074499,02-2008-8014,PWSMR,NA,PWS Monitoring/Reporting
+600074500,02-2008-8011,PWSMR,NA,PWS Monitoring/Reporting
+600040614,02-2007-8034,UICMON,NA,Monitoring Requirements
+600038013,02-2007-1004,NORPTG,NA,Failure To Report Information As Required
+600084344,02-2008-8019,PWSMR,NA,PWS Monitoring/Reporting
+600080122,02-2008-8005,PWSMR,NA,PWS Monitoring/Reporting
+600080124,02-2008-8010,PWSMR,NA,PWS Monitoring/Reporting
+600092393,02-2008-8097,PWSMR,NA,PWS Monitoring/Reporting
+600091931,02-2008-8038,UICMON,NA,Monitoring Requirements
+600091933,02-2008-8041,UICMON,NA,Monitoring Requirements
+600091934,02-2008-8040,UICMON,NA,Monitoring Requirements
+600092216,02-2008-8077,PWSMR,NA,PWS Monitoring/Reporting
+600093397,02-2008-8093,PWSMR,NA,PWS Monitoring/Reporting
+600091783,02-2008-8080,PWSMR,NA,PWS Monitoring/Reporting
+600092217,02-2008-8085,PWSMR,NA,PWS Monitoring/Reporting
+600092218,02-2008-8087,PWSMR,NA,PWS Monitoring/Reporting
+600092219,02-2008-8086,PWSMR,NA,PWS Monitoring/Reporting
+1000011518,02-2008-8091,PWSMR,NA,PWS Monitoring/Reporting
+600079147,02-2008-8401,AOVIOL,NA,Violation Of A Previously Issued AO
+600085524,02-2008-8402,AOVIOL,NA,Violation Of A Previously Issued AO
+600058904,02-2007-7101,TRT,NA,RCRA Treatment Facility Requirements
+600058904,02-2007-7101,LBLMRK,NA,Labeling/Marking Requirements
+600058904,02-2007-7101,GFR,NA,General Facility Requirements
+600058904,02-2007-7101,DSP,NA,Disposal Facility Req. - Not Otherwise Spec.
+600058904,02-2007-7101,CON,NA,Container Requirements
+600047477,02-2007-8404,PRMTVL,NA,Violation Of A Permit Requirement
+147812,02-2005-8080,PWSMR,NA,PWS Monitoring/Reporting
+600074510,02-2008-8008,PWSMR,NA,PWS Monitoring/Reporting
+600089058,EF-2008-7644,DHS,NA,Diesel High Sulfur
+1000013333,02-2008-8903,UICUNI,NA,Unauthorized Injection
+1000013336,02-2008-8905,UICUNI,NA,Unauthorized Injection
+600024884,02-2007-8002,PWSMR,NA,PWS Monitoring/Reporting
+166515,02-2006-7501,GFR,NA,General Facility Requirements
+600057465,02-2007-8040,UICMON,NA,Monitoring Requirements
+152814,02-2005-7105,TRT,NA,RCRA Treatment Facility Requirements
+147803,02-2005-8074,PWSMR,NA,PWS Monitoring/Reporting
+600040599,02-2007-8030,PWSMR,NA,PWS Monitoring/Reporting
+153621,02-2005-1040,PSD,NA,Prevention Of Significant Deterioration
+111845,02-2004-0805,UICUNI,NA,Unauthorized Injection
+124990,02-2004-8253,PWTCR,NA,PWS Total Coliform Rule
+600016118,02-2006-1003,NORPTG,NA,Failure To Report Information As Required
+135133,02-2005-8003,PWSMR,NA,PWS Monitoring/Reporting
+161109,02-2005-8103,PWSMR,NA,PWS Monitoring/Reporting
+150236,02-2005-8132,PWSMR,NA,PWS Monitoring/Reporting
+600016159,02-2006-1002,NORPTG,NA,Failure To Report Information As Required
+170932,02-2006-8053,PWSMR,NA,PWS Monitoring/Reporting
+600040619,02-2007-8035,PWSMR,NA,PWS Monitoring/Reporting
+600040622,02-2007-8036,PWSMR,NA,PWS Monitoring/Reporting
+3000015391,02-2012-8029,PWSMR,NA,PWS Monitoring/Reporting
+3000015395,02-2012-8030,PWSMR,NA,PWS Monitoring/Reporting
+3000015397,02-2012-8031,PWSMR,NA,PWS Monitoring/Reporting
+3000015955,02-2012-8051,PWSMR,NA,PWS Monitoring/Reporting
+3000015957,02-2012-8052,PWSMR,NA,PWS Monitoring/Reporting
+3000015958,02-2012-8054,PWSMR,NA,PWS Monitoring/Reporting
+3000015964,02-2012-8059,PWSMR,NA,PWS Monitoring/Reporting
+3000015965,02-2012-8060,PWSMR,NA,PWS Monitoring/Reporting
+3000015967,02-2012-8056,PWSMR,NA,PWS Monitoring/Reporting
+3000016006,02-2012-8065,PWSMR,NA,PWS Monitoring/Reporting
+3000012171,02-2012-8017,UICMON,NA,Monitoring Requirements
+3000019882,02-2012-8077,PWSMR,NA,PWS Monitoring/Reporting
+3000019883,02-2012-8079,PWSMR,NA,PWS Monitoring/Reporting
+3000019884,02-2012-8080,PWSMR,NA,PWS Monitoring/Reporting
+3000018597,02-2012-8083,PWSMCL,NA,PWS Maximum Contaminant Level
+3000018600,02-2012-8085,PWSMCL,NA,PWS Maximum Contaminant Level
+3000015597,02-2012-7945,LDAR,NA,UST Leak Detection And Repair
+3000015578,02-2012-8069,PWSMR,NA,PWS Monitoring/Reporting
+3400257162,02-2014-8020,PWSMR,NA,PWS Monitoring/Reporting
+3400257166,02-2014-8021,PWSMR,NA,PWS Monitoring/Reporting
+3400257326,02-2014-8024,PWSMCL,NA,PWS Maximum Contaminant Level
+3400257334,02-2014-8027,PWSMCL,NA,PWS Maximum Contaminant Level
+3400257344,02-2014-8029,PWSMCL,NA,PWS Maximum Contaminant Level
+3400161476,02-2013-8021,PWSMCL,NA,PWS Maximum Contaminant Level
+3000070716,02-2012-8019,PWSMR,NA,PWS Monitoring/Reporting
+2600052011,02-2011-8033,PWSMR,NA,PWS Monitoring/Reporting
+2600052020,02-2011-8032,PWSMR,NA,PWS Monitoring/Reporting
+2600052031,02-2011-8031,PWSMR,NA,PWS Monitoring/Reporting
+2600052014,02-2011-8030,PWSMR,NA,PWS Monitoring/Reporting
+2600052036,02-2011-8029,PWSMR,NA,PWS Monitoring/Reporting
+3000015584,02-2012-8067,PWSMR,NA,PWS Monitoring/Reporting
+3000015442,02-2012-8046,PWSMR,NA,PWS Monitoring/Reporting
+3000015960,02-2012-8055,PWSMR,NA,PWS Monitoring/Reporting
+3000015961,02-2012-8062,PWSMR,NA,PWS Monitoring/Reporting
+3000018596,02-2012-8082,PWSMCL,NA,PWS Maximum Contaminant Level
+3000018598,02-2012-8084,PWSMCL,NA,PWS Maximum Contaminant Level
+3000018601,02-2012-8086,PWSMCL,NA,PWS Maximum Contaminant Level
+3000015962,02-2012-8058,PWSMR,NA,PWS Monitoring/Reporting
+3000015966,02-2012-8061,PWSMR,NA,PWS Monitoring/Reporting
+3000015969,02-2012-8057,PWSMR,NA,PWS Monitoring/Reporting
+3000016012,02-2012-8066,PWSMR,NA,PWS Monitoring/Reporting
+2600047345,02-2011-8026,PWSMR,NA,PWS Monitoring/Reporting
+2600047350,02-2011-8028,PWSMR,NA,PWS Monitoring/Reporting
+2600047352,02-2011-8021,PWSMR,NA,PWS Monitoring/Reporting
+2600047155,02-2011-8024,PWSMR,NA,PWS Monitoring/Reporting
+3000015407,02-2012-8035,PWSMR,NA,PWS Monitoring/Reporting
+3000015416,02-2012-8036,PWSMR,NA,PWS Monitoring/Reporting
+3000015419,02-2012-8037,PWSMR,NA,PWS Monitoring/Reporting
+3000015424,02-2012-8023,PWSMR,NA,PWS Monitoring/Reporting
+3000018603,02-2012-8087,PWSMCL,NA,PWS Maximum Contaminant Level
+3000015403,02-2012-8033,PWSMR,NA,PWS Monitoring/Reporting
+3000015427,02-2012-8024,PWSMR,NA,PWS Monitoring/Reporting
+3000015429,02-2012-8039,PWSMR,NA,PWS Monitoring/Reporting
+3000015430,02-2012-8041,PWSMR,NA,PWS Monitoring/Reporting
+3000015436,02-2012-8025,PWSMR,NA,PWS Monitoring/Reporting
+3000015438,02-2012-8045,PWSMR,NA,PWS Monitoring/Reporting
+3000015444,02-2012-8047,PWSMR,NA,PWS Monitoring/Reporting
+3000015453,02-2012-8027,PWSMR,NA,PWS Monitoring/Reporting
+3000015462,02-2012-8028,PWSMR,NA,PWS Monitoring/Reporting
+3000015464,02-2012-8040,PWSMR,NA,PWS Monitoring/Reporting
+3000015467,02-2012-8044,PWSMR,NA,PWS Monitoring/Reporting
+3000016010,02-2012-8053,PWSMR,NA,PWS Monitoring/Reporting
+3000016040,02-2012-8075,PWSMR,NA,PWS Monitoring/Reporting
+3000016285,02-2012-8063,PWSMR,NA,PWS Monitoring/Reporting
+3000015450,02-2012-8026,PWSMR,NA,PWS Monitoring/Reporting
+3000015852,02-2012-8050,UICMON,NA,Monitoring Requirements
+3000016162,02-2012-8064,PWSMR,NA,PWS Monitoring/Reporting
+2600052032,02-2011-8023,PWSMR,NA,PWS Monitoring/Reporting
+3000015432,02-2012-8042,PWSMR,NA,PWS Monitoring/Reporting
+3000015434,02-2012-8043,PWSMR,NA,PWS Monitoring/Reporting
+3000016259,02-2012-8070,PWSMR,NA,PWS Monitoring/Reporting
+3000016266,02-2012-8071,PWSMR,NA,PWS Monitoring/Reporting
+3000016273,02-2012-8072,PWSMR,NA,PWS Monitoring/Reporting
+3000016279,02-2012-8073,PWSMR,NA,PWS Monitoring/Reporting
+3000016280,02-2012-8074,PWSMR,NA,PWS Monitoring/Reporting
+3000011207,02-2012-8013,UICMON,NA,Monitoring Requirements
+3000010169,02-2012-1001,NESHAP,NA,National Emission Standard For Hazardous Air Pollutant
+3000020142,02-2012-8076,PWSMR,NA,PWS Monitoring/Reporting
+2600047145,02-2011-8022,PWSMR,NA,PWS Monitoring/Reporting
+2600095713,02-2012-8006,PWSMCL,NA,PWS Maximum Contaminant Level
+3000010919,02-2012-8018,PWSMR,NA,PWS Monitoring/Reporting
+3000010920,02-2012-8020,PWSMR,NA,PWS Monitoring/Reporting
+3000064544,02-2012-7108,GFR,NA,General Facility Requirements
+2600036512,02-2011-1008,PSD,NA,Prevention Of Significant Deterioration
+2600036512,02-2011-1008,NSPS,NA,New Source Performance Standard
+3000015863,02-2012-8068,PWSMR,NA,PWS Monitoring/Reporting
+2600099709,02-2012-8004,PWSMCL,NA,PWS Maximum Contaminant Level
+2600095883,02-2012-8003,PWSMCL,NA,PWS Maximum Contaminant Level
+3400086607,02-2013-8006,PWSMR,NA,PWS Monitoring/Reporting
+3400161471,02-2013-8020,PWSMCL,NA,PWS Maximum Contaminant Level
+3400278325,02-2014-8402,PWSMR,NA,PWS Monitoring/Reporting
+3400278326,02-2014-8403,PWSMR,NA,PWS Monitoring/Reporting
+3400087615,02-2013-8005,PWSMR,NA,PWS Monitoring/Reporting
+2600056061,02-2011-1012,RMP-A,NA,Risk Management Plan (112(r)(7)) - CAA
+3000008085,02-2012-8015,UICMON,NA,Monitoring Requirements
+3000008113,02-2012-8012,UICMON,NA,Monitoring Requirements
+3400290219,02-2014-3802,PLAN,NA,Failure To Have Adequate SPCC Plan
+2600036486,02-2011-1007,PSD,NA,Prevention Of Significant Deterioration
+2600036486,02-2011-1007,NSPS,NA,New Source Performance Standard
+2600059487,02-2011-0014,GFR,NA,General Facility Requirements
+3000010034,02-2012-8016,PWSMR,NA,PWS Monitoring/Reporting
+2600047160,02-2011-8025,PWSMR,NA,PWS Monitoring/Reporting
+3000015849,02-2012-8049,UICMON,NA,Monitoring Requirements
+3000015401,02-2012-8032,PWSMR,NA,PWS Monitoring/Reporting
+3000015404,02-2012-8034,PWSMR,NA,PWS Monitoring/Reporting
+3000015422,02-2012-8038,PWSMR,NA,PWS Monitoring/Reporting
+3000015446,02-2012-8048,PWSMR,NA,PWS Monitoring/Reporting
+3000007218,02-2012-8014,PWSMR,NA,PWS Monitoring/Reporting
+3000018681,02-2012-8088,PWSMCL,NA,PWS Maximum Contaminant Level
+3000019885,02-2012-8081,PWSMR,NA,PWS Monitoring/Reporting
+2600058598,02-2011-0011,OTHER,NA,Other/Miscellaneous
+2200014348,02-2010-3811,PLAN,NA,Failure To Have Adequate SPCC Plan
+600091770,02-2008-8094,PWSMR,NA,PWS Monitoring/Reporting
+600091779,02-2008-8089,PWSMR,NA,PWS Monitoring/Reporting
+1400021388,02-2009-0004,AOVIOL,NA,Violation Of A Previously Issued AO
+600091781,02-2008-8083,PWSMR,NA,PWS Monitoring/Reporting
+600091784,02-2008-8082,PWSMR,NA,PWS Monitoring/Reporting
+2600052166,02-2011-8027,PWSMR,NA,PWS Monitoring/Reporting
+600074518,02-2008-8004,PWSMR,NA,PWS Monitoring/Reporting
+2200014474,02-2010-3810,PLAN,NA,Failure To Have Adequate SPCC Plan
+1800004681,02-2009-8041,PWSMR,NA,PWS Monitoring/Reporting
+2200008758,EF-2010-7266,VOL,NA,Gasoline Volatility Limits
+1800000453,02-2009-8049,PWSMR,NA,PWS Monitoring/Reporting
+600079152,02-2008-8400,AOVIOL,NA,Violation Of A Previously Issued AO
+2200014611,02-2010-3120,PRMTVL,NA,Violation Of A Permit Requirement
+1800006390,02-2009-8406,PWSMR,NA,PWS Monitoring/Reporting
+1800000451,02-2009-8029,PWSMR,NA,PWS Monitoring/Reporting
+600091747,02-2008-8045,PWSMR,NA,PWS Monitoring/Reporting
+1800006141,02-2009-8034,UICMON,NA,Monitoring Requirements
+1400014486,02-2009-8403,AOVIOL,NA,Violation Of A Previously Issued AO
+1800094482,02-2010-8401,AOVIOL,NA,Violation Of A Previously Issued AO
+1800014992,02-2009-0527,UST,NA,"UST Requirements, Other Than LDAR"
+1800019693,02-2009-3801,PLAN,NA,Failure To Have Adequate SPCC Plan
+2200015619,02-2010-7111,GFR,NA,General Facility Requirements
+1800019694,02-2009-3803,PLAN,NA,Failure To Have Adequate SPCC Plan
+1800087524,02-2010-7938,UST,NA,"UST Requirements, Other Than LDAR"
+1800076202,02-2010-8005,PWSMCL,NA,PWS Maximum Contaminant Level
+1800028870,02-2009-3805,PLAN,NA,Failure To Have Adequate SPCC Plan
+1800092365,02-2010-8400,AOVIOL,NA,Violation Of A Previously Issued AO
+1800026948,02-2009-7147,GFR,NA,General Facility Requirements
+3601203787,02-2017-3355,PRMTVL,NA,Violation Of A Permit Requirement
+3601203794,02-2017-3352,PRMTVL,NA,Violation Of A Permit Requirement
+3600162855,02-2015-3357,NOPRMT,NA,"Discharge, Emission Or Activity WO Required Permit"
+3600812855,02-2016-3112,NOPRMT,NA,"Discharge, Emission Or Activity WO Required Permit"
+3600694104,02-2016-3101,NOPRMT,NA,"Discharge, Emission Or Activity WO Required Permit"
+3604365120,02-2025-8056,SWTR,NA,Violation Of Surface Water Treatment Rule
+3604365120,02-2025-8056,REP,NA,Violations Of Reporting Requirements
+3604365120,02-2025-8056,PWSMCL,NA,PWS Maximum Contaminant Level
+3604365120,02-2025-8056,PWSMR,NA,PWS Monitoring/Reporting
+3604365120,02-2025-8056,PWSSA,NA,PWS Sampling & Analyzing
+3600402767,02-2015-3108,NOPRMT,NA,"Discharge, Emission Or Activity WO Required Permit"
+3603317870,02-2022-3045,NODMR,NA,Failure To Submit DMR
+3603317875,02-2022-3042,NODMR,NA,Failure To Submit DMR
+3600392160,02-2015-3803,PLAN,NA,Failure To Have Adequate SPCC Plan
+3601119849,02-2017-8018,PWSMR,NA,PWS Monitoring/Reporting
+130189,02-2004-0021,EMIS,NA,Air Emissions Not Otherwise Specified
+130189,02-2004-0021,NESHAP,NA,National Emission Standard For Hazardous Air Pollutant
+130189,02-2004-0021,NSPS,NA,New Source Performance Standard
+130189,02-2004-0021,PSD,NA,Prevention Of Significant Deterioration
+3602838231,02-2021-0016,OTHER,NA,Other/Miscellaneous
+3600150275,02-2015-3114,NOPRMT,NA,"Discharge, Emission Or Activity WO Required Permit"
+3601090548,02-2017-8401,PWSMCL,NA,PWS Maximum Contaminant Level
+3600032865,02-2015-1206,RMP-A,NA,Risk Management Plan (112(r)(7)) - CAA
+3600013917,02-2015-8005,PWSMR,NA,PWS Monitoring/Reporting
+3600389692,02-2015-3358,PRMTVL,NA,Violation Of A Permit Requirement
+2600055088,02-2011-0009,OTHER,NA,Other/Miscellaneous
+3600813672,02-2016-3102,NOPRMT,NA,"Discharge, Emission Or Activity WO Required Permit"
+3600005174,02-2015-8401,PWSMR,NA,PWS Monitoring/Reporting
+3603267673,02-2022-4401,TRI,NA,Toxic Release Inventory (Section 313)
+3600024729,02-2015-8008,PWSMR,NA,PWS Monitoring/Reporting
+3600024733,02-2015-8009,PWSMR,NA,PWS Monitoring/Reporting
+3602427619,02-2021-3011,NODMR,NA,Failure To Submit DMR
+3601213467,02-2017-7502,UST,NA,"UST Requirements, Other Than LDAR"
+3400160950,02-2013-3809,PLAN,NA,Failure To Have Adequate SPCC Plan
+3400126507,02-2013-8014,PWSMR,NA,PWS Monitoring/Reporting
+3400126517,02-2013-8413,UICMON,NA,Monitoring Requirements
+3400257339,02-2014-8028,PWSMCL,NA,PWS Maximum Contaminant Level
+3400286162,02-2014-3804,PLAN,NA,Failure To Have Adequate SPCC Plan
+3400257275,02-2014-8022,PWSMCL,NA,PWS Maximum Contaminant Level
+3400257324,02-2014-8023,PWSMCL,NA,PWS Maximum Contaminant Level
+3400257327,02-2014-8025,PWSMCL,NA,PWS Maximum Contaminant Level
+3400257331,02-2014-8026,PWSMCL,NA,PWS Maximum Contaminant Level
+3400286105,02-2014-3803,PLAN,NA,Failure To Have Adequate SPCC Plan
+3600964745,02-2017-3101,AOVIOL,NA,Violation Of A Previously Issued AO
+3400126820,02-2013-8011,PWSMCL,NA,PWS Maximum Contaminant Level
+3400257350,02-2014-8030,PWSMCL,NA,PWS Maximum Contaminant Level
+3602427625,02-2021-3012,NODMR,NA,Failure To Submit DMR
+3400257161,02-2014-8019,PWSMR,NA,PWS Monitoring/Reporting
+3400127753,02-2013-8015,PWSMR,NA,PWS Monitoring/Reporting
+3400085054,02-2013-8007,PWSMR,NA,PWS Monitoring/Reporting
+3400157945,02-2013-8019,PWSMR,NA,PWS Monitoring/Reporting
+3600028969,02-2015-8022,PWSMCL,NA,PWS Maximum Contaminant Level
+3400126812,02-2013-8010,PWSMCL,NA,PWS Maximum Contaminant Level
+3400126818,02-2013-8009,PWSMCL,NA,PWS Maximum Contaminant Level
+3600024930,02-2015-8010,PWSMR,NA,PWS Monitoring/Reporting
+3601119851,02-2017-8017,PWSMR,NA,PWS Monitoring/Reporting
+3601090560,02-2017-8403,PWSMCL,NA,PWS Maximum Contaminant Level
+3601090566,02-2017-8404,PWSMCL,NA,PWS Maximum Contaminant Level
+3400037128,02-2013-8003,PWSMR,NA,PWS Monitoring/Reporting
+3400255608,02-2014-3801,PLAN,NA,Failure To Have Adequate SPCC Plan
+3600013923,02-2015-8013,PWSMCL,NA,PWS Maximum Contaminant Level
+3600013919,02-2015-8012,PWSMR,NA,PWS Monitoring/Reporting
+3600013932,02-2015-8006,PWSMR,NA,PWS Monitoring/Reporting
+3600002707,02-2015-8007,PWSMR,NA,PWS Monitoring/Reporting
+3600003080,02-2015-8015,PWSMCL,NA,PWS Maximum Contaminant Level
+3600003078,02-2015-8014,PWSMCL,NA,PWS Maximum Contaminant Level
+3600391624,02-2015-3802,PLAN,NA,Failure To Have Adequate SPCC Plan
+3600015866,02-2015-8011,PWSMR,NA,PWS Monitoring/Reporting
+3400043571,02-2013-8004,PWSMCL,NA,PWS Maximum Contaminant Level
+3600403062,02-2015-3109,NOPRMT,NA,"Discharge, Emission Or Activity WO Required Permit"
+3605309892,02-2027-7907,GFR,NA,General Facility Requirements
+3605309892,02-2027-7907,LDAR,NA,UST Leak Detection And Repair
+3605238125,02-2026-1224,SUV,NA,Sale Of Uncertified Vehicle/Engine
+3605008730,02-2026-1007,REP,NA,Violations Of Reporting Requirements
+3605008730,02-2026-1007,NSPS,NA,New Source Performance Standard
+3605008730,02-2026-1007,PRMTVL,NA,Violation Of A Permit Requirement
+3605230044,02-2026-7910,LDAR,NA,UST Leak Detection And Repair
+3605230044,02-2026-7910,STR,NA,Violation Of Storage Facility Requirements
+3605284063,02-2027-7904,LDAR,NA,UST Leak Detection And Repair
+3605284063,02-2027-7904,UST,NA,"UST Requirements, Other Than LDAR"
+3605270222,02-2027-7901,LDAR,NA,UST Leak Detection And Repair
+3605286689,02-2027-7905,GFR,NA,General Facility Requirements
+3605286689,02-2027-7905,LDAR,NA,UST Leak Detection And Repair
+3605283757,02-2027-7903,UST,NA,"UST Requirements, Other Than LDAR"
+3604358402,02-2025-7909,UST,NA,"UST Requirements, Other Than LDAR"
+3602297262,02-2020-3100,PRMTVL,NA,Violation Of A Permit Requirement
+3605324880,02-2027-7908,GFR,NA,General Facility Requirements
+3605324880,02-2027-7908,LDAR,NA,UST Leak Detection And Repair
+3605316512,02-2027-1217,SUV,NA,Sale Of Uncertified Vehicle/Engine
+3605309568,02-2027-1215,SUV,NA,Sale Of Uncertified Vehicle/Engine
+3605229020,02-2026-7909,STR,NA,Violation Of Storage Facility Requirements
+3604841057,02-2026-7904,GFR,NA,General Facility Requirements
+3604841057,02-2026-7904,LDAR,NA,UST Leak Detection And Repair
+3605320929,02-2027-5005,REP,NA,Violations Of Reporting Requirements
+3605320929,02-2027-5005,1AA,NA,Pesticide Not Registered
+3604499317,02-2025-7106,GFR,NA,General Facility Requirements
+3604499317,02-2025-7106,LBLMRK,NA,Labeling/Marking Requirements
+3601090549,02-2017-8402,PWSMCL,NA,PWS Maximum Contaminant Level
+3603335237,02-2022-3048,NODMR,NA,Failure To Submit DMR
+3604847471,02-2026-7206,LBLMRK,NA,Labeling/Marking Requirements
+3604847471,02-2026-7206,GFR,NA,General Facility Requirements
+3602426879,02-2021-3010,NODMR,NA,Failure To Submit DMR
+3603693915,02-2023-1007,NSPS,NA,New Source Performance Standard
+3603693915,02-2023-1007,NESHAP,NA,National Emission Standard For Hazardous Air Pollutant
+3604945259,02-2026-7500,UST,NA,"UST Requirements, Other Than LDAR"
+3604945259,02-2026-7500,LDAR,NA,UST Leak Detection And Repair
+3602427627,02-2021-3013,NODMR,NA,Failure To Submit DMR
+3603313738,02-2022-3050,NODMR,NA,Failure To Submit DMR
+3603313751,02-2022-3046,NODMR,NA,Failure To Submit DMR
+3602861499,02-2021-3355,PRMTVL,NA,Violation Of A Permit Requirement
+3605223695,02-2026-7908,UST,NA,"UST Requirements, Other Than LDAR"
+3604388993,02-2025-8058,PWTCR,NA,PWS Total Coliform Rule
+3601404074,02-2018-7101,RCRPE,NA,RCRA Permit Evader
+3601404074,02-2018-7101,GFR,NA,General Facility Requirements
+3601404074,02-2018-7101,6PL,NA,Label Or Marking
+3602750091,02-2021-0006,OTHER,NA,Other/Miscellaneous
+3602861400,02-2021-3109,PRMTVL,NA,Violation Of A Permit Requirement
+3602427632,02-2021-3014,NODMR,NA,Failure To Submit DMR
+3605116814,02-2026-7907,UST,NA,"UST Requirements, Other Than LDAR"
+3602980352,02-2022-3102,NOPRMT,NA,"Discharge, Emission Or Activity WO Required Permit"
+3603314760,02-2022-3047,NODMR,NA,Failure To Submit DMR
+3600700816,02-2016-0007,OTHER,NA,Other/Miscellaneous
+3605305858,02-2027-7906,GFR,NA,General Facility Requirements
+3605305858,02-2027-7906,LDAR,NA,UST Leak Detection And Repair
+3604989954,02-2026-8088,SWTR,NA,Violation Of Surface Water Treatment Rule
+3604989954,02-2026-8088,PWSNP,NA,PWS Notification To Public
+3604989954,02-2026-8088,REP,NA,Violations Of Reporting Requirements
+3604989954,02-2026-8088,PWSMR,NA,PWS Monitoring/Reporting
+3604989954,02-2026-8088,PWSSA,NA,PWS Sampling & Analyzing

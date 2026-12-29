@@ -1,0 +1,955 @@
+ACTIVITY_ID,CASE_NUMBER,PROGRAM_CODE,PROGRAM_DESC
+1851,02-1982-0040,CAANSPS,New Source Performance Standards
+1852,02-1982-0042,CWAOUPD,NPDES - Other Unpermitted Discharges
+1852,02-1982-0042,CWAVOACO,NPDES - Violation of Administrative Compliance Order
+1879,02-1983-0014,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards
+1954,02-1985-0053,CONV,To Support Conversion
+2323,02-1986-0421,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards
+2852,02-1988-0163,CWAOUPD,NPDES - Other Unpermitted Discharges
+2853,02-1988-0164,CWAOUPD,NPDES - Other Unpermitted Discharges
+2863,02-1988-0178,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards
+3013,02-1988-0392,CWAIR,NPDES - Section 308 Information Requests
+3013,02-1988-0392,CWAOUPD,NPDES - Other Unpermitted Discharges
+3048,02-1988-0487,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61)
+3077,02-1988-0536,CWAOUPD,NPDES - Other Unpermitted Discharges
+3279,02-1988-0752,TSCAPCB,Poly Chlorinated Biphenyls (PCBs)
+3280,02-1988-0753,TSCAPCB,Poly Chlorinated Biphenyls (PCBs)
+3281,02-1988-0754,TSCAPCB,Poly Chlorinated Biphenyls (PCBs)
+3282,02-1988-0755,TSCAPCB,Poly Chlorinated Biphenyls (PCBs)
+3384,02-1989-0006,CAANSPS,New Source Performance Standards
+3389,02-1989-0024,CAANSPS,New Source Performance Standards
+3389,02-1989-0024,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards
+3407,02-1989-0044,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61)
+3472,02-1989-0145,CAANSPS,New Source Performance Standards
+3788,02-1990-0040,SDWAPWS,"SDWA, Public Water System"
+3789,02-1990-0041,SDWAPWS,"SDWA, Public Water System"
+3790,02-1990-0042,SDWAPWS,"SDWA, Public Water System"
+3791,02-1990-0043,SDWAPWS,"SDWA, Public Water System"
+3792,02-1990-0044,SDWAPWS,"SDWA, Public Water System"
+3793,02-1990-0045,SDWAPWS,"SDWA, Public Water System"
+3852,02-1990-0117,CERCLARSA,Response Action by PRP
+3852,02-1990-0117,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+4190,02-1991-0198,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+4482,02-1992-0131,CWAIR,NPDES - Section 308 Information Requests
+4483,02-1992-0132,CWAIR,NPDES - Section 308 Information Requests
+4527,02-1992-0176,CWAOUPD,NPDES - Other Unpermitted Discharges
+4532,02-1992-0181,CONV,To Support Conversion
+4540,02-1992-0190,TSCAPCB,Poly Chlorinated Biphenyls (PCBs)
+4550,02-1992-0201,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards
+4554,02-1992-0205,CAAIRM,"Information Requests, Monitoring, & Recordkeeping"
+4554,02-1992-0205,CAANSPS,New Source Performance Standards
+4560,02-1992-0211,CAAIRM,"Information Requests, Monitoring, & Recordkeeping"
+4560,02-1992-0211,CAANSPS,New Source Performance Standards
+4591,02-1992-0243,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+4592,02-1992-0244,CONV,To Support Conversion
+4685,02-1993-0045,CWAOUPD,NPDES - Other Unpermitted Discharges
+4809,02-1993-0180,CERCLACR,Cost Recovery/Financial
+4842,02-1993-0214,RCRAHWMT,Hazardous Waste Management - Subtitle C - T
+4956,02-1994-0044,CONV,To Support Conversion
+4997,02-1994-0086,EPCRATRI,Toxics Chemical Release Inventory (TRI)
+5009,02-1994-0098,CWAOUPD,NPDES - Other Unpermitted Discharges
+5031,02-1994-0120,RCRALQG,Gen Hazardous Waste Management - Subtitle C - LQG
+5032,02-1994-0121,RCRAHWMT,Hazardous Waste Management - Subtitle C - T
+5059,02-1994-0149,EPCRATRI,Toxics Chemical Release Inventory (TRI)
+5069,02-1994-0159,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+5093,02-1994-0188,CWAIR,NPDES - Section 308 Information Requests
+5125,02-1994-0222,CWAIR,NPDES - Section 308 Information Requests
+5125,02-1994-0222,CWAOUPD,NPDES - Other Unpermitted Discharges
+5147,02-1994-0245,CONV,To Support Conversion
+5185,02-1994-0284,CWAOUPD,NPDES - Other Unpermitted Discharges
+5271,02-1995-0066,CERCLARSA,Response Action by PRP
+5336,02-1995-0135,SDWAPWS,"SDWA, Public Water System"
+5342,02-1995-0141,SDWAPWS,"SDWA, Public Water System"
+5343,02-1995-0142,SDWAPWS,"SDWA, Public Water System"
+5344,02-1995-0143,SDWAPWS,"SDWA, Public Water System"
+5345,02-1995-0144,SDWAPWS,"SDWA, Public Water System"
+5346,02-1995-0145,SDWAPWS,"SDWA, Public Water System"
+5347,02-1995-0146,SDWAPWS,"SDWA, Public Water System"
+5348,02-1995-0147,SDWAPWS,"SDWA, Public Water System"
+5470,02-1995-0271,RCRALQG,Gen Hazardous Waste Management - Subtitle C - LQG
+5571,02-1995-0376,CAAIRM,"Information Requests, Monitoring, & Recordkeeping"
+5571,02-1995-0376,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61)
+5572,02-1995-0377,CAAIRM,"Information Requests, Monitoring, & Recordkeeping"
+5572,02-1995-0377,CAANSPS,New Source Performance Standards
+5799,02-1996-0199,CONV,To Support Conversion
+5803,02-1996-0203,RCRAHWMT,Hazardous Waste Management - Subtitle C - T
+5803,02-1996-0203,RCRALQG,Gen Hazardous Waste Management - Subtitle C - LQG
+5803,02-1996-0203,RCRAPF,Gen Hazardous Waste Management - Subtitle C - Permitted Facility
+5805,02-1996-0206,RCRAPF,Gen Hazardous Waste Management - Subtitle C - Permitted Facility
+5918,02-1997-0005,CONV,To Support Conversion
+6054,02-1997-0141,CONV,To Support Conversion
+6073,02-1997-0160,CONV,To Support Conversion
+6197,02-1997-0293,CONV,To Support Conversion
+6255,02-1997-0352,CONV,To Support Conversion
+6537,02-1998-0186,RCRAISESW,Imminent & Substantial Endangerment - Order for Solid Waste
+6538,02-1998-0187,RCRAISESW,Imminent & Substantial Endangerment - Order for Solid Waste
+6539,02-1998-0188,CONV,To Support Conversion
+6540,02-1998-0189,RCRAISESW,Imminent & Substantial Endangerment - Order for Solid Waste
+6658,02-1998-0308,CONV,To Support Conversion
+6664,02-1998-0314,CONV,To Support Conversion
+6838,02-1999-0509,CWAWTL,Wetlands
+6917,02-1999-1254,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61)
+6938,02-1999-2021,CERCLAOTH,CERCLA-Other
+7137,02-1999-7511,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+7249,02-2000-0512,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards
+7554,02-2000-7102,RCRASWMSC,Solid Waste Management - Subtitle C
+7564,02-2000-7302,RCRAISESW,Imminent & Substantial Endangerment - Order for Solid Waste
+7574,02-2000-7903,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+7577,02-2000-7906,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+7579,02-2000-7908,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+7580,02-2000-7909,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+7581,02-2000-7910,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+7582,02-2000-7911,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+7589,02-2000-7918,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+7590,02-2000-7919,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+7592,02-2000-7921,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+7593,02-2000-8001,SDWAPWS,"SDWA, Public Water System"
+7594,02-2000-8002,SDWAPWS,"SDWA, Public Water System"
+7595,02-2000-8003,SDWAPWS,"SDWA, Public Water System"
+7596,02-2000-8004,SDWAPWS,"SDWA, Public Water System"
+7597,02-2000-8005,SDWAPWS,"SDWA, Public Water System"
+7598,02-2000-8006,SDWAPWS,"SDWA, Public Water System"
+7599,02-2000-8007,SDWAPWS,"SDWA, Public Water System"
+7600,02-2000-8008,SDWAPWS,"SDWA, Public Water System"
+7601,02-2000-8009,SDWAPWS,"SDWA, Public Water System"
+7602,02-2000-8010,SDWAPWS,"SDWA, Public Water System"
+7603,02-2000-8011,SDWAPWS,"SDWA, Public Water System"
+7604,02-2000-8012,SDWAPWS,"SDWA, Public Water System"
+7605,02-2000-8013,SDWAPWS,"SDWA, Public Water System"
+7606,02-2000-8014,SDWAPWS,"SDWA, Public Water System"
+7607,02-2000-8015,SDWAPWS,"SDWA, Public Water System"
+7608,02-2000-8016,SDWAPWS,"SDWA, Public Water System"
+7609,02-2000-8017,SDWAPWS,"SDWA, Public Water System"
+7610,02-2000-8018,SDWAPWS,"SDWA, Public Water System"
+7611,02-2000-8019,SDWAPWS,"SDWA, Public Water System"
+7612,02-2000-8020,SDWAPWS,"SDWA, Public Water System"
+7613,02-2000-8021,SDWAPWS,"SDWA, Public Water System"
+7614,02-2000-8022,SDWAPWS,"SDWA, Public Water System"
+7615,02-2000-8023,SDWAPWS,"SDWA, Public Water System"
+7616,02-2000-8024,SDWAPWS,"SDWA, Public Water System"
+7617,02-2000-8025,SDWAPWS,"SDWA, Public Water System"
+7618,02-2000-8026,SDWAPWS,"SDWA, Public Water System"
+7619,02-2000-8027,SDWAPWS,"SDWA, Public Water System"
+7620,02-2000-8028,SDWAPWS,"SDWA, Public Water System"
+7621,02-2000-8029,SDWAPWS,"SDWA, Public Water System"
+7622,02-2000-8030,SDWAPWS,"SDWA, Public Water System"
+7623,02-2000-8031,SDWAPWS,"SDWA, Public Water System"
+7624,02-2000-8032,SDWAPWS,"SDWA, Public Water System"
+7625,02-2000-8033,SDWAPWS,"SDWA, Public Water System"
+7626,02-2000-8034,SDWAPWS,"SDWA, Public Water System"
+7627,02-2000-8035,SDWAPWS,"SDWA, Public Water System"
+7628,02-2000-8036,SDWAPWS,"SDWA, Public Water System"
+7629,02-2000-8037,SDWAPWS,"SDWA, Public Water System"
+7630,02-2000-8038,SDWAPWS,"SDWA, Public Water System"
+7631,02-2000-8039,SDWAPWS,"SDWA, Public Water System"
+7632,02-2000-8040,SDWAPWS,"SDWA, Public Water System"
+7633,02-2000-8041,SDWAPWS,"SDWA, Public Water System"
+7634,02-2000-8042,SDWAPWS,"SDWA, Public Water System"
+7635,02-2000-8043,SDWAPWS,"SDWA, Public Water System"
+7636,02-2000-8044,SDWAPWS,"SDWA, Public Water System"
+7637,02-2000-8045,SDWAPWS,"SDWA, Public Water System"
+7638,02-2000-8046,SDWAPWS,"SDWA, Public Water System"
+7639,02-2000-8047,SDWAPWS,"SDWA, Public Water System"
+7640,02-2000-8048,SDWAPWS,"SDWA, Public Water System"
+7641,02-2000-8049,SDWAPWS,"SDWA, Public Water System"
+7642,02-2000-8050,SDWAPWS,"SDWA, Public Water System"
+7643,02-2000-8051,SDWAPWS,"SDWA, Public Water System"
+7644,02-2000-8052,SDWAPWS,"SDWA, Public Water System"
+7645,02-2000-8053,SDWAPWS,"SDWA, Public Water System"
+7646,02-2000-8054,SDWAPWS,"SDWA, Public Water System"
+7647,02-2000-8055,SDWAPWS,"SDWA, Public Water System"
+7648,02-2000-8056,SDWAPWS,"SDWA, Public Water System"
+7649,02-2000-8057,SDWAPWS,"SDWA, Public Water System"
+7650,02-2000-8058,SDWAPWS,"SDWA, Public Water System"
+7651,02-2000-8059,SDWAPWS,"SDWA, Public Water System"
+7652,02-2000-8060,SDWAPWS,"SDWA, Public Water System"
+7653,02-2000-8061,SDWAPWS,"SDWA, Public Water System"
+7654,02-2000-8062,SDWAPWS,"SDWA, Public Water System"
+7655,02-2000-8063,SDWAPWS,"SDWA, Public Water System"
+7656,02-2000-8064,SDWAPWS,"SDWA, Public Water System"
+7657,02-2000-8065,SDWAPWS,"SDWA, Public Water System"
+7658,02-2000-8066,SDWAPWS,"SDWA, Public Water System"
+7659,02-2000-8067,SDWAPWS,"SDWA, Public Water System"
+7660,02-2000-8068,SDWAPWS,"SDWA, Public Water System"
+7661,02-2000-8069,SDWAPWS,"SDWA, Public Water System"
+7662,02-2000-8070,SDWAPWS,"SDWA, Public Water System"
+7663,02-2000-8071,SDWAPWS,"SDWA, Public Water System"
+7664,02-2000-8072,SDWAPWS,"SDWA, Public Water System"
+7665,02-2000-8073,SDWAPWS,"SDWA, Public Water System"
+7666,02-2000-8074,SDWAPWS,"SDWA, Public Water System"
+7667,02-2000-8075,SDWAPWS,"SDWA, Public Water System"
+7668,02-2000-8076,SDWAPWS,"SDWA, Public Water System"
+7669,02-2000-8077,SDWAPWS,"SDWA, Public Water System"
+7670,02-2000-8078,SDWAPWS,"SDWA, Public Water System"
+7671,02-2000-8079,SDWAPWS,"SDWA, Public Water System"
+7672,02-2000-8080,SDWAPWS,"SDWA, Public Water System"
+7673,02-2000-8081,SDWAPWS,"SDWA, Public Water System"
+7674,02-2000-8082,SDWAPWS,"SDWA, Public Water System"
+7675,02-2000-8083,SDWAPWS,"SDWA, Public Water System"
+7676,02-2000-8084,SDWAPWS,"SDWA, Public Water System"
+7677,02-2000-8085,SDWAPWS,"SDWA, Public Water System"
+7678,02-2000-8086,SDWAPWS,"SDWA, Public Water System"
+7679,02-2000-8087,SDWAPWS,"SDWA, Public Water System"
+7680,02-2000-8088,SDWAPWS,"SDWA, Public Water System"
+7681,02-2000-8089,SDWAPWS,"SDWA, Public Water System"
+7682,02-2000-8090,SDWAPWS,"SDWA, Public Water System"
+7683,02-2000-8091,SDWAPWS,"SDWA, Public Water System"
+7684,02-2000-8092,SDWAPWS,"SDWA, Public Water System"
+7685,02-2000-8093,SDWAPWS,"SDWA, Public Water System"
+7686,02-2000-8094,SDWAPWS,"SDWA, Public Water System"
+7687,02-2000-8095,CONV,To Support Conversion
+7688,02-2000-8096,SDWAPWS,"SDWA, Public Water System"
+7689,02-2000-8097,SDWAPWS,"SDWA, Public Water System"
+7690,02-2000-8098,SDWAPWS,"SDWA, Public Water System"
+8127,02-2000-8737,SDWAPWS,"SDWA, Public Water System"
+8128,02-2000-8738,SDWAPWS,"SDWA, Public Water System"
+8129,02-2000-8739,SDWAPWS,"SDWA, Public Water System"
+8130,02-2000-8740,SDWAPWS,"SDWA, Public Water System"
+8131,02-2000-8741,SDWAPWS,"SDWA, Public Water System"
+8132,02-2000-8742,SDWAPWS,"SDWA, Public Water System"
+8133,02-2000-8743,SDWAPWS,"SDWA, Public Water System"
+8134,02-2000-8744,SDWAPWS,"SDWA, Public Water System"
+8135,02-2000-8745,SDWAPWS,"SDWA, Public Water System"
+8158,02-2001-0007,CERCLACR,Cost Recovery/Financial
+8490,02-2001-7301,RCRAISESW,Imminent & Substantial Endangerment - Order for Solid Waste
+8491,02-2001-7302,RCRAISESW,Imminent & Substantial Endangerment - Order for Solid Waste
+8496,02-2001-7901,RCRAUSTSI,Underground Storage Tanks - Subtitle I
+8498,02-2001-7903,RCRAUSTSI,Underground Storage Tanks - Subtitle I
+8519,02-2001-8004,SDWAPWS,"SDWA, Public Water System"
+8640,02-2001-8131,SDWAPWS,"SDWA, Public Water System"
+8641,02-2001-8132,SDWAPWS,"SDWA, Public Water System"
+8643,02-2001-8135,SDWAPWS,"SDWA, Public Water System"
+8644,02-2001-8251,CONV,To Support Conversion
+8645,02-2001-8252,SDWAPWS,"SDWA, Public Water System"
+8646,02-2001-8253,SDWAPWS,"SDWA, Public Water System"
+8647,02-2001-8254,SDWAPWS,"SDWA, Public Water System"
+8648,02-2001-8255,SDWAPWS,"SDWA, Public Water System"
+8649,02-2001-8256,SDWAPWS,"SDWA, Public Water System"
+8650,02-2001-8257,SDWAPWS,"SDWA, Public Water System"
+8651,02-2001-8258,SDWAPWS,"SDWA, Public Water System"
+8652,02-2001-8259,SDWAPWS,"SDWA, Public Water System"
+8653,02-2001-8260,SDWAPWS,"SDWA, Public Water System"
+8654,02-2001-8261,SDWAPWS,"SDWA, Public Water System"
+8655,02-2001-8262,SDWAPWS,"SDWA, Public Water System"
+8656,02-2001-8263,SDWAPWS,"SDWA, Public Water System"
+8657,02-2001-8264,SDWAPWS,"SDWA, Public Water System"
+8658,02-2001-8265,SDWAPWS,"SDWA, Public Water System"
+8659,02-2001-8266,SDWAPWS,"SDWA, Public Water System"
+8660,02-2001-8267,SDWAPWS,"SDWA, Public Water System"
+8661,02-2001-8268,SDWAPWS,"SDWA, Public Water System"
+8662,02-2001-8269,SDWAPWS,"SDWA, Public Water System"
+8663,02-2001-8270,SDWAPWS,"SDWA, Public Water System"
+8665,02-2001-8272,SDWAPWS,"SDWA, Public Water System"
+8666,02-2001-8273,SDWAPWS,"SDWA, Public Water System"
+8667,02-2001-8274,SDWAPWS,"SDWA, Public Water System"
+8668,02-2001-8275,SDWAPWS,"SDWA, Public Water System"
+8669,02-2001-8276,SDWAPWS,"SDWA, Public Water System"
+8670,02-2001-8277,SDWAPWS,"SDWA, Public Water System"
+8844,02-2002-7907,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+8854,02-2002-8002,SDWAPWS,"SDWA, Public Water System"
+8855,02-2002-8003,SDWAPWS,"SDWA, Public Water System"
+8856,02-2002-8004,SDWAPWS,"SDWA, Public Water System"
+8857,02-2002-8005,SDWAPWS,"SDWA, Public Water System"
+8858,02-2002-8006,SDWAPWS,"SDWA, Public Water System"
+8859,02-2002-8007,SDWAPWS,"SDWA, Public Water System"
+8860,02-2002-8008,SDWAPWS,"SDWA, Public Water System"
+8861,02-2002-8009,SDWAPWS,"SDWA, Public Water System"
+8862,02-2002-8010,SDWAPWS,"SDWA, Public Water System"
+8863,02-2002-8011,SDWAPWS,"SDWA, Public Water System"
+8864,02-2002-8012,SDWAPWS,"SDWA, Public Water System"
+8865,02-2002-8013,SDWAPWS,"SDWA, Public Water System"
+8866,02-2002-8014,SDWAPWS,"SDWA, Public Water System"
+8867,02-2002-8015,SDWAPWS,"SDWA, Public Water System"
+8868,02-2002-8016,SDWAPWS,"SDWA, Public Water System"
+8869,02-2002-8017,SDWAPWS,"SDWA, Public Water System"
+8870,02-2002-8018,SDWAPWS,"SDWA, Public Water System"
+85574,02-2002-1288,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61)
+86193,02-2002-7501,RCRASICAP,Underground Storage Tanks - Subtitle I - Corrective Action Petroleum
+86455,02-2002-0020,CERCLACR,Cost Recovery/Financial
+86455,02-2002-0020,CERCLARSA,Response Action by PRP
+87860,02-2002-7301,RCRAISEHW,Imminent & Substantial Endangerment - Order for Hazardous Waste
+88177,02-2002-1027,CAANVCO,Notices of Violations & Compliance Orders
+88187,02-2002-1028,CAANVCO,Notices of Violations & Compliance Orders
+88884,02-2003-0001,CERCLACR,Cost Recovery/Financial
+88884,02-2003-0001,CERCLARSA,Response Action by PRP
+89195,02-2003-7908,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+89464,02-2003-8014,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+89465,02-2003-8015,SDWAPWS,"SDWA, Public Water System"
+89500,02-2003-8016,SDWAPWS,"SDWA, Public Water System"
+89501,02-2003-8017,SDWAPWS,"SDWA, Public Water System"
+89502,02-2003-8018,SDWAPWS,"SDWA, Public Water System"
+90260,02-2003-8028,SDWAPWS,"SDWA, Public Water System"
+90261,02-2003-8027,SDWAPWS,"SDWA, Public Water System"
+90777,02-2003-8030,SDWAPWS,"SDWA, Public Water System"
+90778,02-2003-8031,SDWAPWS,"SDWA, Public Water System"
+91206,02-2003-8035,SDWAPWS,"SDWA, Public Water System"
+91207,02-2003-8081,SDWAPWS,"SDWA, Public Water System"
+91250,02-2003-8032,SDWAPWS,"SDWA, Public Water System"
+91254,02-2003-8033,SDWAPWS,"SDWA, Public Water System"
+91257,02-2003-8034,SDWAPWS,"SDWA, Public Water System"
+92716,02-2003-8029,SDWAPWS,"SDWA, Public Water System"
+103902,02-2003-8104,SDWAPWS,"SDWA, Public Water System"
+104266,02-2003-0019,RCRASICWP,Underground Storage Tanks - Subtitle I -  Corrective Waste Petroleum
+104914,02-2003-3340,CWAIR,NPDES - Section 308 Information Requests
+105128,02-2003-3118,CWAIR,NPDES - Section 308 Information Requests
+106649,02-2003-0031,CWAOUPD,NPDES - Other Unpermitted Discharges
+108304,02-2004-8001,SDWAPWS,"SDWA, Public Water System"
+109436,02-2004-4401,EPCRATRI,Toxics Chemical Release Inventory (TRI)
+110152,02-2004-3015,CWAOUPD,NPDES - Other Unpermitted Discharges
+111845,02-2004-0805,SDWAUIC,Underground Injection Control
+124990,02-2004-8253,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+130021,02-2004-7115,RCRAHWMT,Hazardous Waste Management - Subtitle C - T
+130189,02-2004-0021,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61)
+130189,02-2004-0021,CAANSPS,New Source Performance Standards
+130189,02-2004-0021,CAAPR,Permit Requirements
+130189,02-2004-0021,CAAPSDPR,PSD Preconstruction Requirements
+130891,02-2004-0020,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+135132,02-2005-8004,SDWAPWS,"SDWA, Public Water System"
+135133,02-2005-8003,SDWAPWS,"SDWA, Public Water System"
+135135,02-2005-8005,SDWAPWS,"SDWA, Public Water System"
+135136,02-2005-8002,SDWAPWS,"SDWA, Public Water System"
+135274,02-2005-8006,SDWAPWS,"SDWA, Public Water System"
+141906,02-2005-3008,CWAOUPD,NPDES - Other Unpermitted Discharges
+141906,02-2005-3008,CWASTM,NPDES - Stormwater
+142340,02-2005-8049,SDWAPWS,"SDWA, Public Water System"
+142354,02-2005-8050,SDWAPWS,"SDWA, Public Water System"
+142356,02-2005-8043,SDWAPWS,"SDWA, Public Water System"
+142357,02-2005-8033,SDWAPWS,"SDWA, Public Water System"
+142359,02-2005-8039,SDWAPWS,"SDWA, Public Water System"
+142361,02-2005-8038,SDWAPWS,"SDWA, Public Water System"
+142363,02-2005-8044,SDWAPWS,"SDWA, Public Water System"
+142367,02-2005-8035,SDWAPWS,"SDWA, Public Water System"
+142523,02-2005-8047,SDWAPWS,"SDWA, Public Water System"
+142525,02-2005-8131,SDWAPWS,"SDWA, Public Water System"
+142528,02-2005-8113,SDWAPWS,"SDWA, Public Water System"
+142535,02-2005-8111,SDWAPWS,"SDWA, Public Water System"
+142662,02-2005-8058,SDWAPWS,"SDWA, Public Water System"
+142690,02-2005-8060,SDWAPWS,"SDWA, Public Water System"
+142694,02-2005-8061,SDWAPWS,"SDWA, Public Water System"
+143092,02-2005-8091,SDWAPWS,"SDWA, Public Water System"
+143104,02-2005-8127,SDWAPWS,"SDWA, Public Water System"
+143109,02-2005-8128,SDWAPWS,"SDWA, Public Water System"
+143115,02-2005-8161,SDWAPWS,"SDWA, Public Water System"
+143120,02-2005-8101,SDWAPWS,"SDWA, Public Water System"
+143135,02-2005-8078,SDWAPWS,"SDWA, Public Water System"
+143168,02-2005-8079,SDWAPWS,"SDWA, Public Water System"
+143173,02-2005-8045,SDWAPWS,"SDWA, Public Water System"
+143176,02-2005-8046,SDWAPWS,"SDWA, Public Water System"
+143179,02-2005-8096,SDWAPWS,"SDWA, Public Water System"
+143180,02-2005-8062,SDWAPWS,"SDWA, Public Water System"
+143181,02-2005-8126,SDWAPWS,"SDWA, Public Water System"
+143183,02-2005-8097,SDWAPWS,"SDWA, Public Water System"
+143185,02-2005-8144,SDWAPWS,"SDWA, Public Water System"
+143188,02-2005-8051,SDWAPWS,"SDWA, Public Water System"
+143192,02-2005-8052,SDWAPWS,"SDWA, Public Water System"
+143193,02-2005-8053,SDWAPWS,"SDWA, Public Water System"
+143198,02-2005-8054,SDWAPWS,"SDWA, Public Water System"
+143203,02-2005-8055,SDWAPWS,"SDWA, Public Water System"
+143205,02-2005-8056,SDWAPWS,"SDWA, Public Water System"
+143208,02-2005-8057,SDWAPWS,"SDWA, Public Water System"
+143212,02-2005-8064,SDWAPWS,"SDWA, Public Water System"
+143217,02-2005-8066,SDWAPWS,"SDWA, Public Water System"
+143386,02-2005-8073,SDWAPWS,"SDWA, Public Water System"
+143388,02-2005-8082,SDWAPWS,"SDWA, Public Water System"
+143391,02-2005-8083,SDWAPWS,"SDWA, Public Water System"
+143393,02-2005-8085,SDWAPWS,"SDWA, Public Water System"
+143396,02-2005-8086,SDWAPWS,"SDWA, Public Water System"
+143397,02-2005-8108,SDWAPWS,"SDWA, Public Water System"
+143398,02-2005-8153,SDWAPWS,"SDWA, Public Water System"
+143400,02-2005-8162,SDWAPWS,"SDWA, Public Water System"
+143401,02-2005-8169,SDWAPWS,"SDWA, Public Water System"
+143409,02-2005-8124,SDWAPWS,"SDWA, Public Water System"
+143410,02-2005-8059,SDWAPWS,"SDWA, Public Water System"
+143411,02-2005-8123,SDWAPWS,"SDWA, Public Water System"
+143412,02-2005-8122,SDWAPWS,"SDWA, Public Water System"
+143414,02-2005-8121,SDWAPWS,"SDWA, Public Water System"
+143415,02-2005-8092,SDWAPWS,"SDWA, Public Water System"
+143416,02-2005-8072,SDWAPWS,"SDWA, Public Water System"
+143723,02-2005-8069,SDWAPWS,"SDWA, Public Water System"
+143761,02-2005-8158,SDWAPWS,"SDWA, Public Water System"
+143763,02-2005-8090,SDWAPWS,"SDWA, Public Water System"
+143945,02-2005-8034,SDWAPWS,"SDWA, Public Water System"
+146473,02-2005-8048,SDWAPWS,"SDWA, Public Water System"
+147802,02-2005-8071,SDWAPWS,"SDWA, Public Water System"
+147803,02-2005-8074,SDWAPWS,"SDWA, Public Water System"
+147804,02-2005-8075,SDWAPWS,"SDWA, Public Water System"
+147808,02-2005-8076,SDWAPWS,"SDWA, Public Water System"
+147812,02-2005-8080,SDWAPWS,"SDWA, Public Water System"
+147813,02-2005-8081,SDWAPWS,"SDWA, Public Water System"
+147815,02-2005-8084,SDWAPWS,"SDWA, Public Water System"
+147816,02-2005-8087,SDWAPWS,"SDWA, Public Water System"
+147818,02-2005-8088,SDWAPWS,"SDWA, Public Water System"
+147820,02-2005-8094,SDWAPWS,"SDWA, Public Water System"
+147821,02-2005-8095,SDWAPWS,"SDWA, Public Water System"
+147824,02-2005-8098,SDWAPWS,"SDWA, Public Water System"
+147838,02-2005-8099,SDWAPWS,"SDWA, Public Water System"
+147849,02-2005-8100,SDWAPWS,"SDWA, Public Water System"
+147850,02-2005-8105,SDWAPWS,"SDWA, Public Water System"
+147852,02-2005-8106,SDWAPWS,"SDWA, Public Water System"
+147887,02-2005-8107,SDWAPWS,"SDWA, Public Water System"
+147888,02-2005-8109,SDWAPWS,"SDWA, Public Water System"
+147889,02-2005-8110,SDWAPWS,"SDWA, Public Water System"
+147890,02-2005-8114,SDWAPWS,"SDWA, Public Water System"
+147891,02-2005-8115,SDWAPWS,"SDWA, Public Water System"
+147892,02-2005-8116,SDWAPWS,"SDWA, Public Water System"
+149961,02-2005-8068,SDWAPWS,"SDWA, Public Water System"
+149962,02-2005-8140,SDWAPWS,"SDWA, Public Water System"
+149973,02-2005-8137,SDWAPWS,"SDWA, Public Water System"
+149976,02-2005-8136,SDWAPWS,"SDWA, Public Water System"
+150225,02-2005-8065,SDWAPWS,"SDWA, Public Water System"
+150228,02-2005-8112,SDWAPWS,"SDWA, Public Water System"
+150229,02-2005-8165,SDWAPWS,"SDWA, Public Water System"
+150231,02-2005-8117,SDWAPWS,"SDWA, Public Water System"
+150235,02-2005-8125,SDWAPWS,"SDWA, Public Water System"
+150236,02-2005-8132,SDWAPWS,"SDWA, Public Water System"
+150238,02-2005-8133,SDWAPWS,"SDWA, Public Water System"
+150240,02-2005-8134,SDWAPWS,"SDWA, Public Water System"
+150419,02-2005-8135,SDWAPWS,"SDWA, Public Water System"
+150421,02-2005-8138,SDWAPWS,"SDWA, Public Water System"
+150422,02-2005-8139,SDWAPWS,"SDWA, Public Water System"
+150424,02-2005-8143,SDWAPWS,"SDWA, Public Water System"
+150425,02-2005-8145,SDWAPWS,"SDWA, Public Water System"
+150426,02-2005-8147,SDWAPWS,"SDWA, Public Water System"
+150428,02-2005-8148,SDWAPWS,"SDWA, Public Water System"
+150439,02-2005-8149,SDWAPWS,"SDWA, Public Water System"
+150443,02-2005-8154,SDWAPWS,"SDWA, Public Water System"
+150445,02-2005-8156,SDWAPWS,"SDWA, Public Water System"
+150446,02-2005-8160,SDWAPWS,"SDWA, Public Water System"
+150449,02-2005-8163,SDWAPWS,"SDWA, Public Water System"
+150453,02-2005-8164,SDWAPWS,"SDWA, Public Water System"
+150459,02-2005-8166,SDWAPWS,"SDWA, Public Water System"
+150464,02-2005-8167,SDWAPWS,"SDWA, Public Water System"
+150475,02-2005-8155,SDWAPWS,"SDWA, Public Water System"
+150477,02-2005-8150,SDWAPWS,"SDWA, Public Water System"
+150483,02-2005-8036,SDWAPWS,"SDWA, Public Water System"
+150488,02-2005-8151,SDWAPWS,"SDWA, Public Water System"
+151042,02-2005-8168,SDWAPWS,"SDWA, Public Water System"
+152569,02-2005-8067,SDWAPWS,"SDWA, Public Water System"
+152814,02-2005-7105,RCRASQG,Gen Hazardous Waste Management - Subtitle C - SQG
+153067,02-2005-8129,SDWAPWS,"SDWA, Public Water System"
+153069,02-2005-8141,SDWAPWS,"SDWA, Public Water System"
+153070,02-2005-8093,SDWAPWS,"SDWA, Public Water System"
+153071,02-2005-8159,SDWAPWS,"SDWA, Public Water System"
+153072,02-2005-8142,SDWAPWS,"SDWA, Public Water System"
+153621,02-2005-1040,CAAPSDPR,PSD Preconstruction Requirements
+153903,02-2005-8089,SDWAPWS,"SDWA, Public Water System"
+156503,02-2005-1214,CAAPSDPR,PSD Preconstruction Requirements
+159887,02-2005-3197,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+159887,02-2005-3197,CWAOUPD,NPDES - Other Unpermitted Discharges
+159977,02-2005-8063,SDWAPWS,"SDWA, Public Water System"
+160812,02-2005-3273,CWAIR,NPDES - Section 308 Information Requests
+160817,02-2005-3271,CWAIR,NPDES - Section 308 Information Requests
+161108,02-2005-7111,RCRAHWMT,Hazardous Waste Management - Subtitle C - T
+161108,02-2005-7111,RCRASQG,Gen Hazardous Waste Management - Subtitle C - SQG
+161109,02-2005-8103,SDWAPWS,"SDWA, Public Water System"
+161116,02-2005-8118,SDWAPWS,"SDWA, Public Water System"
+161185,02-2005-8119,SDWAPWS,"SDWA, Public Water System"
+161186,02-2005-8120,SDWAPWS,"SDWA, Public Water System"
+161188,02-2005-8102,SDWAPWS,"SDWA, Public Water System"
+161210,02-2005-3272,CWAIR,NPDES - Section 308 Information Requests
+161245,02-2005-8104,SDWAPWS,"SDWA, Public Water System"
+161256,02-2005-8186,SDWAPWS,"SDWA, Public Water System"
+161266,02-2005-8187,SDWAPWS,"SDWA, Public Water System"
+161451,02-2005-7302,RCRAISESW,Imminent & Substantial Endangerment - Order for Solid Waste
+165535,02-2006-3401,CWAIR,NPDES - Section 308 Information Requests
+165535,02-2006-3401,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+166515,02-2006-7501,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+166949,02-2006-7101,RCRASQG,Gen Hazardous Waste Management - Subtitle C - SQG
+170932,02-2006-8053,SDWAPWS,"SDWA, Public Water System"
+175751,02-2006-8403,SDWAPWS,"SDWA, Public Water System"
+200002760,02-2006-8407,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003003,02-2006-8408,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003035,02-2006-8409,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003038,02-2006-8410,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003042,02-2006-8411,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003043,02-2006-8412,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003045,02-2006-8413,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003048,02-2006-8414,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003049,02-2006-8415,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003053,02-2006-8416,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003059,02-2006-8417,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003061,02-2006-8419,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003062,02-2006-8420,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003064,02-2006-8421,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003065,02-2006-8422,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003067,02-2006-8423,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003070,02-2006-8424,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003138,02-2006-8425,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200003148,02-2006-8428,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200004068,02-2006-8418,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+200004129,02-2006-8427,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+600002698,02-2006-7109,RCRASQG,Gen Hazardous Waste Management - Subtitle C - SQG
+600013855,02-2006-0013,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61)
+600013855,02-2006-0013,CWAWTL,Wetlands
+600013855,02-2006-0013,RCRAISESW,Imminent & Substantial Endangerment - Order for Solid Waste
+600013855,02-2006-0013,RCRALQG,Gen Hazardous Waste Management - Subtitle C - LQG
+600015716,02-2006-7114,RCRAHWMT,Hazardous Waste Management - Subtitle C - T
+600015716,02-2006-7114,RCRASQG,Gen Hazardous Waste Management - Subtitle C - SQG
+600016118,02-2006-1003,CAANSPS,New Source Performance Standards
+600016130,02-2006-1031,CAAIRM,"Information Requests, Monitoring, & Recordkeeping"
+600016130,02-2006-1031,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61)
+600016130,02-2006-1031,CAANSPS,New Source Performance Standards
+600016159,02-2006-1002,CAAIRM,"Information Requests, Monitoring, & Recordkeeping"
+600016159,02-2006-1002,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61)
+600016159,02-2006-1002,CAANSPS,New Source Performance Standards
+600024883,02-2007-8001,SDWAPWS,"SDWA, Public Water System"
+600024884,02-2007-8002,SDWAPWS,"SDWA, Public Water System"
+600024887,02-2007-8003,SDWAPWS,"SDWA, Public Water System"
+600024890,02-2007-8004,SDWAPWS,"SDWA, Public Water System"
+600024892,02-2007-8005,SDWAPWS,"SDWA, Public Water System"
+600036342,02-2007-7103,RCRASQG,Gen Hazardous Waste Management - Subtitle C - SQG
+600038013,02-2007-1004,CAAIRM,"Information Requests, Monitoring, & Recordkeeping"
+600040599,02-2007-8030,SDWAPWS,"SDWA, Public Water System"
+600040603,02-2007-8031,SDWAPWS,"SDWA, Public Water System"
+600040607,02-2007-8032,SDWAPWS,"SDWA, Public Water System"
+600040611,02-2007-8033,SDWAPWS,"SDWA, Public Water System"
+600040614,02-2007-8034,SDWAPWS,"SDWA, Public Water System"
+600040619,02-2007-8035,SDWAPWS,"SDWA, Public Water System"
+600040622,02-2007-8036,SDWAPWS,"SDWA, Public Water System"
+600047477,02-2007-8404,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+600047734,02-2007-8037,SDWAPWS,"SDWA, Public Water System"
+600048643,02-2007-8406,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+600053504,02-2007-8039,SDWAPWS,"SDWA, Public Water System"
+600054382,02-2007-8041,SDWAPWS,"SDWA, Public Water System"
+600057465,02-2007-8040,SDWAPWS,"SDWA, Public Water System"
+600058904,02-2007-7101,RCRASQG,Gen Hazardous Waste Management - Subtitle C - SQG
+600064696,02-2007-8551,SDWAUIC,Underground Injection Control
+600064696,02-2007-8551,SDWAUICI,"Underground Injection Control, Class I"
+600065636,02-2007-8902,SDWAUICI,"Underground Injection Control, Class I"
+600069640,02-2007-1225,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61)
+600069825,02-2007-1022,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61)
+600074499,02-2008-8014,SDWAPWS,"SDWA, Public Water System"
+600074500,02-2008-8011,SDWAPWS,"SDWA, Public Water System"
+600074501,02-2008-8012,SDWAPWS,"SDWA, Public Water System"
+600074504,02-2008-8015,SDWAPWS,"SDWA, Public Water System"
+600074505,02-2008-8016,SDWAPWS,"SDWA, Public Water System"
+600074507,02-2008-8018,SDWAPWS,"SDWA, Public Water System"
+600074510,02-2008-8008,SDWAPWS,"SDWA, Public Water System"
+600074513,02-2008-8007,SDWAPWS,"SDWA, Public Water System"
+600074517,02-2008-8002,SDWAPWS,"SDWA, Public Water System"
+600074518,02-2008-8004,SDWAPWS,"SDWA, Public Water System"
+600074521,02-2008-8003,SDWAPWS,"SDWA, Public Water System"
+600074536,02-2008-8006,SDWAPWS,"SDWA, Public Water System"
+600079147,02-2008-8401,SDWAPWS,"SDWA, Public Water System"
+600079147,02-2008-8401,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+600079152,02-2008-8400,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+600080122,02-2008-8005,SDWAPWS,"SDWA, Public Water System"
+600080124,02-2008-8010,SDWAPWS,"SDWA, Public Water System"
+600084304,02-2008-8017,SDWAPWS,"SDWA, Public Water System"
+600084344,02-2008-8019,SDWAPWS,"SDWA, Public Water System"
+600084393,02-2008-8009,SDWAPWS,"SDWA, Public Water System"
+600085524,02-2008-8402,SDWAPWS,"SDWA, Public Water System"
+600085524,02-2008-8402,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+600087710,02-2008-7307,RCRAISEHW,Imminent & Substantial Endangerment - Order for Hazardous Waste
+600087710,02-2008-7307,RCRASWMSC,Solid Waste Management - Subtitle C
+600088130,02-2008-8078,SDWAPWS,"SDWA, Public Water System"
+600088136,02-2008-8403,SDWAPWS,"SDWA, Public Water System"
+600088136,02-2008-8403,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+600089058,EF-2008-7644,CAAMS,Mobile Sources
+600090437,02-2008-8037,SDWAPWS,"SDWA, Public Water System"
+600091747,02-2008-8045,SDWAPWS,"SDWA, Public Water System"
+600091761,02-2008-8098,SDWAPWS,"SDWA, Public Water System"
+600091764,02-2008-8095,SDWAPWS,"SDWA, Public Water System"
+600091770,02-2008-8094,SDWAPWS,"SDWA, Public Water System"
+600091774,02-2008-8092,SDWAPWS,"SDWA, Public Water System"
+600091779,02-2008-8089,SDWAPWS,"SDWA, Public Water System"
+600091780,02-2008-8088,SDWAPWS,"SDWA, Public Water System"
+600091781,02-2008-8083,SDWAPWS,"SDWA, Public Water System"
+600091783,02-2008-8080,SDWAPWS,"SDWA, Public Water System"
+600091784,02-2008-8082,SDWAPWS,"SDWA, Public Water System"
+600091787,02-2008-8081,SDWAPWS,"SDWA, Public Water System"
+600091788,02-2008-8079,SDWAPWS,"SDWA, Public Water System"
+600091789,02-2008-8043,SDWAPWS,"SDWA, Public Water System"
+600091794,02-2008-8042,SDWAPWS,"SDWA, Public Water System"
+600091930,02-2008-8039,SDWAPWS,"SDWA, Public Water System"
+600091931,02-2008-8038,SDWAPWS,"SDWA, Public Water System"
+600091933,02-2008-8041,SDWAPWS,"SDWA, Public Water System"
+600091934,02-2008-8040,SDWAPWS,"SDWA, Public Water System"
+600092216,02-2008-8077,SDWAPWS,"SDWA, Public Water System"
+600092217,02-2008-8085,SDWAPWS,"SDWA, Public Water System"
+600092218,02-2008-8087,SDWAPWS,"SDWA, Public Water System"
+600092219,02-2008-8086,SDWAPWS,"SDWA, Public Water System"
+600092221,02-2008-8084,SDWAPWS,"SDWA, Public Water System"
+600092393,02-2008-8097,SDWAPWS,"SDWA, Public Water System"
+600093397,02-2008-8093,SDWAPWS,"SDWA, Public Water System"
+1000002519,02-2008-8048,SDWAPWS,"SDWA, Public Water System"
+1000009970,02-2008-8099,SDWAPWS,"SDWA, Public Water System"
+1000009977,02-2008-8090,SDWAPWS,"SDWA, Public Water System"
+1000011436,02-2008-8046,SDWAPWS,"SDWA, Public Water System"
+1000011445,02-2008-8047,SDWAPWS,"SDWA, Public Water System"
+1000011454,02-2008-8044,SDWAPWS,"SDWA, Public Water System"
+1000011459,02-2008-8096,SDWAPWS,"SDWA, Public Water System"
+1000011510,02-2008-8405,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+1000011518,02-2008-8091,SDWAPWS,"SDWA, Public Water System"
+1000013333,02-2008-8903,SDWAUIC,Underground Injection Control
+1000013333,02-2008-8903,SDWAUICI,"Underground Injection Control, Class I"
+1000013336,02-2008-8905,SDWAUICI,"Underground Injection Control, Class I"
+1400014486,02-2009-8403,SDWAPWS,"SDWA, Public Water System"
+1400014486,02-2009-8403,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+1400021388,02-2009-0004,SDWAUIC,Underground Injection Control
+1400021388,02-2009-0004,SDWAUICAO,UIC Violation of Administrative Compliance Order
+1400036849,02-2009-8401,SDWAPWS,"SDWA, Public Water System"
+1400036852,02-2009-8001,SDWAPWS,"SDWA, Public Water System"
+1400042290,02-2009-7990,RCRASIRHS,Underground Storage Tanks - Subtitle I - Regulatory Hazardous Substance
+1800000451,02-2009-8029,SDWAPWS,"SDWA, Public Water System"
+1800000453,02-2009-8049,SDWAPWS,"SDWA, Public Water System"
+1800004681,02-2009-8041,SDWAPWS,"SDWA, Public Water System"
+1800006141,02-2009-8034,SDWAPWS,"SDWA, Public Water System"
+1800006390,02-2009-8406,SDWAPWS,"SDWA, Public Water System"
+1800014992,02-2009-0527,RCRASIRHS,Underground Storage Tanks - Subtitle I - Regulatory Hazardous Substance
+1800019693,02-2009-3801,CWASPCC,SPCC
+1800019694,02-2009-3803,CWASPCC,SPCC
+1800026948,02-2009-7147,RCRASQG,Gen Hazardous Waste Management - Subtitle C - SQG
+1800028870,02-2009-3805,CWAFRP,FRP
+1800076202,02-2010-8005,SDWAPWS,"SDWA, Public Water System"
+1800087524,02-2010-7938,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+1800092365,02-2010-8400,SDWAPWS,"SDWA, Public Water System"
+1800092365,02-2010-8400,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+1800094482,02-2010-8401,SDWAPWS,"SDWA, Public Water System"
+2200008758,EF-2010-7266,CAAMS,Mobile Sources
+2200014348,02-2010-3811,CWASPCC,SPCC
+2200014474,02-2010-3810,CWASPCC,SPCC
+2200014611,02-2010-3120,CWAOUPD,NPDES - Other Unpermitted Discharges
+2200015619,02-2010-7111,RCRASQG,Gen Hazardous Waste Management - Subtitle C - SQG
+2600036486,02-2011-1007,CAANSPS,New Source Performance Standards
+2600036486,02-2011-1007,CAAPSDPR,PSD Preconstruction Requirements
+2600036512,02-2011-1008,CAANSPS,New Source Performance Standards
+2600036512,02-2011-1008,CAAPSDPR,PSD Preconstruction Requirements
+2600047145,02-2011-8022,SDWAPWS,"SDWA, Public Water System"
+2600047155,02-2011-8024,SDWAPWS,"SDWA, Public Water System"
+2600047160,02-2011-8025,SDWAPWS,"SDWA, Public Water System"
+2600047345,02-2011-8026,SDWAPWS,"SDWA, Public Water System"
+2600047350,02-2011-8028,SDWAPWS,"SDWA, Public Water System"
+2600047352,02-2011-8021,SDWAPWS,"SDWA, Public Water System"
+2600052011,02-2011-8033,SDWAPWS,"SDWA, Public Water System"
+2600052014,02-2011-8030,SDWAPWS,"SDWA, Public Water System"
+2600052020,02-2011-8032,SDWAPWS,"SDWA, Public Water System"
+2600052031,02-2011-8031,SDWAPWS,"SDWA, Public Water System"
+2600052032,02-2011-8023,SDWAPWS,"SDWA, Public Water System"
+2600052036,02-2011-8029,SDWAPWS,"SDWA, Public Water System"
+2600052166,02-2011-8027,SDWAPWS,"SDWA, Public Water System"
+2600053943,02-2011-0013,CERCLACR,Cost Recovery/Financial
+2600055088,02-2011-0009,CAAIRM,"Information Requests, Monitoring, & Recordkeeping"
+2600055088,02-2011-0009,CAANSPS,New Source Performance Standards
+2600055088,02-2011-0009,CAAPSDPR,PSD Preconstruction Requirements
+2600055088,02-2011-0009,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards
+2600055088,02-2011-0009,CAASPP,State Permit Programs
+2600056061,02-2011-1012,CAARMP,Risk Management Program
+2600058598,02-2011-0011,CAAIRM,"Information Requests, Monitoring, & Recordkeeping"
+2600058598,02-2011-0011,CAANSPS,New Source Performance Standards
+2600058598,02-2011-0011,CAAPSDPR,PSD Preconstruction Requirements
+2600058598,02-2011-0011,CAASPP,State Permit Programs
+2600059487,02-2011-0014,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+2600095713,02-2012-8006,SDWAPWS,"SDWA, Public Water System"
+2600095883,02-2012-8003,SDWAPWS,"SDWA, Public Water System"
+2600099709,02-2012-8004,SDWAPWS,"SDWA, Public Water System"
+3000007218,02-2012-8014,SDWAPWS,"SDWA, Public Water System"
+3000008085,02-2012-8015,SDWAPWS,"SDWA, Public Water System"
+3000008113,02-2012-8012,SDWAPWS,"SDWA, Public Water System"
+3000010034,02-2012-8016,SDWAPWS,"SDWA, Public Water System"
+3000010169,02-2012-1001,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61)
+3000010919,02-2012-8018,SDWAPWS,"SDWA, Public Water System"
+3000010920,02-2012-8020,SDWAPWS,"SDWA, Public Water System"
+3000011207,02-2012-8013,SDWAPWS,"SDWA, Public Water System"
+3000012171,02-2012-8017,SDWAPWS,"SDWA, Public Water System"
+3000012954,02-2012-8022,SDWAPWS,"SDWA, Public Water System"
+3000015391,02-2012-8029,SDWAPWS,"SDWA, Public Water System"
+3000015395,02-2012-8030,SDWAPWS,"SDWA, Public Water System"
+3000015397,02-2012-8031,SDWAPWS,"SDWA, Public Water System"
+3000015401,02-2012-8032,SDWAPWS,"SDWA, Public Water System"
+3000015403,02-2012-8033,SDWAPWS,"SDWA, Public Water System"
+3000015404,02-2012-8034,SDWAPWS,"SDWA, Public Water System"
+3000015407,02-2012-8035,SDWAPWS,"SDWA, Public Water System"
+3000015416,02-2012-8036,SDWAPWS,"SDWA, Public Water System"
+3000015419,02-2012-8037,SDWAPWS,"SDWA, Public Water System"
+3000015422,02-2012-8038,SDWAPWS,"SDWA, Public Water System"
+3000015424,02-2012-8023,SDWAPWS,"SDWA, Public Water System"
+3000015427,02-2012-8024,SDWAPWS,"SDWA, Public Water System"
+3000015429,02-2012-8039,SDWAPWS,"SDWA, Public Water System"
+3000015430,02-2012-8041,SDWAPWS,"SDWA, Public Water System"
+3000015432,02-2012-8042,SDWAPWS,"SDWA, Public Water System"
+3000015434,02-2012-8043,SDWAPWS,"SDWA, Public Water System"
+3000015436,02-2012-8025,SDWAPWS,"SDWA, Public Water System"
+3000015438,02-2012-8045,SDWAPWS,"SDWA, Public Water System"
+3000015442,02-2012-8046,SDWAPWS,"SDWA, Public Water System"
+3000015444,02-2012-8047,SDWAPWS,"SDWA, Public Water System"
+3000015446,02-2012-8048,SDWAPWS,"SDWA, Public Water System"
+3000015450,02-2012-8026,SDWAPWS,"SDWA, Public Water System"
+3000015453,02-2012-8027,SDWAPWS,"SDWA, Public Water System"
+3000015462,02-2012-8028,SDWAPWS,"SDWA, Public Water System"
+3000015464,02-2012-8040,SDWAPWS,"SDWA, Public Water System"
+3000015467,02-2012-8044,SDWAPWS,"SDWA, Public Water System"
+3000015578,02-2012-8069,SDWAPWS,"SDWA, Public Water System"
+3000015584,02-2012-8067,SDWAPWS,"SDWA, Public Water System"
+3000015597,02-2012-7945,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3000015849,02-2012-8049,SDWAPWS,"SDWA, Public Water System"
+3000015852,02-2012-8050,SDWAPWS,"SDWA, Public Water System"
+3000015863,02-2012-8068,SDWAPWS,"SDWA, Public Water System"
+3000015955,02-2012-8051,SDWAPWS,"SDWA, Public Water System"
+3000015957,02-2012-8052,SDWAPWS,"SDWA, Public Water System"
+3000015958,02-2012-8054,SDWAPWS,"SDWA, Public Water System"
+3000015960,02-2012-8055,SDWAPWS,"SDWA, Public Water System"
+3000015961,02-2012-8062,SDWAPWS,"SDWA, Public Water System"
+3000015962,02-2012-8058,SDWAPWS,"SDWA, Public Water System"
+3000015964,02-2012-8059,SDWAPWS,"SDWA, Public Water System"
+3000015965,02-2012-8060,SDWAPWS,"SDWA, Public Water System"
+3000015966,02-2012-8061,SDWAPWS,"SDWA, Public Water System"
+3000015967,02-2012-8056,SDWAPWS,"SDWA, Public Water System"
+3000015969,02-2012-8057,SDWAPWS,"SDWA, Public Water System"
+3000016006,02-2012-8065,SDWAPWS,"SDWA, Public Water System"
+3000016010,02-2012-8053,SDWAPWS,"SDWA, Public Water System"
+3000016012,02-2012-8066,SDWAPWS,"SDWA, Public Water System"
+3000016040,02-2012-8075,SDWAPWS,"SDWA, Public Water System"
+3000016162,02-2012-8064,SDWAPWS,"SDWA, Public Water System"
+3000016259,02-2012-8070,SDWAPWS,"SDWA, Public Water System"
+3000016266,02-2012-8071,SDWAPWS,"SDWA, Public Water System"
+3000016273,02-2012-8072,SDWAPWS,"SDWA, Public Water System"
+3000016279,02-2012-8073,SDWAPWS,"SDWA, Public Water System"
+3000016280,02-2012-8074,SDWAPWS,"SDWA, Public Water System"
+3000016285,02-2012-8063,SDWAPWS,"SDWA, Public Water System"
+3000018596,02-2012-8082,SDWAPWS,"SDWA, Public Water System"
+3000018597,02-2012-8083,SDWAPWS,"SDWA, Public Water System"
+3000018598,02-2012-8084,SDWAPWS,"SDWA, Public Water System"
+3000018600,02-2012-8085,SDWAPWS,"SDWA, Public Water System"
+3000018601,02-2012-8086,SDWAPWS,"SDWA, Public Water System"
+3000018603,02-2012-8087,SDWAPWS,"SDWA, Public Water System"
+3000018681,02-2012-8088,SDWAPWS,"SDWA, Public Water System"
+3000019882,02-2012-8077,SDWAPWS,"SDWA, Public Water System"
+3000019883,02-2012-8079,SDWAPWS,"SDWA, Public Water System"
+3000019884,02-2012-8080,SDWAPWS,"SDWA, Public Water System"
+3000019885,02-2012-8081,SDWAPWS,"SDWA, Public Water System"
+3000020142,02-2012-8076,SDWAPWS,"SDWA, Public Water System"
+3000064544,02-2012-7108,RCRASQG,Gen Hazardous Waste Management - Subtitle C - SQG
+3000070716,02-2012-8019,SDWAPWS,"SDWA, Public Water System"
+3400037128,02-2013-8003,SDWAPWS,"SDWA, Public Water System"
+3400043571,02-2013-8004,SDWAPWS,"SDWA, Public Water System"
+3400085054,02-2013-8007,SDWAPWS,"SDWA, Public Water System"
+3400086607,02-2013-8006,SDWAPWS,"SDWA, Public Water System"
+3400087615,02-2013-8005,SDWAPWS,"SDWA, Public Water System"
+3400126507,02-2013-8014,SDWAPWS,"SDWA, Public Water System"
+3400126517,02-2013-8413,SDWAPWS,"SDWA, Public Water System"
+3400126812,02-2013-8010,SDWAPWS,"SDWA, Public Water System"
+3400126818,02-2013-8009,SDWAPWS,"SDWA, Public Water System"
+3400126820,02-2013-8011,SDWAPWS,"SDWA, Public Water System"
+3400127753,02-2013-8015,SDWAPWS,"SDWA, Public Water System"
+3400157945,02-2013-8019,SDWAPWS,"SDWA, Public Water System"
+3400160950,02-2013-3809,CWASPCC,SPCC
+3400161441,02-2013-0014,CERCLACR,Cost Recovery/Financial
+3400161471,02-2013-8020,SDWAPWS,"SDWA, Public Water System"
+3400161476,02-2013-8021,SDWAPWS,"SDWA, Public Water System"
+3400168535,02-2012-3812,CWAFRP,FRP
+3400170498,02-2013-3129,CWASTMC,NPDES - Stormwater - Construction
+3400170622,02-2013-3123,CWASTMC,NPDES - Stormwater - Construction
+3400255608,02-2014-3801,CWASPCC,SPCC
+3400257161,02-2014-8019,SDWAPWS,"SDWA, Public Water System"
+3400257162,02-2014-8020,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3400257166,02-2014-8021,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3400257275,02-2014-8022,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3400257324,02-2014-8023,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3400257326,02-2014-8024,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3400257327,02-2014-8025,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3400257331,02-2014-8026,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3400257334,02-2014-8027,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3400257339,02-2014-8028,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3400257344,02-2014-8029,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3400257350,02-2014-8030,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3400278325,02-2014-8402,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3400278326,02-2014-8403,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3400286105,02-2014-3803,CWASPCC,SPCC
+3400286162,02-2014-3804,CWASPCC,SPCC
+3400290219,02-2014-3802,CWASPCC,SPCC
+3600002707,02-2015-8007,SDWAPWS,"SDWA, Public Water System"
+3600003078,02-2015-8014,SDWAPWS,"SDWA, Public Water System"
+3600003080,02-2015-8015,SDWAPWS,"SDWA, Public Water System"
+3600005174,02-2015-8401,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3600013917,02-2015-8005,SDWAPWS,"SDWA, Public Water System"
+3600013919,02-2015-8012,SDWAPWS,"SDWA, Public Water System"
+3600013923,02-2015-8013,SDWAPWS,"SDWA, Public Water System"
+3600013932,02-2015-8006,SDWAPWS,"SDWA, Public Water System"
+3600015866,02-2015-8011,SDWAPWS,"SDWA, Public Water System"
+3600024729,02-2015-8008,SDWAPWS,"SDWA, Public Water System"
+3600024733,02-2015-8009,SDWAPWS,"SDWA, Public Water System"
+3600024930,02-2015-8010,SDWAPWS,"SDWA, Public Water System"
+3600028969,02-2015-8022,SDWAPWS,"SDWA, Public Water System"
+3600032865,02-2015-1206,CAARMP,Risk Management Program
+3600150275,02-2015-3114,CWAIR,NPDES - Section 308 Information Requests
+3600150275,02-2015-3114,CWAOUPD,NPDES - Other Unpermitted Discharges
+3600156421,02-2015-3115,CWAOUPD,NPDES - Other Unpermitted Discharges
+3600162855,02-2015-3357,CWAOUPD,NPDES - Other Unpermitted Discharges
+3600389692,02-2015-3358,CWASTMC,NPDES - Stormwater - Construction
+3600391624,02-2015-3802,CWASPCC,SPCC
+3600392160,02-2015-3803,CWASPCC,SPCC
+3600402767,02-2015-3108,CWAOUPD,NPDES - Other Unpermitted Discharges
+3600402767,02-2015-3108,CWASTMN,NPDES - Stormwater - Non-Construction
+3600403062,02-2015-3109,CWAOUPD,NPDES - Other Unpermitted Discharges
+3600403062,02-2015-3109,CWASTMN,NPDES - Stormwater - Non-Construction
+3600450934,HQ-2016-5003,TSCALBPR,TSCA Lead-Based Paint Requirements
+3600675013,02-2013-3802,CWAFRP,FRP
+3600681088,02-2016-0002,CERCLACR,Cost Recovery/Financial
+3600694104,02-2016-3101,CWAOUPD,NPDES - Other Unpermitted Discharges
+3600694104,02-2016-3101,CWASTMN,NPDES - Stormwater - Non-Construction
+3600700816,02-2016-0007,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61)
+3600700816,02-2016-0007,CAANSPS,New Source Performance Standards
+3600700816,02-2016-0007,CAAPSDPR,PSD Preconstruction Requirements
+3600700816,02-2016-0007,RCRAHWMT,Hazardous Waste Management - Subtitle C - T
+3600812855,02-2016-3112,CWAOUPD,NPDES - Other Unpermitted Discharges
+3600812855,02-2016-3112,CWASTMN,NPDES - Stormwater - Non-Construction
+3600813672,02-2016-3102,CWAOUPD,NPDES - Other Unpermitted Discharges
+3600964745,02-2017-3101,CWASTMC,NPDES - Stormwater - Construction
+3600964745,02-2017-3101,CWAVOACO,NPDES - Violation of Administrative Compliance Order
+3601090548,02-2017-8401,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3601090549,02-2017-8402,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3601090560,02-2017-8403,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3601090566,02-2017-8404,SDWAPWSCO,PWS Violation of Administrative Compliance Order
+3601119849,02-2017-8018,SDWAPWS,"SDWA, Public Water System"
+3601119851,02-2017-8017,SDWAPWS,"SDWA, Public Water System"
+3601184339,02-2017-8033,SDWAPWSEA,"PWS Emergency Actions-PWS, USDW"
+3601203787,02-2017-3355,CWASTMC,NPDES - Stormwater - Construction
+3601203794,02-2017-3352,CWASTMC,NPDES - Stormwater - Construction
+3601213467,02-2017-7502,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3601329543,02-2017-7104,RCRAHWMT,Hazardous Waste Management - Subtitle C - T
+3601329543,02-2017-7104,RCRASQG,Gen Hazardous Waste Management - Subtitle C - SQG
+3601329543,02-2017-7104,RCRASWMSC,Solid Waste Management - Subtitle C
+3601404074,02-2018-7101,RCRALQG,Gen Hazardous Waste Management - Subtitle C - LQG
+3602219817,02-2020-3102,CWAOUPD,NPDES - Other Unpermitted Discharges
+3602219817,02-2020-3102,CWASTMN,NPDES - Stormwater - Non-Construction
+3602297262,02-2020-3100,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3602426879,02-2021-3010,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3602427619,02-2021-3011,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3602427625,02-2021-3012,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3602427627,02-2021-3013,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3602427632,02-2021-3014,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3602750091,02-2021-0006,CAAEP,Emergency Powers
+3602792067,02-2021-1003,CAAEP,Emergency Powers
+3602792067,02-2021-1003,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61)
+3602792067,02-2021-1003,CAARMP,Risk Management Program
+3602792067,02-2021-1003,CWAOUPD,NPDES - Other Unpermitted Discharges
+3602825134,02-2021-3108,CWAOUPD,NPDES - Other Unpermitted Discharges
+3602838231,02-2021-0016,CAAEP,Emergency Powers
+3602838231,02-2021-0016,CAAIRM,"Information Requests, Monitoring, & Recordkeeping"
+3602838231,02-2021-0016,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61)
+3602838231,02-2021-0016,CAANSPS,New Source Performance Standards
+3602838231,02-2021-0016,CAAPSDPR,PSD Preconstruction Requirements
+3602838231,02-2021-0016,CAARMP,Risk Management Program
+3602838231,02-2021-0016,CERCLACR,Cost Recovery/Financial
+3602838231,02-2021-0016,CWAOUPD,NPDES - Other Unpermitted Discharges
+3602838231,02-2021-0016,RCRAHWMT,Hazardous Waste Management - Subtitle C - T
+3602843377,02-2021-3110,CWAOUPD,NPDES - Other Unpermitted Discharges
+3602861400,02-2021-3109,CWAIR,NPDES - Section 308 Information Requests
+3602861400,02-2021-3109,CWAOUPD,NPDES - Other Unpermitted Discharges
+3602861400,02-2021-3109,CWASTMC,NPDES - Stormwater - Construction
+3602861499,02-2021-3355,CWAOUPD,NPDES - Other Unpermitted Discharges
+3602861499,02-2021-3355,CWASTMN,NPDES - Stormwater - Non-Construction
+3602980352,02-2022-3102,CWAOUPD,NPDES - Other Unpermitted Discharges
+3602980352,02-2022-3102,CWASTMC,NPDES - Stormwater - Construction
+3603080429,02-2022-3104,CWAOUPD,NPDES - Other Unpermitted Discharges
+3603080429,02-2022-3104,CWASTMC,NPDES - Stormwater - Construction
+3603267673,02-2022-4401,EPCRATRI,Toxics Chemical Release Inventory (TRI)
+3603313738,02-2022-3050,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3603313751,02-2022-3046,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3603314760,02-2022-3047,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3603317870,02-2022-3045,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3603317875,02-2022-3042,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3603327787,02-2022-3049,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3603327831,02-2022-3044,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3603333658,02-2022-7915,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603333685,02-2022-7917,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603335237,02-2022-3048,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3603351947,02-2022-7918,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603352234,02-2022-7919,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603364505,02-2022-7920,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603448009,02-2023-1003,CAARMP,Risk Management Program
+3603467818,02-2023-3301,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3603467820,02-2023-3004,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3603468048,02-2023-7901,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603468055,02-2023-7902,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603468068,02-2023-7905,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603470169,02-2023-7906,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603473189,02-2023-3101,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3603510180,02-2023-7907,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603510182,02-2023-7908,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603516654,02-2023-3106,CWAOUPD,NPDES - Other Unpermitted Discharges
+3603516654,02-2023-3106,CWASTMN,NPDES - Stormwater - Non-Construction
+3603527697,02-2023-7909,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603527905,02-2023-7910,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603613074,02-2023-7911,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603613077,02-2023-7912,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603693823,02-2023-3104,CWAOUPD,NPDES - Other Unpermitted Discharges
+3603693915,02-2023-1007,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61)
+3603693915,02-2023-1007,CAANSPS,New Source Performance Standards
+3603706569,02-2023-3113,CWAOUPD,NPDES - Other Unpermitted Discharges
+3603714746,02-2023-7913,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603714777,02-2023-7914,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603714793,02-2023-7915,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603715178,02-2023-7503,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603718700,02-2023-7916,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603724001,02-2023-3111,CWAOTHR,"NPDES - Base Program (Limits, Reporting, Schedule)"
+3603736484,02-2023-7917,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603773404,02-2024-7901,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3603935822,02-2024-7301,CERCLACR,Cost Recovery/Financial
+3603935822,02-2024-7301,CERCLARSA,Response Action by PRP
+3603935822,02-2024-7301,RCRACA,Corrective Action
+3604080409,02-2024-1006,CAAPAR,Prevention of Accidental Release
+3604243164,02-2025-8013,SDWAPWS,"SDWA, Public Water System"
+3604358402,02-2025-7909,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3604365120,02-2025-8056,SDWAPWS,"SDWA, Public Water System"
+3604388993,02-2025-8058,SDWAPWS,"SDWA, Public Water System"
+3604499317,02-2025-7106,RCRASQG,Gen Hazardous Waste Management - Subtitle C - SQG
+3604558341,HQ-2025-0006,AIMHFC,Hydrofluorocarbons
+3604559619,02-2025-3106,CWAOUPD,NPDES - Other Unpermitted Discharges
+3604559619,02-2025-3106,CWASTMN,NPDES - Stormwater - Non-Construction
+3604841057,02-2026-7904,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3604843982,02-2026-8051,SDWAPWS,"SDWA, Public Water System"
+3604847471,02-2026-7206,RCRASQG,Gen Hazardous Waste Management - Subtitle C - SQG
+3604945259,02-2026-7500,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3604989954,02-2026-8088,SDWAPWS,"SDWA, Public Water System"
+3605008730,02-2026-1007,CAAIRM,"Information Requests, Monitoring, & Recordkeeping"
+3605008730,02-2026-1007,CAANSPS,New Source Performance Standards
+3605008730,02-2026-1007,CAASPP,State Permit Programs
+3605044387,02-2026-5064,FIFRAU,Unregistered
+3605116160,02-2026-8302,SDWAPWS,"SDWA, Public Water System"
+3605116220,02-2026-8303,SDWAPWS,"SDWA, Public Water System"
+3605116231,02-2026-8306,SDWAPWS,"SDWA, Public Water System"
+3605116814,02-2026-7907,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3605223695,02-2026-7908,RCRAUSTSI,Underground Storage Tanks - Subtitle I
+3605229020,02-2026-7909,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3605230044,02-2026-7910,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3605233864,02-2026-8307,SDWAPWS,"SDWA, Public Water System"
+3605233948,02-2026-8340,SDWAPWS,"SDWA, Public Water System"
+3605233963,02-2026-8341,SDWAPWS,"SDWA, Public Water System"
+3605233968,02-2026-8312,SDWAPWS,"SDWA, Public Water System"
+3605233992,02-2026-8313,SDWAPWS,"SDWA, Public Water System"
+3605234001,02-2026-8314,SDWAPWS,"SDWA, Public Water System"
+3605234011,02-2026-8337,SDWAPWS,"SDWA, Public Water System"
+3605234022,02-2026-8347,SDWAPWS,"SDWA, Public Water System"
+3605234030,02-2026-8349,SDWAPWS,"SDWA, Public Water System"
+3605234041,02-2026-8353,SDWAPWS,"SDWA, Public Water System"
+3605234049,02-2026-8343,SDWAPWS,"SDWA, Public Water System"
+3605234050,02-2026-8344,SDWAPWS,"SDWA, Public Water System"
+3605234054,02-2026-8345,SDWAPWS,"SDWA, Public Water System"
+3605234070,02-2026-8336,SDWAPWS,"SDWA, Public Water System"
+3605234071,02-2026-8335,SDWAPWS,"SDWA, Public Water System"
+3605234133,02-2026-8325,SDWAPWS,"SDWA, Public Water System"
+3605234137,02-2026-8333,SDWAPWS,"SDWA, Public Water System"
+3605234290,02-2026-8327,SDWAPWS,"SDWA, Public Water System"
+3605234292,02-2026-8318,SDWAPWS,"SDWA, Public Water System"
+3605234306,02-2026-8319,SDWAPWS,"SDWA, Public Water System"
+3605234308,02-2026-8334,SDWAPWS,"SDWA, Public Water System"
+3605234740,02-2026-8320,SDWAPWS,"SDWA, Public Water System"
+3605234742,02-2026-8352,SDWAPWS,"SDWA, Public Water System"
+3605238125,02-2026-1224,CAAMS,Mobile Sources
+3605241725,HQ-2026-0054,CAAMS,Mobile Sources
+3605241727,HQ-2026-0055,CAAMS,Mobile Sources
+3605270222,02-2027-7901,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3605270257,02-2027-8301,SDWAPWS,"SDWA, Public Water System"
+3605283757,02-2027-7903,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3605284063,02-2027-7904,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3605286689,02-2027-7905,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3605305858,02-2027-7906,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3605309568,02-2027-1215,CAAMS,Mobile Sources
+3605309892,02-2027-7907,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum
+3605315878,02-2027-8300,SDWAPWS,"SDWA, Public Water System"
+3605316512,02-2027-1217,CAAMS,Mobile Sources
+3605320929,02-2027-5005,FIFRAU,Unregistered
+3605320929,02-2027-5005,RECORDKP,Recordkeeping
+3605324880,02-2027-7908,RCRASIRP,Underground Storage Tanks - Subtitle I - Regulatory Petroleum

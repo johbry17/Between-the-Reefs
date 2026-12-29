@@ -1,0 +1,108 @@
+NPDES_ID,n_actions,n_epa,n_state,action_types,latest_action
+VI0000019,25,20,5,Agency Enforcement Review; Letter of Violation/ Warning Letter; Notice of Noncompliance Issued; Oral Notification of Violation; Phone Call/ EMAIL,11/14/2012
+VI0000027,33,33,0,Agency Enforcement Review; Letter of Violation/ Warning Letter,12/23/1985
+VI0000051,39,22,17,Agency Enforcement Review; Letter of Violation/ Warning Letter; Notice of Noncompliance Issued; Notice of Violation; Oral Notification of Violation,11/30/1980
+VI0000060,32,21,11,Agency Enforcement Review; Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued; Notice of Violation,12/12/2011
+VI0000215,4,0,4,Letter of Violation/ Warning Letter; Letter to Regulated Entity,03/21/2017
+VI0001215,3,0,3,Letter of Violation/ Warning Letter; Letter to Regulated Entity,05/22/2017
+VI0002003,104,0,104,Information Request Letter; Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued; Notice of Violation,12/28/2012
+VI0003042,3,0,3,Notice of Noncompliance Issued; Oral Notification of Violation,11/24/2014
+VI0020010,17,8,9,Letter of Violation/ Warning Letter; Letter to Regulated Entity,10/26/1993
+VI0020036,86,52,34,Agency Enforcement Review; Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued; Notice of Violation; Oral Notification of Violation; Other Response - Notice to State/Tribe; Phone Call/ EMAIL,12/05/1996
+VI0020044,146,54,92,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued; Notice of Violation; Other Response - Notice to State/Tribe,12/28/2012
+VI0020052,83,63,20,Agency Enforcement Review; Letter of Violation/ Warning Letter; Notice of Noncompliance Issued; Notice of Violation; Oral Notification of Violation,12/31/1979
+VI0020125,23,23,0,Letter of Violation/ Warning Letter; Other Response - Notice to State/Tribe,11/13/1999
+VI0020133,46,24,22,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued; Notice of Violation,12/28/2013
+VI0039811,54,29,25,Agency Enforcement Review; Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued; Notice of Violation,12/13/2017
+VI0039829,108,92,16,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued; Notice of Violation,12/21/1993
+VI0039837,37,27,10,Agency Enforcement Review; Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Violation,12/15/1993
+VI0039853,47,40,7,Letter of Violation/ Warning Letter; Letter to Regulated Entity,12/15/1998
+VI0039870,13,6,7,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued,12/17/2015
+VI0039900,35,22,13,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued; Notice of Violation,10/15/1998
+VI0039934,31,24,7,Letter of Violation/ Warning Letter; Letter to Regulated Entity,11/19/2015
+VI0039977,50,32,18,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued; Notice of Violation,11/13/1999
+VI0039993,127,126,1,Letter of Violation/ Warning Letter; Letter to Regulated Entity,12/15/1998
+VI0040029,28,18,10,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued,11/19/2015
+VI0040134,23,16,7,Letter of Violation/ Warning Letter; Letter to Regulated Entity,10/16/1990
+VI0040151,8,0,8,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued; Notice of Violation,03/22/2013
+VI0040193,13,10,3,Letter of Violation/ Warning Letter; Letter to Regulated Entity,11/05/1997
+VI0040207,61,58,3,Letter of Violation/ Warning Letter; Letter to Regulated Entity,11/15/1992
+VI0040215,93,90,3,Letter of Violation/ Warning Letter; Letter to Regulated Entity,12/14/1996
+VI0040231,81,66,15,Letter of Violation/ Warning Letter; Notice of Noncompliance Issued; Notice of Violation; Oral Notification of Violation,12/05/2013
+VI0040240,33,22,11,Letter of Violation/ Warning Letter; Notice of Noncompliance Issued; Notice of Violation; Oral Notification of Violation,12/15/1993
+VI0040266,79,30,49,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued; Notice of Violation,12/16/2016
+VI0040282,134,134,0,Letter of Violation/ Warning Letter,12/14/1996
+VI0040291,11,0,11,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued,08/12/2014
+VI0040312,40,36,4,Letter of Violation/ Warning Letter; Letter to Regulated Entity,12/14/1996
+VI0040321,71,64,7,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Violation,12/14/1996
+VI0040347,8,8,0,Letter of Violation/ Warning Letter,09/15/1993
+VI0040398,38,30,8,Letter of Violation/ Warning Letter; Letter to Regulated Entity,12/05/1995
+VI0040401,36,28,8,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Violation,12/15/1998
+VI0040444,153,148,5,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Oral Notification of Violation,12/15/1998
+VI0040461,38,38,0,Letter of Violation/ Warning Letter,11/23/1993
+VI0040479,18,10,8,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued; Notice of Violation,07/12/1993
+VI0040495,80,72,8,Letter of Violation/ Warning Letter; Letter to Regulated Entity,12/14/1996
+VI0040517,40,38,2,Letter of Violation/ Warning Letter; Letter to Regulated Entity,12/05/1995
+VI0040525,35,34,1,Letter of Violation/ Warning Letter; Letter to Regulated Entity,12/05/1996
+VI0040576,8,8,0,Letter of Violation/ Warning Letter,12/14/1996
+VI0040584,18,14,4,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Violation,12/05/1995
+VI0040606,7,0,7,Letter of Violation/ Warning Letter; Letter to Regulated Entity,02/01/2016
+VI0040614,12,8,4,Letter of Violation/ Warning Letter; Letter to Regulated Entity,08/15/1996
+VI0040622,21,12,9,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued; Notice of Violation,09/15/1997
+VI0040649,60,60,0,Letter of Violation/ Warning Letter,12/15/1998
+VI0040673,14,14,0,Letter of Violation/ Warning Letter,11/13/1999
+VI0040703,6,6,0,Letter of Violation/ Warning Letter,11/13/1999
+VI0040720,70,70,0,Letter of Violation/ Warning Letter,12/15/1998
+VI0040738,10,0,10,Letter of Violation/ Warning Letter; Letter to Regulated Entity,08/12/2014
+VI0040746,7,0,7,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Violation,01/30/2015
+VI0040762,8,0,8,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Violation; Oral Notification of Violation,07/17/2013
+VI0040771,18,18,0,Letter of Violation/ Warning Letter,10/05/2000
+VI0040801,5,0,5,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Oral Notification of Violation,09/08/2014
+VI0040835,82,0,82,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued; Notice of Violation; Oral Notification of Violation,12/23/2014
+VI0040878,19,14,5,Letter of Violation/ Warning Letter; Notice of Noncompliance Issued; Phone Call/ EMAIL,11/10/2014
+VI0040886,9,6,3,Letter of Violation/ Warning Letter; Notice of Noncompliance Issued; Oral Notification of Violation,10/21/2015
+VI0040894,8,8,0,Letter of Violation/ Warning Letter,08/15/2000
+VI0040908,8,8,0,Letter of Violation/ Warning Letter,08/15/2000
+VI0040916,8,6,2,Letter of Violation/ Warning Letter; Notice of Noncompliance Issued,10/21/2015
+VI0040924,4,4,0,Letter of Violation/ Warning Letter,06/15/1997
+VI0050024,5,0,5,Notice of Noncompliance Issued; Oral Notification of Violation,10/24/2013
+VI0050032,2,0,2,Notice of Noncompliance Issued,09/15/2015
+VI0050199,6,0,6,Notice of Violation; Oral Notification of Violation,09/02/2014
+VI0050202,4,0,4,Notice of Noncompliance Issued; Oral Notification of Violation,09/03/2015
+VI0050229,7,0,7,Notice of Noncompliance Issued; Oral Notification of Violation,11/17/2014
+VI0050237,2,0,2,Notice of Violation,03/20/2015
+VI0050245,3,0,3,Notice of Noncompliance Issued; Oral Notification of Violation,07/07/2015
+VI0050288,4,0,4,Letter of Violation/ Warning Letter; Notice of Noncompliance Issued,08/26/2014
+VI0050326,4,0,4,Notice of Noncompliance Issued; Oral Notification of Violation; Phone Call/ EMAIL,11/05/2014
+VI0050334,8,0,8,Agency Enforcement Review; Notice of Noncompliance Issued; Notice of Violation; Oral Notification of Violation,03/23/2015
+VI0080004,1,0,1,Letter to Regulated Entity,NA
+VI0080012,16,0,16,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued; Notice of Violation,08/22/2013
+VI0080047,8,0,8,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued; Notice of Violation,05/01/2013
+VI0080055,9,0,9,Letter of Violation/ Warning Letter; Letter to Regulated Entity; Notice of Noncompliance Issued,11/22/2010
+VI0080071,1,0,1,Letter to Regulated Entity,02/02/2017
+VI0080080,6,0,6,Letter of Violation/ Warning Letter; Letter to Regulated Entity,09/27/2013
+VI0080098,2,0,2,Letter of Violation/ Warning Letter,02/02/2017
+VIGSA0013,1,0,1,Under Review,02/14/2011
+VIGSA0027,1,0,1,Oral Notification of Violation,11/09/2010
+VIGSA0030,3,0,3,Letter to Regulated Entity; Notice of Violation,05/11/2012
+VIGSA0035,2,0,2,Notice of Violation,03/16/2016
+VIGSA0042,3,0,3,Letter to Regulated Entity; Notice of Violation,02/13/2012
+VIGSA0044,5,0,5,Letter to Regulated Entity; Notice of Noncompliance Issued; Notice of Violation,07/25/2012
+VIGSA0050,3,0,3,Letter to Regulated Entity; Notice of Noncompliance Issued,08/02/2013
+VIGSA0059,2,0,2,Oral Notification of Violation,07/12/2011
+VIGSA0063,2,0,2,Oral Notification of Violation,12/06/2013
+VIGSA0083,2,0,2,Oral Notification of Violation,10/02/2015
+VIGSA0088,3,0,3,Letter of Violation/ Warning Letter; Letter to Regulated Entity,06/11/2014
+VIGSA0090,3,0,3,Letter of Violation/ Warning Letter; Letter to Regulated Entity,11/21/2014
+VIGSA0093,2,0,2,Oral Notification of Violation,10/24/2014
+VIGSA0094,3,0,3,Letter of Violation/ Warning Letter; Letter to Regulated Entity,11/23/2015
+VIGSA0100,1,0,1,Letter to Regulated Entity,10/31/2016
+VIGSA0107,1,0,1,Oral Notification of Violation,07/22/2014
+VIGSA0115,2,0,2,Oral Notification of Violation,12/12/2014
+VIGSA0122,2,0,2,Letter of Violation/ Warning Letter,02/22/2019
+VIGSA0133,2,0,2,Oral Notification of Violation; Phone Call/ EMAIL,10/02/2015
+VIGSA0135,2,0,2,Oral Notification of Violation; Phone Call/ EMAIL,10/14/2015
+VIGWA0003,1,0,1,Oral Notification of Violation,03/11/2014
+VIR050001,2,0,2,Oral Notification of Violation,04/13/2016
+VIU000018,2,0,2,Letter of Violation/ Warning Letter,03/21/2018
+VIU000028,2,0,2,Letter of Violation/ Warning Letter,10/16/2018

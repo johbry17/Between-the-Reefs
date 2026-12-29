@@ -1,0 +1,5 @@
+program,source,metric,n_records,n_facilities
+CWA (NPDES),NPDES bulk,Formal actions,251,97
+CWA (NPDES),NPDES bulk,Informal actions,2809,107
+CAA,ICIS-AIR bulk,Formal actions with penalty,17,12
+FE&C (all programs),ICIS-FE&C bulk,Enforcement activities,872,389

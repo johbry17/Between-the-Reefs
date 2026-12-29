@@ -1,0 +1,194 @@
+PGM_SYS_ID,PROGRAM_CODE,PROGRAM_DESC,AIR_OPERATING_STATUS_CODE,AIR_OPERATING_STATUS_DESC,BEGIN_DATE,UPDATED_DATE
+VI0000007800100029,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100029,CAANSPS,New Source Performance Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100029,CAAMACT,MACT Standards (40 CFR Part 63),OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100040,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800300002,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800300002,CAACFC,Stratospheric Ozone Protection,CLS,Permanently Closed,10/19/2014,10/14/2015
+VI0000007800300002,CAANSR,New Source Review Permit Requirements,CLS,Permanently Closed,10/19/2014,10/14/2015
+VI0000007800500033,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500033,CAANSPS,New Source Performance Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500033,CAAMACT,MACT Standards (40 CFR Part 63),OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500033,CAATVP,Title V Permits,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100043,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100043,CAANSPS,New Source Performance Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100043,CAAMACT,MACT Standards (40 CFR Part 63),OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100043,CAATVP,Title V Permits,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500057,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,TMP,Temporarily Closed,09/05/2023,09/05/2023
+VI0000007800500057,CAAPSD,Prevention of Significant Deterioration of Air Quality,TMP,Temporarily Closed,09/05/2023,09/05/2023
+VI0000007800500057,CAANSPS,New Source Performance Standards,TMP,Temporarily Closed,09/05/2023,09/05/2023
+VI0000007800500057,CAATVP,Title V Permits,TMP,Temporarily Closed,09/05/2023,09/05/2023
+VI0000007800500005,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500005,CAAPSD,Prevention of Significant Deterioration of Air Quality,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100001,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100001,CAAPSD,Prevention of Significant Deterioration of Air Quality,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100001,CAANSR,New Source Review Permit Requirements,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100001,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61),CLS,Permanently Closed,10/19/2014,10/19/2014
+VI0000007800100001,CAANSPS,New Source Performance Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100001,CAATVP,Title V Permits,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500001,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500001,CAAPSD,Prevention of Significant Deterioration of Air Quality,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500001,CAANSR,New Source Review Permit Requirements,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500001,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61),CLS,Permanently Closed,10/19/2014,10/19/2014
+VI0000007800500001,CAANSPS,New Source Performance Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500001,CAATVP,Title V Permits,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100002,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100002,CAAPSD,Prevention of Significant Deterioration of Air Quality,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100002,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61),OPR,Operating,10/19/2014,02/11/2016
+VI0000007800100002,CAANSPS,New Source Performance Standards,OPR,Operating,10/19/2014,02/11/2016
+VI0000007800100002,CAAMACT,MACT Standards (40 CFR Part 63),OPR,Operating,10/19/2014,02/02/2021
+VI0000007800100002,CAATVP,Title V Permits,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100101,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100101,CAACFC,Stratospheric Ozone Protection,CLS,Permanently Closed,10/19/2014,10/14/2015
+VI0000007800300003,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,02/02/2016,02/02/2016
+VI0000007800300003,CAANSR,New Source Review Permit Requirements,CLS,Permanently Closed,02/02/2016,02/02/2016
+VI0000007800300003,CAANSPS,New Source Performance Standards,CLS,Permanently Closed,02/02/2016,02/02/2016
+VI0000007800300003,CAATVP,Title V Permits,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800300003,CAAMACT,MACT Standards (40 CFR Part 63),OPR,Operating,06/17/2015,06/17/2015
+VI0000007800500102,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500102,CAACFC,Stratospheric Ozone Protection,CLS,Permanently Closed,10/19/2014,10/14/2015
+VI0000007800100102,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100102,CAACFC,Stratospheric Ozone Protection,CLS,Permanently Closed,10/19/2014,10/14/2015
+VI0000007800100099,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100099,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100099,CAANSPS,New Source Performance Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100004,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100004,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100004,CAANSR,New Source Review Permit Requirements,CLS,Permanently Closed,10/19/2014,10/19/2014
+VI0000007800100042,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,TMP,Temporarily Closed,10/19/2014,10/19/2014
+VI0000007800100042,CAAPSD,Prevention of Significant Deterioration of Air Quality,TMP,Temporarily Closed,10/19/2014,10/19/2014
+VI0000007800100042,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61),OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100042,CAANSPS,New Source Performance Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100042,CAAMACT,MACT Standards (40 CFR Part 63),OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100042,CAATVP,Title V Permits,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500030,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,CLS,Permanently Closed,10/19/2014,10/19/2014
+VI0000007800500030,CAANSR,New Source Review Permit Requirements,PLN,Planned Facility,10/19/2014,10/19/2014
+VI0000007800100072,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500084,CAAMACT,MACT Standards (40 CFR Part 63),OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100054,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500059,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,TMP,Temporarily Closed,10/19/2014,10/19/2014
+VI0000007800500068,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100067,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100068,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100069,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100070,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500053,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500054,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500055,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100044,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500049,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100003,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,TMP,Temporarily Closed,10/19/2014,10/19/2014
+VI0000007800500075,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800300017,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500061,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100082,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100085,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500064,CAACFC,Stratospheric Ozone Protection,TMP,Temporarily Closed,10/19/2014,10/19/2014
+VI0000007800500069,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500071,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500072,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800300005,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800300006,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800300007,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500014,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500014,CAANSR,New Source Review Permit Requirements,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500035,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500041,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500041,CAAMACT,MACT Standards (40 CFR Part 63),OPR,Operating,07/16/2025,07/28/2025
+VI0000007800500041,CAANSPS,New Source Performance Standards,OPR,Operating,10/19/2014,07/28/2025
+VI0000007800500041,CAAGACTM,40 CFR Part 63 Area Sources,OPR,Operating,10/12/2022,07/28/2025
+VI0000007800500045,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500046,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,TMP,Temporarily Closed,10/19/2014,10/19/2014
+VI0000007800100052,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500050,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100061,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100063,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500051,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500051,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500051,CAATVP,Title V Permits,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100064,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100066,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500056,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800300014,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100073,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100076,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800300015,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500076,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500076,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500078,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500081,CAAMACT,MACT Standards (40 CFR Part 63),OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500082,CAAMACT,MACT Standards (40 CFR Part 63),OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500002,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500002,CAANSPS,New Source Performance Standards,CLS,Permanently Closed,10/19/2014,10/19/2014
+VI0000007800500010,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100046,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100050,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100037,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500077,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100005,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100005,CAANSR,New Source Review Permit Requirements,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100005,CAANSPS,New Source Performance Standards,CLS,Permanently Closed,10/19/2014,10/19/2014
+VI0000007800100048,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100051,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100056,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100075,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100078,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500058,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100083,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100083,CAANSPS,New Source Performance Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100086,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500073,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100057,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500080,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100089,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500086,CAAMACT,MACT Standards (40 CFR Part 63),OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500087,CAANESH,National Emission Standards for Hazardous Air Pollutants (40 CFR Part 61),CNS,Under Construction,10/19/2014,10/19/2014
+VI0000007800500100,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500100,CAACFC,Stratospheric Ozone Protection,CLS,Permanently Closed,10/19/2014,10/14/2015
+VI0000007800500101,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500101,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500060,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500085,CAAMACT,MACT Standards (40 CFR Part 63),OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100059,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800300008,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800300008,CAAPSD,Prevention of Significant Deterioration of Air Quality,PLN,Planned Facility,10/19/2014,10/19/2014
+VI0000007800100055,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500052,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500074,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500066,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500066,CAANSR,New Source Review Permit Requirements,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100079,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100081,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500062,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500070,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500079,CAACFC,Stratospheric Ozone Protection,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800300016,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800300018,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800500083,CAAMACT,MACT Standards (40 CFR Part 63),OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100045,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100047,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100058,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100100,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100100,CAACFC,Stratospheric Ozone Protection,CLS,Permanently Closed,10/19/2014,10/14/2015
+VI0000007800100038,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100038,CAANSPS,New Source Performance Standards,OPR,Operating,10/19/2014,10/19/2014
+VI0000007800100038,CAATVP,Title V Permits,CLS,Permanently Closed,10/19/2014,10/19/2014
+VI0007800100010,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,02/26/2015,10/14/2015
+VI0007800100010,CAANSPSM,New Source Performance Standards (Non-Major),OPR,Operating,02/26/2015,02/26/2015
+VI0007800500103,CAANSPSM,New Source Performance Standards (Non-Major),OPR,Operating,10/19/2015,10/19/2015
+VI0007800500104,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,CLS,Permanently Closed,10/19/2015,10/19/2015
+VI0007800500105,CAANSPSM,New Source Performance Standards (Non-Major),OPR,Operating,10/19/2015,10/19/2015
+VI0007800500105,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/19/2015,10/19/2015
+VI0007800500105,CAATVP,Title V Permits,OPR,Operating,06/14/2016,06/14/2016
+VI0007800100103,CAANSPSM,New Source Performance Standards (Non-Major),CLS,Permanently Closed,10/19/2015,10/19/2015
+VI00000078001001,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,01/25/2016,01/25/2016
+VI0007800100106,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,01/25/2016,01/25/2016
+VI0007800500106,CAANSPSM,New Source Performance Standards (Non-Major),OPR,Operating,01/25/2016,01/25/2016
+VI0007800500106,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,01/25/2016,01/25/2016
+VI0007800100107,CAANSPSM,New Source Performance Standards (Non-Major),OPR,Operating,01/25/2016,01/25/2016
+VI0007800100108,CAANSPS,New Source Performance Standards,OPR,Operating,06/17/2021,06/17/2021
+VI0007800500108,CAASIP,State Implementation Plan for National Primary and Secondary Ambient Air Quality Standards,OPR,Operating,10/12/2022,10/12/2022
+VI0007800500108,CAAGACTM,40 CFR Part 63 Area Sources,OPR,Operating,10/12/2022,10/12/2022
+VI0007800500109,CAANSPS,New Source Performance Standards,OPR,Operating,06/22/2023,06/22/2023
+VI0007800500110,CAANSPS,New Source Performance Standards,OPR,Operating,06/26/2023,06/26/2023
+VI0007800500111,CAANSPS,New Source Performance Standards,OPR,Operating,06/28/2023,06/28/2023

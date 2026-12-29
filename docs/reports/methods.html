@@ -429,12 +429,17 @@ ul.task-list li input[type="checkbox"] {
 <td>Produce light and dark chart exports to <code>figures/</code></td>
 </tr>
 <tr class="odd">
+<td><code>R/09_analyze_enforcement.R</code></td>
+<td>Analyze ICIS bulk extracts; produce enforcement summary tables</td>
+</tr>
+<tr class="even">
 <td><code>quarto render</code></td>
 <td>Render the four-page website to <code>docs/</code></td>
 </tr>
 </tbody>
 </table>
 <p>Validation and investigation scripts (<code>05_data_quality.R</code>, <code>06_validate_compliance.R</code>, <code>06b_validate_deeper.R</code>, <code>06c_nncr_probe.R</code>, <code>07_validation_report.R</code>) are not part of the production pipeline but document the analytical process. Exploratory scripts prefixed <code>00_</code> are early-stage reconnaissance and are not part of either pipeline.</p>
+<p><strong>Bulk extraction scripts</strong> (<code>archive/scripts/extract_usvi_bulk.R</code>, <code>fix_fec_part2.R</code>, <code>fix_npdes_extraction.R</code>) require the original national EPA ZIP archives in <code>data/raw/echo_bulk/</code>. Those archives are temporary source material and are not retained in the repository; the compact USVI extracts in <code>data/raw/bulk_extracts/</code> are retained and are sufficient for the ordinary pipeline. See <code>data/raw/bulk_extracts/README.md</code> for provenance documentation.</p>
 <hr>
 </section>
 <section id="data-retrieval" class="level2">
@@ -545,15 +550,16 @@ ul.task-list li input[type="checkbox"] {
 <li><p><strong>SDWA systems cannot be spatially placed.</strong> 866 water systems (53% of unique regulated entities) lack geographic coordinates in ECHO. Any spatial analysis covers only the facility types with coordinates (CAA, CWA, RCRA). Claims about geographic distribution of environmental burden should not be extended to water system violations.</p></li>
 <li><p><strong>LCR violation sub-types are unknown.</strong> ECHO records which regulatory rule is violated but not which specific requirement within the Lead and Copper Rule was not met. Monitoring failures, treatment technique violations, and action-level exceedances are indistinguishable in the available data.</p></li>
 <li><p><strong>CWA violation rates are dominated by reporting failures.</strong> For NPDES individual permits, 13 of 21 significant noncompliance records are DMR non-receipt violations. High aggregate violation rates primarily reflect monitoring-and-reporting failures, not documented discharge events.</p></li>
-<li><p><strong>CAA evaluation gap.</strong> 108 of 126 CAA facilities have no evaluation record. “No Violation Identified” in this context means no evaluation on file, not a confirmed clean inspection.</p></li>
+<li><p><strong>CAA evaluation gap — corrected.</strong> ECHO’s <code>AIREvalCnt</code> counts Formal Compliance Evaluations (FCEs) only. ICIS-AIR bulk data shows 84 of 126 USVI facilities (67%) have been evaluated in some capacity (FCE or PCE); 42 of 126 have no evaluation record at all. The previously-reported “108 unevaluated” reflected the FCE-only count from ECHO.</p></li>
 <li><p><strong>Census data are 5–7 years old.</strong> Income and poverty data reference 2019; population and race data reference April 2020. Demographic conditions may have changed since the hurricane recovery period.</p></li>
-<li><p><strong>Enforcement case data unavailable.</strong> ECHO enforcement case APIs returned HTTP 500 during retrieval. Penalty dollar amounts for CWA and RCRA cases cannot be verified from case-level data.</p></li>
+<li><p><strong>CWA informal enforcement is not zero.</strong> ECHO’s <code>CWPInformalEnfActCount</code> returns 0 for all facility search records — a known field-level artifact. The ICIS-NPDES bulk database documents 2,809 informal enforcement records for 107 unique USVI facilities. Dollar penalty amounts for CWA enforcement are available from the ICIS-FE&amp;C bulk database (see <code>data/raw/bulk_extracts/</code>).</p></li>
 <li><p><strong>26 coastal facilities unmatched.</strong> Multi-program facilities including Governor Juan F. Luis Hospital (CAA + RCRA + SDWA) are not assigned to census tracts due to shoreline coordinate placement. Their compliance status is included in program-level analyses but not in spatial analyses.</p></li>
 </ol>
 </section>
 <section id="reproducibility" class="level3">
 <h3 class="anchored" data-anchor-id="reproducibility">Reproducibility</h3>
 <p>All raw data files are retained in <code>data/raw/</code>. Processed data files, validation tables, and figures are reproducible by running the pipeline in the documented order. ECHO and Census API calls require an internet connection; Census calls additionally require a Census API key stored in <code>~/.Renviron</code> as <code>CENSUS_API_KEY</code>. Retrieved data may differ from those analyzed here if retrieved after November 2026 due to ECHO database updates.</p>
+<p><strong>Bulk enforcement data</strong> (<code>data/raw/bulk_extracts/</code>) are retained in the repository. These compact USVI-only extracts are sufficient for <code>R/09_analyze_enforcement.R</code> and the enforcement sections of this publication; the original national EPA archives are not required. If re-extraction from national archives is needed, see <code>archive/scripts/</code> and <code>data/raw/bulk_extracts/README.md</code>.</p>
 <p>See the <a href="https://github.com/johbry17/Between-the-Reefs">README</a> for step-by-step execution instructions.</p>
 
 
