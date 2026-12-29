@@ -17,6 +17,14 @@ library(knitr)
 library(kableExtra)
 library(leaflet)
 
+# Load environment variables with CARTO API key
+env_file <- "../.env"
+if (file.exists(env_file)) { readRenviron(env_file) }
+carto_key <- Sys.getenv("CARTO_API_KEY")
+if (!nzchar(carto_key)) {
+  stop("CARTO_API_KEY not found in ../.env")
+}
+
 # Load all data needed for this page
 sdwa_by_type <- read_csv("../data/processed/validation_sdwa_by_type.csv",    show_col_types = FALSE)
 cwa_by_type  <- read_csv("../data/processed/validation_cwa_by_type.csv",      show_col_types = FALSE)
@@ -545,7 +553,16 @@ fac_map_data <- master |>
   filter(lat >= 17.5, lat <= 18.6, lon >= -65.3, lon <= -64.3)  # USVI bbox guard
 
 leaflet(fac_map_data) |>
-  addProviderTiles(providers$CartoDB.Positron) |>
+  addTiles(
+    urlTemplate = paste0(
+      "https://basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}.png",
+      "?key=", carto_key
+    ),
+    attribution = paste(
+      '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+      '&copy; <a href="https://carto.com/attributions">CARTO</a>'
+    )
+  ) |>
   addCircleMarkers(
     lat    = ~lat,
     lng    = ~lon,
