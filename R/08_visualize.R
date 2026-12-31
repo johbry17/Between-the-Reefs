@@ -60,8 +60,8 @@ pal_light <- list(
 
 pal_dark <- list(
   series1   = "#5bbcc9",   # sea-glass teal
-  series2   = "#d4845e",   # warm coral
-  series3   = "#7ab8c8",   # lighter teal
+  series2   = "#7ab8c8",   # lighter teal
+  series3   = "#d4845e",   # warm coral
   accent    = "#d4845e",
   muted     = "#7a7068",
   reference = "#5a5248",
