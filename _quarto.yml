@@ -12,9 +12,16 @@ project:
 
 website:
   title: "Between The Reefs"
-  description: "Environmental regulation and compliance in the U.S. Virgin Islands — a field note using EPA ECHO data"
+  description: "A 44-year investigation of federal environmental enforcement in the U.S. Virgin Islands, revealing the scale of infrastructure and compliance challenges."
   site-url: "https://johbry17.github.io/Between-The-Reefs/"
-  open-graph: true
+  favicon: reports/images/favicon.ico
+  open-graph:
+    image: "/reports/images/between-the-reefs-open-graph.png"
+    image-alt: "Between the Reefs: An investigation of 44 years of federal environmental enforcement in the U.S. Virgin Islands."
+  twitter-card:
+    image: "/reports/images/between-the-reefs-open-graph.png"
+    image-alt: "Between the Reefs: An investigation of 44 years of federal environmental enforcement in the U.S. Virgin Islands."
+    card-style: summary_large_image
   back-to-top-navigation: true
   navbar:
     left:
@@ -30,14 +37,14 @@ website:
       - icon: github
         href: https://github.com/johbry17/Between-The-Reefs
   page-footer:
-    # left: "Data sources: EPA ECHO, Census"
+    left: "Data sources: EPA ECHO, ICIS, SDWIS, U.S. Census Bureau"
     center: "© <span id='copyright-year'>2026</span> Bryan C. Johns"
     right:
-      - text: Portfolio
+      - text: "{{< fa laptop-code >}} Portfolio"
         href: https://informedwanderer.com
-      - text: LinkedIn
+      - text: "{{< fa brands linkedin >}} LinkedIn"
         href: https://www.linkedin.com/in/b-johns/
-      - text: GitHub
+      - text: "{{< fa brands github >}} GitHub"
         href: https://github.com/johbry17
 
 format:

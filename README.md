@@ -1,9 +1,24 @@
 # Between the Reefs
-## A 44-year record of environmental enforcement in the U.S. Virgin Islands
 
-An investigation of federal environmental regulation in the U.S. Virgin Islands, combining ECHO point-in-time compliance data with historical ICIS enforcement records across four major programs.
+*Forty-four years of federal environmental enforcement. $1.6 billion in required compliance investments. One small island territory.*
 
-**[Overview](https://johbry17.github.io/Between-The-Reefs/reports/overview.html)** · **[Analysis](https://johbry17.github.io/Between-The-Reefs/reports/analysis.html)** · **[Data](https://johbry17.github.io/Between-The-Reefs/reports/data.html)** · **[Methods](https://johbry17.github.io/Between-The-Reefs/reports/methods.html)**
+An investigation into what the federal environmental enforcement record reveals about infrastructure, regulatory compliance, and the challenges of environmental protection in the U.S. Virgin Islands.
+
+🔗 [Read the published study](https://johbry17.github.io/Between-The-Reefs/reports/overview.html)
+
+## Contents
+
+- [The Research](#the-research-question)
+- [Key Findings](#key-findings)
+- [Selected Figures](#selected-figures)
+- [Research Design](#research-design)
+- [Principal Data Sources](#principal-data-sources)
+- [Tools and Technologies](#tools-and-technologies)
+- [Pipeline and Execution](#pipeline-and-execution)
+- [Repository Structure](#repository-structure)
+- [Important Limitations](#important-limitations)
+- [License and Attribution](#license-and-attribution)
+- [Author](#author)
 
 ---
 
@@ -35,19 +50,27 @@ The territory's 87,000 residents are U.S. citizens subject to the same federal e
 
 **Compliance costs dwarf civil penalties**
 
-![Civil penalties versus compliance action costs by program. Compliance costs — the investment required to fix the environmental problem — are roughly 100× the civil penalties assessed by federal agencies. Dominated by HOVENSA ($700M CAA, 2004) and VIWAPA STX ($602.9M SDWA, 2026).](figures/light/penalty_vs_compliance.png)
+![Civil penalties and compliance action costs by EPA program](figures/light/penalty_vs_compliance.png#gh-light-mode-only)  
+![Civil penalties and compliance action costs by EPA program](figures/dark/penalty_vs_compliance.png#gh-dark-mode-only)  
+*Estimated compliance costs—the investments required to address environmental problems—are roughly 100 times the civil penalties assessed by federal agencies. The totals are dominated by HOVENSA ($700M, CAA, 2004) and VIWAPA's St. Croix water plant ($602.9M, SDWA, 2026).*
 
 **VIWAPA under enforcement: 1982–2026**
 
-![VIWAPA enforcement timeline showing 31 cases across five EPA programs from 1982 to 2026. Each point represents one enforcement case; size indicates compliance cost. The 2026 SDWA case ($602.9M) is the largest compliance commitment in USVI enforcement history.](figures/light/viwapa_timeline.png)
+![Timeline of 31 VIWAPA enforcement cases across five EPA programs](figures/light/viwapa_timeline.png#gh-light-mode-only)  
+![Timeline of 31 VIWAPA enforcement cases across five EPA programs](figures/dark/viwapa_timeline.png#gh-dark-mode-only)  
+*Thirty-one enforcement cases across five EPA programs over 44 years. Each point represents a case; point size indicates associated compliance costs. The 2026 SDWA case, with an estimated $602.9M compliance commitment, is the largest in the USVI enforcement record.*
 
 **Half of USVI water systems have health-based violations**
 
-![Health-based violation rates by USVI water system category. Community water systems (57%), non-transient non-community systems (69%), and transient systems (19%) all show substantial violation rates. The dominant driver: Lead and Copper Rule Revisions.](figures/light/sdwa_violations.png)
+![Health-based violation rates by USVI water system category](figures/light/sdwa_violations.png#gh-light-mode-only)  
+![Health-based violation rates by USVI water system category](figures/dark/sdwa_violations.png#gh-dark-mode-only)  
+*Violation rates are substantial across all three system categories: community (57%), non-transient non-community (69%), and transient (19%). The dominant driver is the Lead and Copper Rule Revisions.*
 
 **Active regulated facilities by census tract**
 
-![Active CAA + CWA + RCRA facilities per 1,000 residents by 2020 census tract. St. Thomas commercial zones have the highest concentration; all 29 tracts contain at least one active regulated facility.](figures/light/facility_map.png)
+![Map of active CAA, CWA, and RCRA facilities per 1,000 residents by USVI census tract](figures/light/facility_map.png#gh-light-mode-only)  
+![Map of active CAA, CWA, and RCRA facilities per 1,000 residents by USVI census tract](figures/dark/facility_map.png#gh-dark-mode-only)  
+*Active regulated facilities per 1,000 residents across the 29 USVI census tracts. St. Thomas commercial areas have the highest concentrations; every tract contains at least one active regulated facility.*
 
 ---
 
@@ -194,6 +217,8 @@ Between-the-Reefs/
 | EPA ECHO data | U.S. EPA public data (no restrictions) |
 | U.S. Census Bureau data | Public domain |
 
-**Author:** Bryan Johns, January 2027  
+## Author
+
+**Bryan Johns** · January 2027  
 [bryan.johns@informedwanderer.com](mailto:bryan.johns@informedwanderer.com) | [LinkedIn](https://www.linkedin.com/in/b-johns/) | [Portfolio](https://informedwanderer.com)  
 — Fluent in Data. Fluent in Human.

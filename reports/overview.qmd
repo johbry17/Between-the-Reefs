@@ -1,6 +1,16 @@
 ---
 title: "Between the Reefs"
 subtitle: "A 44-year record of environmental enforcement in the U.S. Virgin Islands"
+author: "Bryan Johns"
+date: "December 2026"
+date-format: "MMMM YYYY"
+format:
+  html:
+    include-before-body:
+      text: |
+        <div style="text-align: center; margin-bottom: 1.5rem; border-radius: 8px; overflow: hidden;">
+          <img src="images/between_the_reefs_hero.png" alt="Picturesue tropical bay with sailboats in the U.S. Virgin Islands, a water pipe in the foreground, and a water treatment facility in the mid-ground, with overlaid text: 'Between the Reefs: Environmental Enforcement in the U.S. Virgin Islands.'" style="max-width: 100%; height: auto;">
+        </div>
 ---
 
 ```{r}
