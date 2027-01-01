@@ -13,7 +13,7 @@ project:
 website:
   title: "Between The Reefs"
   description: "A 44-year investigation of federal environmental enforcement in the U.S. Virgin Islands, revealing the scale of infrastructure and compliance challenges."
-  site-url: "https://johbry17.github.io/Between-The-Reefs/"
+  site-url: "https://johbry17.github.io/Between-the-Reefs/"
   favicon: reports/images/favicon.ico
   open-graph:
     image: "/reports/images/between-the-reefs-open-graph.png"
@@ -35,7 +35,7 @@ website:
         text: "Data"
     right:
       - icon: github
-        href: https://github.com/johbry17/Between-The-Reefs
+        href: https://github.com/johbry17/Between-the-Reefs
   page-footer:
     left: "Data sources: EPA ECHO, ICIS, SDWIS, U.S. Census Bureau"
     center: "© <span id='copyright-year'>2026</span> Bryan C. Johns"
